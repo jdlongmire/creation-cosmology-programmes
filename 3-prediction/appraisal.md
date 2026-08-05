@@ -8,7 +8,7 @@
 
 **Empirically unappraised, with two differential predictions stated and neither tested.**
 
-The ledger reads: **2 differential predictions** ([PRD-001](../traceability/claims/PRD-001.yaml), [PRD-002](../traceability/claims/PRD-002.yaml)), **1 non-discriminating consistency requirement** ([PRD-003](../traceability/claims/PRD-003.yaml)), **4 accommodations, none of which forbids anything**, and **14 open problems**.
+The ledger reads: **2 differential predictions** ([PRD-001](../traceability/claims/PRD-001.yaml), [PRD-002](../traceability/claims/PRD-002.yaml)), **1 non-discriminating consistency requirement** ([PRD-003](../traceability/claims/PRD-003.yaml)), **4 accommodations, none of which forbids anything**, and **14 open problems**, across **47 claims**.
 
 That is a better opening position than a reinterpretation exercise and a considerably worse one than the paper's confident register implies. Both halves are stated here so neither is discovered later.
 
@@ -56,7 +56,7 @@ One gate arguably clear out of six. That is a research plan, and this file says 
 
 ### Reciprocity — FCD measured by its own instrument
 
-Inherited from CAC and binding here. [`reciprocity_check.py`](../0-program-methods/ops/reciprocity_check.py) reports this programme's own burden on every build: **44 claims, 14 open problems, 2 differential predictions, 0 corroborations, and a burden ratio of 22.0 claims per claim that forbids anything** — at stand-up, in one pass.
+Inherited from CAC and binding here. [`reciprocity_check.py`](../0-program-methods/ops/reciprocity_check.py) reports this programme's own burden on every build: **47 claims, 14 open problems, 2 differential predictions, 0 corroborations, and a burden ratio of 23.5 claims per claim that forbids anything.**
 
 Auxiliary structure is being added faster than content. Stand-up is a legitimate excuse and it expires. The number is printed in the same place the programme asks the rival's to be, because a thesis that measures explanatory burden while exempting its author is a rhetorical device and a reviewer will identify it as one immediately.
 
@@ -72,8 +72,11 @@ In rough order of cost:
 - **Run the dilation-magnitude calculation** ([OPN-009](../traceability/claims/OPN-009.yaml)). Well-posed, immediately attemptable, and may come out fatal to PHY-004 — which is a reason to run it early, not late.
 - **Compute the cumulative Bayes factor** ([OPN-011](../traceability/claims/OPN-011.yaml)) and publish it whatever it says.
 - **Estimate K(R) and K(O)** ([OPN-004](../traceability/claims/OPN-004.yaml)), with assumptions tabulated and sensitivity stated.
+- **Quantify [MTH-009](../traceability/claims/MTH-009.yaml).** The isotope-blindness criterion is currently argued, not computed. The rigorous form states the mass-dependent fractionation magnitudes actually available and shows them orders of magnitude short of an isochron slope. It is load-bearing for OPN-002's two-way agenda, so it should not stay at the level of assertion.
 
 None of these requires a favourable result to be worth doing. Three of them are most valuable if they come out against the programme.
+
+**One terminal state is now explicitly legitimate.** [OPN-002](../traceability/claims/OPN-002.yaml)'s second branch is *declare a standing anomaly* — record that the programme has an observation it cannot classify under its own rules and carry the cost openly. That is a scientific position, not a process failure, and this log must be able to state it without the ledger machinery reading it as one. The alternative on offer is relaxing Def. 3.6 or Def. 3.8 to absorb the observation, which would end the programme's answer to the accommodation objection. Between an admitted anomaly and a dissolved differentia, the anomaly is the better outcome.
 
 ---
 
@@ -82,3 +85,4 @@ None of these requires a favourable result to be worth doing. Three of them are 
 | Date | Change |
 |---|---|
 | 2026-08-05 | Stand-up. Verdict: empirically unappraised, 2 differential predictions, 1 non-discriminating, 4 accommodations forbidding nothing, 14 open problems, burden ratio 22.0. |
+| 2026-08-05 | Charter charter-v0.3.2 ingested. Verdict unchanged; 3 claims added (MTH-008 epistemic-function bar, MTH-009 isotope blindness, MTH-010 team protocol), burden ratio 22.0 → 23.5. **OPN-002's second branch closed in principle** rather than merely unfilled — MTH-009 is a structural bar, not a failed search — so the D12 agenda is now two-way: rework A3's temporal scoping, or declare a standing anomaly. Charter/draft divergence on D5 recorded at `0-program-methods/charter-reconciliation.md`, unratified. |

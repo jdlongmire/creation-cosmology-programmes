@@ -127,7 +127,8 @@ def main():
     # --- Ledger hygiene + decision log (FCD-specific gates) ---
     hdr("[FCD gates]")
     for label, script in (("ledger hygiene", "ledger_hygiene_check.py"),
-                          ("decision log", "decision_log_check.py")):
+                          ("decision log", "decision_log_check.py"),
+                          ("charter consistency", "charter_consistency_check.py")):
         rc, out, err = run(["python3", f"0-program-methods/ops/{script}"])
         first = (out or err or "").strip().splitlines()
         print(f"  {label}: {'OK' if rc == 0 else 'FAIL'} — "

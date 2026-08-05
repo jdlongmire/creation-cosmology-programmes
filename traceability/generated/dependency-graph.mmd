@@ -21,6 +21,9 @@ graph TD
   MTH-005["MTH-005<br/>derived/open"]
   MTH-006["MTH-006<br/>derived/prose_only"]
   MTH-007["MTH-007<br/>derived/prose_only"]
+  MTH-008["MTH-008<br/>derived/prose_only"]
+  MTH-009["MTH-009<br/>derived/prose_only"]
+  MTH-010["MTH-010<br/>derived/prose_only"]
   OPN-001["OPN-001<br/>open/open"]
   OPN-002["OPN-002<br/>open/open"]
   OPN-003["OPN-003<br/>open/open"]
@@ -70,10 +73,17 @@ graph TD
   MTH-006 --> MTH-003
   MTH-007 --> MTH-003
   MTH-007 --> MTH-004
+  MTH-008 --> MTH-004
+  MTH-009 --> MTH-004
+  MTH-009 --> MTH-008
+  MTH-010 --> MTH-003
+  MTH-010 --> MTH-002
   OPN-001 --> MTH-004
   OPN-001 --> AXM-003
   OPN-002 --> PHY-005
   OPN-002 --> MTH-004
+  OPN-002 --> MTH-008
+  OPN-002 --> MTH-009
   OPN-002 --> AXM-003
   OPN-003 --> PHY-003
   OPN-003 --> PHY-004

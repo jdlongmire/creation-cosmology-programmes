@@ -7,7 +7,7 @@ The `OPN-*` traceability claims are the **canonical registry** of open problems.
 | ID | Tier | Confidence | Problem | Depends on |
 |---|---|---|---|---|
 | OPN-001 | 2 | open | The sector boundary has no formal statement | MTH-004, AXM-003 |
-| OPN-002 | 2 | open | Chronometric concordance without strong-necessity cover | PHY-005, MTH-004, AXM-003 |
+| OPN-002 | 2 | open | Chronometric concordance without strong-necessity cover | PHY-005, MTH-004, MTH-008, MTH-009, AXM-003 |
 | OPN-003 | 2 | open | Extra-sector transients encode events that did not occur | PHY-003, PHY-004, MTH-003 |
 | OPN-004 | 2 | open | The compression claim has never been estimated | MTH-005, MTH-006 |
 | OPN-005 | 2 | open | The dark-energy relaxation family is undeclared | PHY-002 |

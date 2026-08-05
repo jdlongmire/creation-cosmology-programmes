@@ -1,0 +1,49 @@
+id: MTH-009
+name: Isotope-blindness screening criterion
+statement: >
+  Heavy-element chemistry is isotope-blind. Chemical bonding, biological uptake, and
+  geological differentiation are governed by electronic structure and are insensitive to
+  neutron number at the mass-dependent-fractionation level and below the fractionation
+  scale relevant here. It follows that NO chemical, biological, or geological function can
+  fix an isotope RATIO or a cross-mineral COVARIANCE in principle. Any proposed function
+  reaching only elemental abundance therefore fails the chronometric bar automatically and
+  licenses at most a bulk inventory.
+tier: 2
+role: derived
+proof_status: prose_only
+epistemic_status: argued
+depends_on:
+  - claim_id: MTH-004
+    dependency_type: logical
+  - claim_id: MTH-008
+    dependency_type: logical
+source_documents:
+  - doc: charter-v0.3.2
+    section: "1 (Non-Negotiable Principles); 4 (D12 pre-positioning)"
+decisions: [D12, D15]
+risk_if_false: >
+  If some function did reach isotope ratios, OPN-002's second branch would reopen and the
+  chronometric structure could in principle be licensed. The criterion is what makes the
+  D12 agenda TWO-WAY rather than three-way, so its failure would restore an escape route
+  the programme has closed.
+notes: >
+  THIS IS A SCREENING CRITERION, WHICH IS STRONGER THAN A FAILED SEARCH AND SHOULD BE
+  STATED AS SUCH. Before it, OPN-002 rested on "no strong-necessity argument has been
+  found" — an absence, and one a critic could reasonably expect to be filled by a
+  cleverer argument later. The criterion converts that into a structural bar: functions
+  select on chemistry, chemistry selects on electrons, and the chronometric signal lives
+  in neutron number and in cross-mineral correlation. The gap is not unfilled; it is
+  unfillable by the class of argument the programme is permitted to use.
+  WHAT IT SCREENS OUT, AND WHAT IT ALLOWS. It allows PHY-005's radiogenic thermal
+  inventory, which is an ELEMENTAL and bulk claim — U, Th and K at functionally required
+  abundances with chains at secular equilibrium. It screens out isochron slopes across
+  co-genetic minerals and cross-system concordance among independent decay constants,
+  because both are correlation structure at grain level and neither is reachable by an
+  elemental function. The line falls exactly where D15 already drew it, which is
+  independent support for D15's scoping rather than a new restriction.
+  THE STATED LIMIT, so the criterion is not overread. Mass-dependent fractionation is
+  real and measurable in light elements and in some heavy-element systems; the claim is
+  that it cannot manufacture an isochron slope or cross-system concordance, not that
+  isotopes are chemically inert in every respect. A rigorous statement should quantify
+  the fractionation magnitudes available and show them orders of magnitude short of the
+  signal, and that quantification is owed.

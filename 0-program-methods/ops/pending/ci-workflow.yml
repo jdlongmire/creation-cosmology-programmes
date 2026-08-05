@@ -6,7 +6,8 @@
 #
 # To install:  cp 0-program-methods/ops/pending/ci-workflow.yml .github/workflows/ci.yml
 #
-# Six jobs. The last two are FCD-specific and do not exist in the sibling CAC programme.
+# Seven jobs. The last three are FCD-specific and do not exist in the sibling CAC
+# programme: ledger hygiene, decision-log coupling, and charter consistency.
 
 name: CI
 
@@ -74,6 +75,17 @@ jobs:
         run: python3 traceability/scripts/build.py
       - name: Decision log must be coupled to the registry
         run: python3 0-program-methods/ops/decision_log_check.py
+
+  charter-consistency:
+    name: Charter enumerations match the ratified draft (Rule 0)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Charter open-item list must match the Decision Log
+        run: python3 0-program-methods/ops/charter_consistency_check.py
 
   accommodation-hygiene:
     name: Every accommodation prices its rival

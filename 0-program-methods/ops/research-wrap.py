@@ -142,6 +142,20 @@ def main():
             (err_dl or out_dl).strip().splitlines()[0] if (err_dl or out_dl).strip()
             else "unresolved decision with no open problem behind it")
 
+    # 5d. Charter consistency — Rule 0: the charter's enumerations vs the ratified draft
+    rc_cc, out_cc, err_cc = run(["python3",
+                                 "0-program-methods/ops/charter_consistency_check.py"])
+    if rc_cc == 0:
+        add("PASS", "charter consistency",
+            (out_cc or "").strip().splitlines()[0] if out_cc.strip() else "")
+        for ln in (out_cc or "").splitlines():
+            if "DECLARED DIVERGENCE" in ln:
+                add("INFO", "charter divergence", ln.split("DECLARED DIVERGENCE:")[-1].strip())
+    else:
+        add("FAIL", "charter consistency",
+            (err_cc or out_cc).strip().splitlines()[0] if (err_cc or out_cc).strip()
+            else "charter diverges from the ratified draft without a declared record")
+
     # 6. GitHub-safe LaTeX (math-lint)
     rc, hits, _ = run(r"grep -rn '\operatorname' --include='*.md' . | grep -v '`' || true",
                       shell=True)

@@ -22,7 +22,7 @@ A **Lakatosian research programme** governed by a **Popperian** standard, adopti
 | **[2-theory/](2-theory/)** | **Protective belt** — the adjustable work | [method](2-theory/00-method/) · [initial data](2-theory/01-initial-data/) · [dark sector](2-theory/02-dark-sector/) · [light cone](2-theory/03-light-cone/) · [time structure](2-theory/04-time-structure/) · [Bayesian](2-theory/05-bayesian/) · [open problems](2-theory/open-problems.md) |
 | **[3-prediction/](3-prediction/)** | **Severe tests** — claims that forbid something | [discriminators](3-prediction/discriminators.md) · [appraisal](3-prediction/appraisal.md) |
 
-Supporting: **[traceability/](traceability/)** (claim ↔ dependency ↔ prose audit, 44 claims, acyclic), **[references/](references/)**, **[reviews/](reviews/)**.
+Supporting: **[traceability/](traceability/)** (claim ↔ dependency ↔ prose audit, 47 claims, acyclic), **[references/](references/)**, **[reviews/](reviews/)**.
 
 ## The four axioms
 
@@ -69,7 +69,7 @@ The programme registers these rather than leaving a reader to find them.
 
 | | Problem |
 |---|---|
-| **1** | [**Chronometric concordance**](traceability/claims/OPN-002.yaml). Radiogenic *heat* is licensed as strong-necessity boundary data — mantle convection, tectonics, the geodynamo all require it. The *chronometric* signal is not: stable daughters contribute nothing thermally, isochron slopes are insensitive to initial composition by construction, and cross-system concordance is correlated structure with no functional role. **The accelerated-decay exit is closed from the inside**, since compressing the integrated decay energy is catastrophically anti-functional. Two live branches remain and neither has been supplied. |
+| **1** | [**Chronometric concordance**](traceability/claims/OPN-002.yaml). Radiogenic *heat* is licensed as strong-necessity boundary data — mantle convection, tectonics, the geodynamo all require it. The *chronometric* signal is not: stable daughters contribute nothing thermally, and the signal lives in isochron slopes and cross-system concordance, which is correlated structure with no functional role. **Three exits are closed, two from the inside**: accelerated decay is self-defeating under the fine-tuning premise; [epistemic functions are inadmissible in R](traceability/claims/MTH-008.yaml); and [isotope blindness](traceability/claims/MTH-009.yaml) is a *structural* bar on any further function-based argument, not a failed search. **The remaining agenda is two-way** — rework A3's temporal scoping to admit real elapsed local time, or declare a standing anomaly. |
 | **2** | [**Extra-sector transients**](traceability/claims/OPN-003.yaml). SN 1987A arrived as a light curve plus a coincident neutrino burst; GW170817-class events encode one history across independent channels. Boundary-encoding them asserts events that never occurred, which the ledger forbids. Every observed transient is therefore a genuine post-deployment event or a counterexample. |
 | **3** | [**R has never been written down**](traceability/claims/OPN-006.yaml). Def. 3.3 requires the requirement set in advance of evaluation. This blocks G1, G2, the compression estimate and the boundary statement. **It needs no new physics — it needs a list**, and it is the highest-leverage unblocked task in the programme. |
 | **4** | [**G6 has never been estimated**](traceability/claims/OPN-004.yaml). The design claim carries no number, and three of the four cautions binding the estimate cut against FCD. |
@@ -93,6 +93,14 @@ FCD operates under **methodological designism** (MD): natural systems may be exa
 
 The dependency direction is acyclic and checked mechanically: ontology → method → evaluation, with no evaluative step re-entering as a premise.
 
+## The research charter
+
+Formal development runs under a chartered multi-model protocol ([`0-program-methods/charter.md`](0-program-methods/charter.md), charter-v0.3.2) with four binding features: **Rule 0** (every session package physically carries the ratified draft and full Decision Log, verbatim), **CANDIDATE status** on every model output until human ratification, **human ratification** of every Decision Log change, and **permanent adversarial pressure** with standing veto language.
+
+Rule 0 is mechanized rather than trusted — [`session_package.py`](0-program-methods/ops/session_package.py) assembles each role package from the working tree, so a stale draft cannot reach a model through hand-assembly error. The charter's own enumerations are checked against the draft by [`charter_consistency_check.py`](0-program-methods/ops/charter_consistency_check.py); known divergences are recorded and owned at [`charter-reconciliation.md`](0-program-methods/charter-reconciliation.md) rather than silently fixed in either direction.
+
+Two charter principles are registered as claims because they do real work against the programme's own interests: [epistemic functions are inadmissible in R](traceability/claims/MTH-008.yaml) (legibility, record-keeping and witness may not ground strong-necessity claims — admitting them would collapse the anti-Omphalos differentia), and the [isotope-blindness screening criterion](traceability/claims/MTH-009.yaml).
+
 ## Working in this repository
 
 ```bash
@@ -101,7 +109,7 @@ python3 traceability/scripts/build.py             # validate claims, rebuild rep
 python3 0-program-methods/ops/research-wrap.py    # end-of-session gate
 ```
 
-Five checks run on every build: traceability validation and acyclicity, [honest status](0-program-methods/ops/honest_status_check.py) (the appraisal must match the ledger), [accommodation hygiene](0-program-methods/ops/accommodation_hygiene_check.py) (every accommodation prices its rival), [ledger hygiene](0-program-methods/ops/ledger_hygiene_check.py), and the [decision log](0-program-methods/ops/decision_log_check.py) (every unresolved decision must be a registered open problem). [Reciprocity](0-program-methods/ops/reciprocity_check.py) reports FCD's own burden — currently **22.0 claims per claim that forbids anything** — advisory, and printed in the same place the programme asks the rival's to be.
+Six checks run on every build: traceability validation and acyclicity, [honest status](0-program-methods/ops/honest_status_check.py) (the appraisal must match the ledger), [accommodation hygiene](0-program-methods/ops/accommodation_hygiene_check.py) (every accommodation prices its rival), [ledger hygiene](0-program-methods/ops/ledger_hygiene_check.py), the [decision log](0-program-methods/ops/decision_log_check.py) (every unresolved decision must be a registered open problem), and [charter consistency](0-program-methods/ops/charter_consistency_check.py) (Rule 0). [Reciprocity](0-program-methods/ops/reciprocity_check.py) reports FCD's own burden — currently **23.5 claims per claim that forbids anything** — advisory, and printed in the same place the programme asks the rival's to be.
 
 ## What is and is not claimed
 

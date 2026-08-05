@@ -578,6 +578,87 @@
     "statement": "Early-massive-galaxy observations from JWST are frequently offered as support for mature creation. The ledger DECLINES the claim. \"Unexpectedly mature\" is defined relative to the rival's structure-formation timeline, and scoped functional necessity does not assign the deep cosmos strong-necessity maturity \u2014 the deep cosmos is seed-initialized under AXM-003. The example is retained precisely because the classification rules bind against the programme's own apparent interests.\n",
     "tier": 0
   },
+  "MTH-008": {
+    "depends_on": [
+      {
+        "claim_id": "MTH-004",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "id": "MTH-008",
+    "name": "Epistemic functions are inadmissible in R",
+    "notes": "THE CLOSED LOOPHOLE IS SPECIFIC AND IT IS THE ONE A SYMPATHETIC READER REACHES FOR FIRST. Confronted with OPN-002 \u2014 isochron slopes and cross-system concordance with no functional role \u2014 the natural move is to say the structure exists so that the creation is investigable, or so that the record testifies. That move would close the programme's hardest problem in a sentence, and this principle forbids it in advance rather than after someone has made it. NOTE THE SELF-DENIAL. The prohibition costs the programme its cheapest escape from D12 and buys nothing back. It is registered because a rule adopted only when it is convenient is not a rule, and because the anti-Omphalos differentia (paper Sec. 12.3, Sec. 12.9) is the whole of FCD's claim to be a different kind of framework from apparent-age accounts. RELATION TO A2. This does not deny that creation testifies or that the heavens declare anything. It denies that such testimony can serve as a FUNCTION IN R grounding a strong-necessity claim about initial data. The theological claim and the requirements-engineering claim are different claims, and conflating them is what the principle blocks.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "Admitting epistemic functions DISSOLVES the strong-necessity/coherence distinction and collapses the anti-Omphalos differentia. Every observable is legible to someone, so an epistemic function is available for anything whatever: the chronometric concordance structure becomes \"necessary so the earth's history is readable,\" the CMB becomes \"necessary so cosmology is possible,\" and Def. 3.8 stops excluding anything. At that point the programme is Omphalos with a traceability matrix, and MTH-007's declined JWST claim is the only thing it ever refused.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "charter-v0.3.2",
+        "section": "1 (Non-Negotiable Principles)"
+      }
+    ],
+    "statement": "Legibility, testability, record-keeping, and witness to observers may never be cited as functions grounding a strong-necessity claim. A property is not licensed as boundary data on the ground that it makes the created order intelligible, datable, auditable, or informative to an inquirer. Only functions the deployed SYSTEM performs \u2014 thermal, chemical, biological, gravitational, illuminative \u2014 may enter R.\n",
+    "tier": 0
+  },
+  "MTH-009": {
+    "decisions": [
+      "D12",
+      "D15"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "MTH-004",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "MTH-008",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "id": "MTH-009",
+    "name": "Isotope-blindness screening criterion",
+    "notes": "THIS IS A SCREENING CRITERION, WHICH IS STRONGER THAN A FAILED SEARCH AND SHOULD BE STATED AS SUCH. Before it, OPN-002 rested on \"no strong-necessity argument has been found\" \u2014 an absence, and one a critic could reasonably expect to be filled by a cleverer argument later. The criterion converts that into a structural bar: functions select on chemistry, chemistry selects on electrons, and the chronometric signal lives in neutron number and in cross-mineral correlation. The gap is not unfilled; it is unfillable by the class of argument the programme is permitted to use. WHAT IT SCREENS OUT, AND WHAT IT ALLOWS. It allows PHY-005's radiogenic thermal inventory, which is an ELEMENTAL and bulk claim \u2014 U, Th and K at functionally required abundances with chains at secular equilibrium. It screens out isochron slopes across co-genetic minerals and cross-system concordance among independent decay constants, because both are correlation structure at grain level and neither is reachable by an elemental function. The line falls exactly where D15 already drew it, which is independent support for D15's scoping rather than a new restriction. THE STATED LIMIT, so the criterion is not overread. Mass-dependent fractionation is real and measurable in light elements and in some heavy-element systems; the claim is that it cannot manufacture an isochron slope or cross-system concordance, not that isotopes are chemically inert in every respect. A rigorous statement should quantify the fractionation magnitudes available and show them orders of magnitude short of the signal, and that quantification is owed.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "If some function did reach isotope ratios, OPN-002's second branch would reopen and the chronometric structure could in principle be licensed. The criterion is what makes the D12 agenda TWO-WAY rather than three-way, so its failure would restore an escape route the programme has closed.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "charter-v0.3.2",
+        "section": "1 (Non-Negotiable Principles); 4 (D12 pre-positioning)"
+      }
+    ],
+    "statement": "Heavy-element chemistry is isotope-blind. Chemical bonding, biological uptake, and geological differentiation are governed by electronic structure and are insensitive to neutron number at the mass-dependent-fractionation level and below the fractionation scale relevant here. It follows that NO chemical, biological, or geological function can fix an isotope RATIO or a cross-mineral COVARIANCE in principle. Any proposed function reaching only elemental abundance therefore fails the chronometric bar automatically and licenses at most a bulk inventory.\n",
+    "tier": 2
+  },
+  "MTH-010": {
+    "depends_on": [
+      {
+        "claim_id": "MTH-003",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "MTH-002",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "id": "MTH-010",
+    "name": "Research-team protocol \u2014 Rule 0, CANDIDATE status, human ratification",
+    "notes": "RULE 0 IS MECHANIZED, NOT TRUSTED. `ops/session_package.py` assembles each role package from the working tree, so a stale draft cannot reach a model by hand-assembly error. ONE DELIBERATE INVERSION OF THE CHARTER'S LITERAL TEXT, and it follows from Rule 0 rather than departing from it. The charter's Sec. 4 preamble states \"OPEN items are exactly D3, D8, and D12\"; the ratified draft records D5 as PROPOSED, which is unresolved. The assembler DERIVES the open list from the attached draft rather than copying the charter's summary, because briefing every model that D5 is settled is precisely the stale-claim propagation Rule 0 exists to prevent. The divergence is surfaced in the preamble instead of being silently resolved either way, and is registered at `0-program-methods/charter-reconciliation.md` and enforced by `ops/charter_consistency_check.py`. THE PROTOCOL IS ALSO A DISCLOSURE OBLIGATION (Charter Sec. 3.7): the published artifact states its AI-assisted development method, and the Decision Log is the auditable record of human ratification. That is a claim about this repository's own provenance and it should be honoured in the paper's front matter, which does not yet carry it.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "Without Rule 0, a session runs against a stale draft and the divergence surfaces weeks later as an unexplained inconsistency, with no way to tell which deliverables were affected. Without CANDIDATE status, generated text accretes into the programme by being written rather than by being ratified \u2014 the accommodation failure mode operating at the level of process instead of content.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "charter-v0.3.2",
+        "section": "1; 3; 5"
+      }
+    ],
+    "statement": "Formal development proceeds under a chartered multi-model protocol with four binding features. RULE 0: every session package physically includes the current ratified master draft and the full Decision Log, verbatim; \"work from the latest ratified version\" is unenforceable otherwise. CANDIDATE STATUS: every session output is labelled CANDIDATE and is not part of the programme until promoted. HUMAN RATIFICATION: every Decision Log change requires it, and no model holds ratification authority. PERMANENT ADVERSARIAL PRESSURE: a standing red-team role with veto language that returns an item to CANDIDATE and requires a point-by-point written response to lift.\n",
+    "tier": 0
+  },
   "OPN-001": {
     "decisions": [
       "D3"
@@ -623,6 +704,14 @@
         "dependency_type": "logical"
       },
       {
+        "claim_id": "MTH-008",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "MTH-009",
+        "dependency_type": "logical"
+      },
+      {
         "claim_id": "AXM-003",
         "dependency_type": "logical"
       }
@@ -631,7 +720,7 @@
     "id": "OPN-002",
     "ledger_class": "open",
     "name": "Chronometric concordance without strong-necessity cover",
-    "notes": "THE PROBLEM IS NARROWED, NOT SOFTENED (D15). The thermal inventory is licensed; the concordance structure is not. Narrowing sharpened the problem by removing the part that had an answer and leaving the part that does not. ONE EXIT IS CLOSED FROM THE INSIDE. Accelerated decay is the standard move and PHY-005 makes it INTERNALLY INCONSISTENT with R: compressing the integrated decay energy into a short chronology is catastrophically anti-functional, cooking the thing the heat was fine-tuned to sustain. The exit is not merely debt-laden; it is self-defeating, and the programme closed it on its own premises rather than under external pressure. TWO LIVE BRANCHES REMAIN, AND NEITHER EXISTS YET. (a) Real elapsed local time, which requires rethinking AXM-003's scoping \u2014 available to FCD in a way it is NOT available to the sibling CAC programme, because FCD's AXM-002 asserts historicity WITHOUT a chronology commitment (see relation-to-cac.md). (b) An as-yet-unidentified strong-necessity argument covering the concordance structure itself. As of this draft neither has been supplied, and the paper says so without smoothing. PHY-004 DOES NOT HELP AND MAKES IT WORSE. Short mature-sector proper time makes locally recorded long chronometer readings HARDER to classify, not easier. The two hardest problems do not share a solution candidate.\n",
+    "notes": "THE PROBLEM IS NARROWED, NOT SOFTENED (D15). The thermal inventory is licensed; the concordance structure is not. Narrowing sharpened the problem by removing the part that had an answer and leaving the part that does not. ONE EXIT IS CLOSED FROM THE INSIDE. Accelerated decay is the standard move and PHY-005 makes it INTERNALLY INCONSISTENT with R: compressing the integrated decay energy into a short chronology is catastrophically anti-functional, cooking the thing the heat was fine-tuned to sustain. The exit is not merely debt-laden; it is self-defeating, and the programme closed it on its own premises rather than under external pressure. THE SECOND BRANCH IS NOW CLOSED IN PRINCIPLE, NOT MERELY UNFILLED (charter-v0.3.2). Earlier drafts of this claim listed \"an as-yet-unidentified strong-necessity argument covering the concordance structure\" as a live branch \u2014 an absence, which a critic could reasonably expect a cleverer argument to fill later. MTH-009's isotope-blindness criterion converts that absence into a structural bar: functions select on chemistry, chemistry selects on electronic structure, and the chronometric signal lives in neutron number and in cross-mineral correlation. No chemical, biological or geological function can reach it IN PRINCIPLE. MTH-008 independently closes the one remaining escape by ruling epistemic functions \u2014 legibility, record-keeping, witness \u2014 inadmissible in R. THREE FUNCTIONAL-ROLE CANDIDATES HAVE BEEN RUN AND FAILED, registered here so they are not re-derived: (1) RESOURCE PROVISION \u2014 sound at its own level, licenses at most bulk elemental inventories (a potential future ledger row in its own right), does not reach correlation structure; (2) ATMOSPHERIC ARGON \u2014 no argon-specific life function is known, and even granting one it licenses a reservoir, not grain-level ratios; (3) EPISTEMIC FUNCTION \u2014 inadmissible by MTH-008. All three fail MTH-009's screen for the same reason, which is the criterion doing real work rather than restating the problem. THE AGENDA IS THEREFORE TWO-WAY, AND MANUFACTURING A THIRD OPTION IS OUT OF SCOPE. (a) Rework AXM-003's temporal scoping to admit REAL ELAPSED LOCAL TIME \u2014 available to FCD in a way it is NOT available to the sibling CAC programme, because FCD's AXM-002 asserts historicity WITHOUT a chronology commitment (see relation-to-cac.md). (b) DECLARE A STANDING ANOMALY: record that the programme has an observation it cannot classify under its own rules, and carry the cost openly rather than relaxing Def. 3.6 or Def. 3.8 to absorb it. Branch (b) is a legitimate scientific position and the appraisal log must be able to state it without the ledger machinery treating it as a failure of process. PHY-004 DOES NOT HELP AND MAKES IT WORSE. Short mature-sector proper time makes locally recorded long chronometer readings HARDER to classify, not easier. The two hardest problems do not share a solution candidate.\n",
     "proof_status": "open",
     "risk_if_false": "This sits INSIDE the sector where maturity is claimed most strongly, which is what makes it the hardest problem the programme has. If no admissible resolution exists, either MTH-004 must be relaxed \u2014 which ends the programme's answer to the accommodation objection \u2014 or AXM-003's scoping must be rethought. Neither is a small repair.\n",
     "role": "open",
@@ -1122,7 +1211,7 @@
     "ledger_class": "B",
     "name": "Radiogenic thermal inventory as strong-necessity boundary data",
     "necessity": "strong",
-    "notes": "WHAT THIS LICENSES AND WHAT IT POINTEDLY DOES NOT. Licensed: the parent inventory and chain secular equilibrium, because a thermal engine that has to spin up from zero does not deliver a functioning geodynamo at t=0. NOT licensed: stable-daughter accumulations (Pb-206, Pb-207, Ar-40), isochron slopes across co-genetic minerals, and cross-system concordance among independent decay constants. Stable daughters contribute NOTHING to the thermal function; the chronometric signal lives in structure with no functional role. That residual is OPN-002 and it is the programme's hardest problem. THIS CLAIM CLOSES AN EXIT RATHER THAN OPENING ONE (D15). Accelerated decay is the standard move available here, and the fine-tuning premise makes it INTERNALLY INCONSISTENT with R: compressing the integrated decay energy into a short chronology is catastrophically anti-functional \u2014 it cooks the thing the heat was fine-tuned to sustain. Trilemma branch (c) is therefore not merely debt-laden but self-defeating. Consequence owned in D15: mature-sector chronology runs on ordinary decay constants per AXM-004, with no new dynamical mechanism introduced. A NECESSITY ARGUMENT IS OWED IN QUANTITATIVE FORM AND DOES NOT YET EXIST. \"Fine-tuned\" is asserted, not computed. The honest version states a required heat-flow range from the geodynamo and tectonic requirements and derives the implied abundance window; until that is done, epistemic_status stays `argued` and cannot go to `established`.\n",
+    "notes": "WHAT THIS LICENSES AND WHAT IT POINTEDLY DOES NOT. Licensed: the parent inventory and chain secular equilibrium, because a thermal engine that has to spin up from zero does not deliver a functioning geodynamo at t=0. NOT licensed: stable-daughter accumulations (Pb-206, Pb-207, Ar-40), isochron slopes across co-genetic minerals, and cross-system concordance among independent decay constants. Stable daughters contribute NOTHING to the thermal function; the chronometric signal lives in structure with no functional role. That residual is OPN-002 and it is the programme's hardest problem. THIS CLAIM CLOSES AN EXIT RATHER THAN OPENING ONE (D15). Accelerated decay is the standard move available here, and the fine-tuning premise makes it INTERNALLY INCONSISTENT with R: compressing the integrated decay energy into a short chronology is catastrophically anti-functional \u2014 it cooks the thing the heat was fine-tuned to sustain. Trilemma branch (c) is therefore not merely debt-laden but self-defeating. Consequence owned in D15: mature-sector chronology runs on ordinary decay constants per AXM-004, with no new dynamical mechanism introduced. THE D15 LEAK PROHIBITION HAS A DECLARED FRONT DOOR (charter-v0.3.2). Stretching this claim toward stable-daughter chronometric content by silent drift or implicit reclassification is a REPORTABLE VIOLATION. What is admissible is an explicit, declared strong-necessity argument for extending D15's scope, submitted as a CANDIDATE proposal routed to human ratification, which must (i) state the function, (ii) show it reaches the CORRELATION STRUCTURE and not merely elemental presence, and (iii) pass MTH-009's isotope-blindness screen. Requirement (ii) is where every candidate so far has failed, and (iii) explains why: the screen is structural, not evidential. A NECESSITY ARGUMENT IS OWED IN QUANTITATIVE FORM AND DOES NOT YET EXIST. \"Fine-tuned\" is asserted, not computed. The honest version states a required heat-flow range from the geodynamo and tectonic requirements and derives the implied abundance window; until that is done, epistemic_status stays `argued` and cannot go to `established`.\n",
     "proof_status": "prose_only",
     "risk_if_false": "D12 reverts from NARROWED to its original full width, and the parent inventory joins the chronometric structure as unlicensed excess specification. The programme would then be encoding the entire isotopic state of the earth with no functional argument for any of it, which is the accommodation objection landing at full strength on the sector where maturity is claimed most confidently.\n",
     "role": "derived",

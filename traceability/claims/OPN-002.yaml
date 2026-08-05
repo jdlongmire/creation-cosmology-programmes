@@ -18,6 +18,10 @@ depends_on:
     dependency_type: logical
   - claim_id: MTH-004
     dependency_type: logical
+  - claim_id: MTH-008
+    dependency_type: logical
+  - claim_id: MTH-009
+    dependency_type: logical
   - claim_id: AXM-003
     dependency_type: logical
 ledger_class: open
@@ -39,12 +43,32 @@ notes: >
   short chronology is catastrophically anti-functional, cooking the thing the heat was
   fine-tuned to sustain. The exit is not merely debt-laden; it is self-defeating, and the
   programme closed it on its own premises rather than under external pressure.
-  TWO LIVE BRANCHES REMAIN, AND NEITHER EXISTS YET. (a) Real elapsed local time, which
-  requires rethinking AXM-003's scoping — available to FCD in a way it is NOT available
-  to the sibling CAC programme, because FCD's AXM-002 asserts historicity WITHOUT a
-  chronology commitment (see relation-to-cac.md). (b) An as-yet-unidentified
-  strong-necessity argument covering the concordance structure itself. As of this draft
-  neither has been supplied, and the paper says so without smoothing.
+  THE SECOND BRANCH IS NOW CLOSED IN PRINCIPLE, NOT MERELY UNFILLED (charter-v0.3.2).
+  Earlier drafts of this claim listed "an as-yet-unidentified strong-necessity argument
+  covering the concordance structure" as a live branch — an absence, which a critic could
+  reasonably expect a cleverer argument to fill later. MTH-009's isotope-blindness
+  criterion converts that absence into a structural bar: functions select on chemistry,
+  chemistry selects on electronic structure, and the chronometric signal lives in neutron
+  number and in cross-mineral correlation. No chemical, biological or geological function
+  can reach it IN PRINCIPLE. MTH-008 independently closes the one remaining escape by
+  ruling epistemic functions — legibility, record-keeping, witness — inadmissible in R.
+  THREE FUNCTIONAL-ROLE CANDIDATES HAVE BEEN RUN AND FAILED, registered here so they are
+  not re-derived: (1) RESOURCE PROVISION — sound at its own level, licenses at most bulk
+  elemental inventories (a potential future ledger row in its own right), does not reach
+  correlation structure; (2) ATMOSPHERIC ARGON — no argon-specific life function is
+  known, and even granting one it licenses a reservoir, not grain-level ratios;
+  (3) EPISTEMIC FUNCTION — inadmissible by MTH-008. All three fail MTH-009's screen for
+  the same reason, which is the criterion doing real work rather than restating the
+  problem.
+  THE AGENDA IS THEREFORE TWO-WAY, AND MANUFACTURING A THIRD OPTION IS OUT OF SCOPE.
+  (a) Rework AXM-003's temporal scoping to admit REAL ELAPSED LOCAL TIME — available to
+  FCD in a way it is NOT available to the sibling CAC programme, because FCD's AXM-002
+  asserts historicity WITHOUT a chronology commitment (see relation-to-cac.md).
+  (b) DECLARE A STANDING ANOMALY: record that the programme has an observation it cannot
+  classify under its own rules, and carry the cost openly rather than relaxing Def. 3.6
+  or Def. 3.8 to absorb it. Branch (b) is a legitimate scientific position and the
+  appraisal log must be able to state it without the ledger machinery treating it as a
+  failure of process.
   PHY-004 DOES NOT HELP AND MAKES IT WORSE. Short mature-sector proper time makes locally
   recorded long chronometer readings HARDER to classify, not easier. The two hardest
   problems do not share a solution candidate.

@@ -1,0 +1,45 @@
+id: MTH-010
+name: Research-team protocol — Rule 0, CANDIDATE status, human ratification
+statement: >
+  Formal development proceeds under a chartered multi-model protocol with four binding
+  features. RULE 0: every session package physically includes the current ratified master
+  draft and the full Decision Log, verbatim; "work from the latest ratified version" is
+  unenforceable otherwise. CANDIDATE STATUS: every session output is labelled CANDIDATE
+  and is not part of the programme until promoted. HUMAN RATIFICATION: every Decision Log
+  change requires it, and no model holds ratification authority. PERMANENT ADVERSARIAL
+  PRESSURE: a standing red-team role with veto language that returns an item to CANDIDATE
+  and requires a point-by-point written response to lift.
+tier: 0
+role: derived
+proof_status: prose_only
+epistemic_status: argued
+depends_on:
+  - claim_id: MTH-003
+    dependency_type: logical
+  - claim_id: MTH-002
+    dependency_type: logical
+source_documents:
+  - doc: charter-v0.3.2
+    section: "1; 3; 5"
+risk_if_false: >
+  Without Rule 0, a session runs against a stale draft and the divergence surfaces weeks
+  later as an unexplained inconsistency, with no way to tell which deliverables were
+  affected. Without CANDIDATE status, generated text accretes into the programme by being
+  written rather than by being ratified — the accommodation failure mode operating at the
+  level of process instead of content.
+notes: >
+  RULE 0 IS MECHANIZED, NOT TRUSTED. `ops/session_package.py` assembles each role package
+  from the working tree, so a stale draft cannot reach a model by hand-assembly error.
+  ONE DELIBERATE INVERSION OF THE CHARTER'S LITERAL TEXT, and it follows from Rule 0
+  rather than departing from it. The charter's Sec. 4 preamble states "OPEN items are
+  exactly D3, D8, and D12"; the ratified draft records D5 as PROPOSED, which is
+  unresolved. The assembler DERIVES the open list from the attached draft rather than
+  copying the charter's summary, because briefing every model that D5 is settled is
+  precisely the stale-claim propagation Rule 0 exists to prevent. The divergence is
+  surfaced in the preamble instead of being silently resolved either way, and is
+  registered at `0-program-methods/charter-reconciliation.md` and enforced by
+  `ops/charter_consistency_check.py`.
+  THE PROTOCOL IS ALSO A DISCLOSURE OBLIGATION (Charter Sec. 3.7): the published artifact
+  states its AI-assisted development method, and the Decision Log is the auditable record
+  of human ratification. That is a claim about this repository's own provenance and it
+  should be honoured in the paper's front matter, which does not yet carry it.

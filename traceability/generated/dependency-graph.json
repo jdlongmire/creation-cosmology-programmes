@@ -22,6 +22,9 @@
     "MTH-005",
     "MTH-006",
     "MTH-007",
+    "MTH-008",
+    "MTH-009",
+    "MTH-010",
     "OPN-001",
     "OPN-002",
     "OPN-003",
@@ -182,6 +185,31 @@
       "type": "logical"
     },
     {
+      "from": "MTH-008",
+      "to": "MTH-004",
+      "type": "logical"
+    },
+    {
+      "from": "MTH-009",
+      "to": "MTH-004",
+      "type": "logical"
+    },
+    {
+      "from": "MTH-009",
+      "to": "MTH-008",
+      "type": "logical"
+    },
+    {
+      "from": "MTH-010",
+      "to": "MTH-003",
+      "type": "logical"
+    },
+    {
+      "from": "MTH-010",
+      "to": "MTH-002",
+      "type": "logical"
+    },
+    {
       "from": "OPN-001",
       "to": "MTH-004",
       "type": "logical"
@@ -199,6 +227,16 @@
     {
       "from": "OPN-002",
       "to": "MTH-004",
+      "type": "logical"
+    },
+    {
+      "from": "OPN-002",
+      "to": "MTH-008",
+      "type": "logical"
+    },
+    {
+      "from": "OPN-002",
+      "to": "MTH-009",
       "type": "logical"
     },
     {

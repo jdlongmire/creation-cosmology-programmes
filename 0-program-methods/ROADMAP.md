@@ -45,7 +45,9 @@ A falsifiable test that can overrule a proposal is worth more than the argument 
 
 ## Sequencing (indicative, revised each PI)
 
-**PI-1 — stand the programme up and declare what it requires.** Register the claims (done). Mechanize the ledger and decision-log rules (done). **Declare R.** Fix the specific gravitational-entropy functional. Retrieve the primary sources currently marked UNVERIFIED.
+**PI-1 — stand the programme up and declare what it requires.** Register the claims (done). Mechanize the ledger, decision-log and charter-consistency rules (done). **Declare R.** Fix the specific gravitational-entropy functional. Retrieve the primary sources currently marked UNVERIFIED. **Resolve the D5 divergence** recorded in [`charter-reconciliation.md`](charter-reconciliation.md) — the charter enumerates three open decisions and the draft yields four.
+
+**The first chartered work session is D3**, per [`charter.md`](charter.md) §4. Rule 0 packages are assembled mechanically: `python3 0-program-methods/ops/session_package.py --session D3 --out <dir>`.
 
 **PI-2 — spend the closing windows and run the fatal check.** Declare the $w(z)$ family. Decide the biosignature scope. Run OPN-009. Classify the Hubble tension ([OPN-014](../traceability/claims/OPN-014.yaml)) or demote the §8.3 tension-trajectory bullet, which is currently unfalsifiable as stated.
 
@@ -53,7 +55,16 @@ A falsifiable test that can overrule a proposal is worth more than the argument 
 
 **PI-4 — put numbers on the design claim.** The MDL estimate ([OPN-004](../traceability/claims/OPN-004.yaml)) with assumptions tabulated and sensitivity stated. The cumulative Bayes factor over the direct-detection null sequence ([OPN-011](../traceability/claims/OPN-011.yaml)), **published whatever it says** — the likely result is unflattering, since nulls are multiply realizable under the rival.
 
-**Unscheduled and honest about it:** [OPN-002](../traceability/claims/OPN-002.yaml). The chronometric concordance structure has two live branches and neither exists. Branch (a), real elapsed local time, requires rethinking A3's scoping and is available to FCD in a way it is not available to CAC. If no admissible resolution exists, **report that** rather than relaxing the ledger rules.
+**Unscheduled, and the option space has narrowed rather than widened:** [OPN-002](../traceability/claims/OPN-002.yaml). Under charter-v0.3.2 the search for a strong-necessity argument covering the chronometric structure is **closed in principle, not merely unfinished**. [MTH-009](../traceability/claims/MTH-009.yaml)'s isotope-blindness criterion is a structural bar — functions select on chemistry, chemistry selects on electronic structure, and the signal lives in neutron number and cross-mineral correlation — and [MTH-008](../traceability/claims/MTH-008.yaml) independently rules out the epistemic escape.
+
+**The agenda is therefore two-way, and manufacturing a third option is out of scope:**
+
+1. **Rework A3's temporal scoping** to admit real elapsed local time. Available to FCD and closed to CAC, since FCD's A2 carries no chronology.
+2. **Declare a standing anomaly.** Record that the programme has an observation it cannot classify under its own rules, and carry the cost openly.
+
+Branch 2 is a legitimate scientific position rather than a process failure, and the [appraisal](../3-prediction/appraisal.md) is written so it can be stated as one. The option that is *not* available is relaxing Def. 3.6 or Def. 3.8 to absorb the observation, which would end the programme's answer to the accommodation objection. Between an admitted anomaly and a dissolved differentia, the anomaly is the better outcome.
+
+**Owed first:** quantify MTH-009. The criterion is argued, not computed, and it is now load-bearing for the whole two-way framing. The rigorous form states the mass-dependent fractionation magnitudes actually available and shows them orders of magnitude short of an isochron slope.
 
 ## Two items the paper contains that are not yet work
 

@@ -1,0 +1,43 @@
+id: MTH-008
+name: Epistemic functions are inadmissible in R
+statement: >
+  Legibility, testability, record-keeping, and witness to observers may never be cited as
+  functions grounding a strong-necessity claim. A property is not licensed as boundary
+  data on the ground that it makes the created order intelligible, datable, auditable, or
+  informative to an inquirer. Only functions the deployed SYSTEM performs — thermal,
+  chemical, biological, gravitational, illuminative — may enter R.
+tier: 0
+role: derived
+proof_status: prose_only
+epistemic_status: argued
+depends_on:
+  - claim_id: MTH-004
+    dependency_type: logical
+source_documents:
+  - doc: charter-v0.3.2
+    section: "1 (Non-Negotiable Principles)"
+risk_if_false: >
+  Admitting epistemic functions DISSOLVES the strong-necessity/coherence distinction and
+  collapses the anti-Omphalos differentia. Every observable is legible to someone, so an
+  epistemic function is available for anything whatever: the chronometric concordance
+  structure becomes "necessary so the earth's history is readable," the CMB becomes
+  "necessary so cosmology is possible," and Def. 3.8 stops excluding anything. At that
+  point the programme is Omphalos with a traceability matrix, and MTH-007's declined JWST
+  claim is the only thing it ever refused.
+notes: >
+  THE CLOSED LOOPHOLE IS SPECIFIC AND IT IS THE ONE A SYMPATHETIC READER REACHES FOR
+  FIRST. Confronted with OPN-002 — isochron slopes and cross-system concordance with no
+  functional role — the natural move is to say the structure exists so that the creation
+  is investigable, or so that the record testifies. That move would close the programme's
+  hardest problem in a sentence, and this principle forbids it in advance rather than
+  after someone has made it.
+  NOTE THE SELF-DENIAL. The prohibition costs the programme its cheapest escape from D12
+  and buys nothing back. It is registered because a rule adopted only when it is
+  convenient is not a rule, and because the anti-Omphalos differentia (paper Sec. 12.3,
+  Sec. 12.9) is the whole of FCD's claim to be a different kind of framework from
+  apparent-age accounts.
+  RELATION TO A2. This does not deny that creation testifies or that the heavens declare
+  anything. It denies that such testimony can serve as a FUNCTION IN R grounding a
+  strong-necessity claim about initial data. The theological claim and the
+  requirements-engineering claim are different claims, and conflating them is what the
+  principle blocks.
