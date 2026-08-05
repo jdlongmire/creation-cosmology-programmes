@@ -1,0 +1,39 @@
+id: ACC-003
+name: Bullet Cluster offset from the collisionless created component
+statement: >
+  In merging cluster systems the lensing-mass centroid leads the shocked X-ray gas
+  because the created component is collisionless and passes through while the baryonic
+  gas shocks and lags. The offset is decomposed as B (the collisionless component in the
+  initial data) plus D (the merger dynamics, which are ordinary post-deployment physics).
+tier: 2
+role: accommodation
+proof_status: prose_only
+epistemic_status: argued
+depends_on:
+  - claim_id: PHY-001
+    dependency_type: logical
+  - claim_id: EXT-002
+    dependency_type: empirical
+ledger_class: "B+D"
+necessity: coherence
+forbids: "none"
+rival_account: >
+  This observation is the STANDARD ARGUMENT FOR particle dark matter and the standard
+  argument against modified-gravity alternatives, and the rival account is not merely
+  adequate but canonical. Nothing about the offset favours a created component over a
+  thermally produced relic: both are collisionless, and collisionlessness is the entire
+  content of the explanation.
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "7 (ledger row); 12.1"
+risk_if_false: "Nothing downstream. Accommodations carry no load in the ladder."
+notes: >
+  NON-PROGRESSIVE, AND THE MOST TEMPTING ROW IN THE LEDGER TO OVERCLAIM. The Bullet
+  Cluster is visually striking, widely known, and genuinely relevant to the dark sector,
+  which is exactly the combination that produces the prohibited explanatory move. It
+  discriminates between COLLISIONAL AND COLLISIONLESS, not between CREATED AND EVOLVED,
+  and FCD's account of it is the rival's account with a different origin story bolted on.
+  ITS REAL FUNCTION IN THIS PROGRAMME IS AS A CONSTRAINT ON FCD'S OWN HISTORY: it is one
+  of the two reasons the superseded residual-dynamics formulation was retired (PHY-001,
+  D1), since a static residual field cannot produce the offset. The observation did work
+  against an FCD variant. It does none for the surviving one.

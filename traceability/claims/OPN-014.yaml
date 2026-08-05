@@ -1,0 +1,50 @@
+id: OPN-014
+name: The Hubble tension is unclassified
+statement: >
+  The discrepancy between distance-ladder and CMB-inferred determinations of H_0 has no
+  ledger classification. The paper's §7 row records it as a candidate for classification
+  with the instruction "do not claim until classified", and no classification has been
+  made: it is not decided whether the tension is a boundary datum, a dynamical
+  consequence, a decomposition, or an observation the programme should decline.
+tier: 2
+role: open
+proof_status: open
+epistemic_status: open
+depends_on:
+  - claim_id: MTH-003
+    dependency_type: logical
+  - claim_id: PHY-002
+    dependency_type: logical
+ledger_class: open
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "7 (Hubble tension ledger row); 8.3; 13"
+risk_if_false: >
+  An unclassified observable cannot be cited as support under MTH-003, so the tension is
+  currently unusable in either direction. The risk is not that the programme loses an
+  argument; it is that the tension is the single most cited "crack in the concordance
+  model" in popular and semi-technical writing, which makes it the observation most
+  likely to be reached for informally while remaining formally unclaimed.
+notes: >
+  REGISTERED BECAUSE THE LEDGER GATE DEMANDED AN OWNER, and the demand was correct. The
+  §7 row previously read "[OPEN]" with no owner at all, which meant the programme's most
+  tempting unclassified observable had no registered home and would not have appeared in
+  the generated open-problems report. It does now.
+  THE HONEST DIFFICULTY IS THAT FCD HAS NO OBVIOUS ADVANTAGE HERE. The tension is a
+  discrepancy between two INFERENCE CHAINS, both of which run through auxiliary
+  assumptions, and a deployment model does not automatically resolve it: a created
+  collisionless component and a relaxing scalar field both leave the late-time expansion
+  history to be computed, and the computation has not been done (OPN-011). Classifying
+  the tension as a boundary datum would be the prohibited explanatory move in a
+  particularly transparent form, since the tension is a relationship between
+  measurements rather than a state of the world that could be encoded in B_C.
+  THE PLAUSIBLE CLASSIFICATION IS D, NOT B, and it is not free: a dynamical
+  classification obliges the programme to derive the tension, or its absence, from
+  evolution off B_C — which requires PHY-002's undeclared action class (OPN-005) and the
+  unrun Bayesian machinery (OPN-011). Classifying it honestly therefore costs real work,
+  which is presumably why it has stayed open.
+  §8.3 ALREADY FLAGS THE RELATED FAILURE: the "tension trajectory" bullet is marked OPEN
+  with the note that, as stated in the absorbed position draft, it is UNFALSIFIABLE.
+  Either state it as a precise prediction over a declared future data set, or demote it
+  to heuristic and stop citing it. Both are acceptable; leaving it in its current form is
+  not.

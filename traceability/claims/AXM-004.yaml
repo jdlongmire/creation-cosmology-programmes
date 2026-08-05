@@ -1,0 +1,29 @@
+id: AXM-004
+name: Operational fidelity
+statement: >
+  Post-deployment, creation behaves lawfully. Operational science accurately describes
+  repeatable present processes; no post-deployment suspension, alteration or tuning of
+  physical law is invoked.
+tier: 1
+role: primitive
+proof_status: axiomatized
+epistemic_status: argued
+depends_on:
+  - claim_id: AXM-001
+    dependency_type: logical
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "4 (A4)"
+decisions: [D15]
+risk_if_false: >
+  Evolution from B_C would be unconstrained and gate G4 (observational coherence) would
+  be unfalsifiable, since any mismatch between the evolved solution and observation
+  could be absorbed by adjusting the law rather than the model.
+notes: >
+  A4 IS WHAT CLOSES THE ACCELERATED-DECAY EXIT, and the closure is load-bearing rather
+  than incidental (D15). Mature-sector chronology runs on ordinary decay constants. The
+  programme could have bought itself an easy answer to D12 by relaxing this axiom and
+  declined to, on two grounds: the fine-tuning premise of PHY-005 makes compressed decay
+  catastrophically anti-functional and therefore internally inconsistent with R, and a
+  programme that adjusts its laws to absorb its hardest observation has stopped being
+  testable. The cost is that D12 stays open. That is the correct trade.

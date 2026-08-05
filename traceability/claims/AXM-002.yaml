@@ -1,0 +1,28 @@
+id: AXM-002
+name: Historicity of the creation narrative
+statement: >
+  Genesis records genuine historical events. "Stretching out the heavens" (Isa 40:22;
+  42:5; 44:24; 45:12; Zech 12:1, ESV) denotes an actual creative act described
+  theologically rather than technically.
+tier: 1
+role: primitive
+proof_status: axiomatized
+epistemic_status: argued
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "4 (A2)"
+risk_if_false: >
+  The requirement set R loses its independent source. Guard 2 of the Bayesian framework
+  (MTH-006) depends on R being fixed by A2 PRIOR TO and INDEPENDENTLY OF the observation
+  set O; without an independent source for R, the concentrated prior is a posterior in
+  disguise and the entire Occam-factor argument collapses.
+notes: >
+  The exegetical and theological warrant for this axiom is argued elsewhere, not here.
+  This repository's job is the belt and the predictions. Stating that plainly is the
+  same discipline the sibling CAC programme adopts (see relation-to-cac.md): a hard core
+  held by methodological DECISION is orthodox Lakatos; a core held by decision while
+  CLAIMING necessity is the conventionalist twist Popper warned against.
+  SCOPE NOTE, AND IT IS THE DIFFERENCE FROM CAC. A2 asserts historicity. It does NOT
+  assert a six-day chronology, a young earth, or a Day Four reading. FCD's core is
+  strictly weaker than CAC's on exactly this point, which is why D12 can leave "real
+  elapsed local time" as a live branch without contradicting anything in the core.

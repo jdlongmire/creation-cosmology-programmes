@@ -1,0 +1,40 @@
+id: OPN-009
+name: The dilation history may be inadmissible on flux and thermal grounds
+statement: >
+  PHY-004 requires a mature-sector-to-deep-cosmos proper-time ratio of order 10^5 to 10^6,
+  which requires near-critical potentials with Phi/c^2 approaching unity. Incoming
+  deep-cosmos radiation during the high-dilation epoch then arrives TIME-COMPRESSED AND
+  BLUESHIFTED, so flux and thermal loading on the mature sector constrain admissible
+  dilation histories, and the observed 2.725 K sky constrains the integrated redshift
+  history. Whether ANY dilation history satisfies both the magnitude requirement and the
+  loading constraint has not been evaluated.
+tier: 2
+role: open
+proof_status: open
+epistemic_status: open
+depends_on:
+  - claim_id: PHY-004
+    dependency_type: formal
+ledger_class: open
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "5.7b; 7 (dilation-epoch flux ledger row)"
+decisions: [D14]
+risk_if_false: >
+  PHY-004 fails, and with it the ONLY live branch of OPN-003's transient trilemma. The
+  light-travel and transient problems would both revert to being carried by an external
+  framework the paper merely forward-references (OPN-012). This is the load-bearing
+  calculation of the entire chronology limb.
+notes: >
+  THIS IS A WELL-POSED, DEMANDING, AND IMMEDIATELY ATTEMPTABLE CALCULATION, which
+  distinguishes it sharply from OPN-002 — it needs no new concept, only the integration of
+  the incident flux over a candidate dilation history against a habitability bound. IT MAY
+  WELL COME OUT FATAL, and the programme should want to know that early rather than build
+  further on top of it.
+  A FALSIFIABLE TEST THAT CAN OVERRULE THE PROPOSAL IS WORTH MORE THAN THE ARGUMENT FOR IT.
+  D14 was approved on the strength of a structural argument; this claim is the test of that
+  argument, and it should be run before PHY-004 accumulates any more dependents.
+  PRIOR ART IS OWED AND UNVERIFIED: Humphreys-class white-hole cosmologies reached the
+  near-critical regime via horizon structure and were criticized on closely related
+  grounds. The paper must cite them, verify against primaries, and STATE THE DIFFERENCES
+  rather than quietly reinventing a position with a known critical literature.

@@ -1,0 +1,34 @@
+id: OPN-006
+name: Non-emptiness of the admissibility set is unproven, and R is undeclared
+statement: >
+  Paper §9's P4 asserts that A_C(R) is non-empty, to be demonstrated constructively for
+  the declared toy models. Neither half is in place: no toy model has been constructed
+  (§10 T1 and T2 are stubs with no numerical approach or constraint-solver choice), and R
+  ITSELF HAS NEVER BEEN WRITTEN DOWN as an enumerated set — Def. 3.3 requires it in
+  advance of evaluation and the paper supplies one example plus no roster. Gate G2 is
+  therefore unpassed, and G1 is unchecked.
+tier: 2
+role: open
+proof_status: open
+epistemic_status: open
+depends_on:
+  - claim_id: DEF-002
+    dependency_type: formal
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "9 (P4); 10; 3 (Def. 3.3); 13"
+risk_if_false: >
+  Empty admissibility is the programme's cleanest and most self-controlled falsification
+  condition, and it is currently uncheckable in both directions: FCD can neither be
+  falsified by it nor supported by it. Meanwhile G2 unpassed means the programme has not
+  demonstrated that constraint-satisfying functionally specified Cauchy data EXIST at all.
+notes: >
+  DECLARING R IS THE SINGLE HIGHEST-LEVERAGE UNBLOCKED TASK IN THE PROGRAMME and it is
+  also the least glamorous. It gates: this claim, the G1 consistency check, OPN-004's MDL
+  estimate (which cannot measure K(R) without R), and OPN-001's boundary statement. It
+  requires no new physics and no new mathematics. It requires writing a list.
+  THE ORDER MATTERS AND THE NATURAL INSTINCT IS WRONG. The instinct is to build the toy
+  models first and derive R from what turns out to be constructible; that inverts the
+  Def. 3.3 requirement that R be declared IN ADVANCE, and it is Guard 2 violation by
+  workflow rather than by intent. Write R down first, then attempt T2 (the simpler binary
+  stellar constraint problem) before T1.

@@ -1,0 +1,34 @@
+id: OPN-013
+name: The constants-of-nature partition is unexecuted
+statement: >
+  D11 decided that dimensionless constants are partitioned by the Def. 3.8 test —
+  anthropic-sensitive constants entering R and the concentrated prior, the remainder
+  standing as open parameters of the deployed lawset claimed neither as necessary nor as
+  designed. The decision is approved; the partition has not been carried out. No constant
+  has actually been assigned to either side.
+tier: 2
+role: open
+proof_status: open
+epistemic_status: open
+depends_on:
+  - claim_id: MTH-005
+    dependency_type: logical
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "4 Remark 4.2; 13"
+decisions: [D11]
+risk_if_false: >
+  The compression claim and the Bayesian prior drift apart — which is the specific failure
+  Remark 4.2 says the partition exists to prevent. K(R)'s target is unfixed, so OPN-004's
+  MDL estimate cannot run against a stable definition of R.
+notes: >
+  D11 ALSO REJECTED A TEMPTING MOVE AND THE REJECTION IS WORTH PRESERVING: deriving the
+  constants from AXM-001's triadic ground. No such derivation exists, and NECESSITY
+  WITHOUT DERIVATION IS EXPOSURE WITHOUT PAYOFF — the programme would inherit the burden
+  of explaining every constant while gaining no predictive content. Declining an available
+  strengthening because it cannot be cashed is the correct call and an unusual one.
+  THE PARTITION CUTS BOTH WAYS ON G6 and the estimate must carry both effects: folding
+  anthropic-sensitive constants into R LENGTHENS K(R) while EXTENDING generative scope.
+  Reporting only the scope gain would be the flattering half of a two-sided ledger entry.
+  BLOCKED IN PRACTICE ON OPN-006: constants cannot be assigned to R before R exists as an
+  enumerated set.

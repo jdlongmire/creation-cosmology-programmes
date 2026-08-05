@@ -1,0 +1,36 @@
+id: MTH-001
+name: Methodological designism
+statement: >
+  The investigative posture under which natural systems may be examined as engineered
+  systems: deployment-architecture hypotheses are admissible, and are evaluated by the
+  same gates, ledger and falsification conditions as any rival. MD is DERIVED from
+  AXM-001 rather than stipulated — the logical member of the triad grounds
+  intelligibility, the informational member grounds specification, the actionable member
+  grounds actualization by intent as an admissible causal category. Methodological
+  naturalism accepts the first two in practice and excludes the third by convention.
+tier: 0
+role: derived
+proof_status: prose_only
+epistemic_status: argued
+depends_on:
+  - claim_id: AXM-001
+    dependency_type: logical
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "2.1 (Def. 2.2); 2.2; 2.4"
+decisions: [D6, D7]
+risk_if_false: >
+  Without the derivation MD is a stipulation, and a stipulated methodology is exactly
+  what the programme accuses MN of being. The charge would then be symmetric and the
+  demarcation objection (paper §12.5) would land.
+notes: >
+  TWO GUARDS SHIP WITH THIS CLAIM AND BOTH CUT AGAINST IT. (1) The historical argument
+  (§2.3: Kepler, Boyle, Newton's General Scholium) cuts only NEGATIVELY — it shows MN is
+  optional, and does not by itself justify MD. Confidence is HIGH that the primary texts
+  support the weak characterization and MEDIUM on any stronger causal thesis about why
+  science arose where it did; the paper is instructed to keep the claim at the weaker
+  level. (2) MD must never function as an explanation-stopper: "designed" is a
+  constraint on admissible initial data, never a substitute for a mechanism or a ledger
+  classification, and MTH-003 is binding on the programme's own advocates.
+  The positive justification is pragmatic and symmetric with how MN is actually
+  defended — explanatory performance — which routes into MTH-002.

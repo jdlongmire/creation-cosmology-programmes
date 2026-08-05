@@ -1,0 +1,55 @@
+id: PHY-004
+name: Relativistic time structure — differential proper time from metric inhomogeneity
+statement: >
+  Metric inhomogeneity in B_C produces differential proper time along worldlines, so that
+  gravitational dilation permits a short proper-time history in the mature sector to
+  coexist with long proper-time histories in the deep cosmos, preserving the dynamical
+  status of the microwave background and satisfying the constraint equations throughout.
+  This partially internalizes the external chronology dependency: the synchrony and
+  dilation machinery becomes a realization of a general-relativistic resource rather than
+  an external patch.
+tier: 2
+role: derived
+proof_status: open
+epistemic_status: conjectured
+depends_on:
+  - claim_id: DEF-001
+    dependency_type: formal
+  - claim_id: PHY-003
+    dependency_type: formal
+ledger_class: B
+necessity: coherence
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "5.7; 12.6"
+decisions: [D14, D5]
+risk_if_false: >
+  The light-travel problem and the transient-signal problem both revert to being carried
+  entirely by an external framework the paper only forward-references (OPN-012), and
+  §5.6b's transient trilemma loses its one live branch — every observed extra-sector
+  transient would then be a counterexample to the in-transit sub-branch rather than a
+  genuine post-deployment event in long deep-cosmos proper time.
+notes: >
+  THREE GUARDS SHIP WITH THIS CLAIM AND THE FIRST TWO ARE ADVERSARIAL.
+  (a) NO GAUGE FALLACY. Foliation choice alone is pure gauge and alters no observable.
+  The physical resource is differential proper time from metric inhomogeneity; slicing is
+  bookkeeping. B_C must ACTUALLY CONTAIN the potential structure that produces the
+  differential aging, and that structure enters the ledger as an observable-laden
+  commitment rather than as a description convenience. A version of this claim that
+  cashes out as "choose a different time slicing" is refuted before it starts.
+  (b) MAGNITUDE AND SIDE EFFECTS ARE ADMISSIBILITY CONSTRAINTS, NOT FOOTNOTES. A
+  mature-sector-to-deep-cosmos proper-time ratio of order 10^5 to 10^6 requires
+  near-critical potentials with Phi/c^2 approaching unity — the regime prior dilation
+  cosmologies reached via horizon structure (Humphreys-class white-hole models: PRIOR ART
+  TO CITE, VERIFY, AND DIFFERENTIATE FROM). Incoming deep-cosmos radiation during the
+  high-dilation epoch arrives time-compressed and blueshifted, so flux and thermal loading
+  on the mature sector CONSTRAIN admissible dilation histories, and the observed 2.725 K
+  sky constrains the integrated redshift history. OPN-009 carries this as an open
+  problem because the constraint may well be fatal and has not been evaluated.
+  (c) SCOPE. This addresses the light-travel and transient problems. It does NOT address
+  D12 and in fact SHARPENS it: short mature-sector proper time makes locally recorded long
+  chronometer readings harder to classify, not easier. The two hardest problems do not
+  share this solution candidate, and every summary of this section must say so.
+  THE IMPLIED PREFERRED LOCATION is a liability and a potential asset simultaneously —
+  it interfaces with the P6 boundary-imprint prediction class (OPN-007) as a possible
+  generator of dipole and gradient signatures.

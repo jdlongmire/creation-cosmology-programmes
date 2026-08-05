@@ -1,0 +1,51 @@
+id: PHY-003
+name: Light-cone initial data on the pre-recombination branch
+statement: >
+  The radiation field and metric configuration on Sigma_C are specified so that
+  observers in the mature sector receive a coherent, functionally adequate sky, with the
+  arrangement attributed to R rather than to a deep evolutionary timeline. The E-mode
+  fork is resolved to the PRE-RECOMBINATION branch: B_C carries the pre-recombination
+  thermal and perturbation state, and last scattering is a genuine dynamical event.
+  Boundary encoding of an already free-streaming, polarization-bearing radiation field
+  (Branch A) is REJECTED as inadmissible under the ledger rule. In-transit light is
+  restricted to steady illumination at most.
+tier: 2
+role: derived
+proof_status: open
+epistemic_status: conjectured
+depends_on:
+  - claim_id: DEF-001
+    dependency_type: formal
+  - claim_id: MTH-003
+    dependency_type: logical
+  - claim_id: EXT-003
+    dependency_type: empirical
+ledger_class: "B+D"
+necessity: coherence
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "5.6; 12.6"
+decisions: [D13, D5]
+risk_if_false: >
+  If the pre-recombination branch proves unworkable, the only remaining branch is the
+  one already ruled inadmissible, and the CMB becomes an observation the programme
+  cannot classify. Under MTH-003 an unclassifiable observable cannot be claimed as
+  support — but the CMB is not optional, so the failure would not be a lost talking
+  point; it would be a gate G4 failure on the best-measured dataset in cosmology.
+notes: >
+  THE DECOMPOSITION IS THE CONTENT AND IT MUST STAY EXPLICIT. B: the pre-recombination
+  thermal and perturbation state, plus steady illumination in transit. D: last
+  scattering, acoustic peak structure, polarization, and everything downstream of them.
+  THE EXPENSIVE BRANCH WAS TAKEN ON PURPOSE. Branch A was cheaper and the programme's own
+  ledger rule forbade it (EXT-003). The accepted cost, named in D13: the chronology
+  machinery becomes LOAD-BEARING for last scattering and for every observed transient.
+  TWO OBLIGATIONS REMAIN UNDISCHARGED. (c) The initial radiation stress-energy and any
+  gravitational-wave or curvature content must satisfy the Hamiltonian and momentum
+  constraints JOINTLY with the created collisionless component and the mature-sector
+  data — not yet demonstrated. (d) Any synchrony or dilation machinery invoked must MESH
+  with the initial radiation data rather than conflict with it; PHY-004 is the attempt to
+  internalize this, and OPN-012 records what is still carried by forward reference.
+  COMPRESSION EXPOSURE (§5.6c): "observationally coherent incoming light cone" is short;
+  the particular galaxies, fluxes and events are not. Detail exceeding functional
+  necessity must be classified as seed-sector dynamics or MTH-005 is spent rather than
+  supported.

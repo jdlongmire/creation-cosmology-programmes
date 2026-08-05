@@ -1,0 +1,29 @@
+id: EXT-004
+name: Candidate gravitational-entropy functionals
+statement: >
+  A class of proposals in the literature defines a gravitational entropy functional built
+  from the Weyl and Ricci curvature invariants, constructed so that the functional
+  vanishes in conformally flat (Weyl-zero) configurations and grows with Weyl dominance.
+  Clifton-Ellis-Tavakol type proposals are representative of the class.
+tier: 2
+role: imported
+proof_status: imported
+epistemic_status: conjectured
+external_citations:
+  - "Clifton, T., Ellis, G.F.R. and Tavakol, R. (2013) 'A gravitational entropy proposal', Classical and Quantum Gravity 30(12), 125009. UNVERIFIED"
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "3 (Def. 3.9)"
+decisions: [D10]
+risk_if_false: >
+  DEF-003's model-internal definition loses its anchor in the literature and becomes a
+  bespoke definition adopted because it gives the programme the answer it wants — which
+  is a fair characterization if no independent candidate class exists.
+notes: >
+  epistemic_status is `conjectured` because THERE IS NO SETTLED DEFINITION OF
+  GRAVITATIONAL ENTROPY in general relativity; the candidate class is a live research
+  area with competing proposals and no consensus. The programme's honest position is
+  that it borrows a contested construct, declares which member it uses, and holds the
+  conclusion conditionally on that choice.
+  THE SPECIFIC FUNCTIONAL IS NOT YET FIXED and the citation is UNVERIFIED. Both are
+  blocking for quantitative use.

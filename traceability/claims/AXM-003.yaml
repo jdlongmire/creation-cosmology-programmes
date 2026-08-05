@@ -1,0 +1,34 @@
+id: AXM-003
+name: Functional maturity, scoped by revealed function
+statement: >
+  Divine creative action characteristically produces immediately operational systems.
+  Maturity claims are SCOPED: the earth-facing sector is initialized mature; the deep
+  cosmos receives seed initialization with genuine subsequent dynamics. The scope is set
+  by A2's revealed function, not by explanatory convenience.
+tier: 1
+role: bridge
+proof_status: axiomatized
+epistemic_status: argued
+depends_on:
+  - claim_id: AXM-002
+    dependency_type: exegetical
+  - claim_id: AXM-001
+    dependency_type: logical
+necessity: strong
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "4 (A3); 4 Remark 4.1"
+risk_if_false: >
+  This is the architectural bridge: every empirical claim in the programme lives
+  downstream of it. Without scoped maturity there is no principled boundary between what
+  is encoded in B_C and what evolves, and the ledger's B/D distinction (MTH-003) has
+  nothing to be principled ABOUT.
+notes: >
+  THE WORD "SCOPED" CARRIES THE WHOLE WEIGHT. Unscoped maturity is the Omphalos position
+  and is unfalsifiable, because any observation can be absorbed by asserting it was
+  created that way. The scope is what converts the axiom into an architecture with
+  costs: it is why the JWST early-structure observations are DECLINED as support
+  (MTH-007), why extra-sector transients are a genuine open problem (OPN-003) rather
+  than an encoding opportunity, and why D12 is hard instead of trivial. An axiom whose
+  chief function is to generate the programme's hardest problems is not doing
+  apologetic work.

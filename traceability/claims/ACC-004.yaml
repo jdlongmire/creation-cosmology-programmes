@@ -1,0 +1,41 @@
+id: ACC-004
+name: Dark energy as relaxation rather than a tuned constant
+statement: >
+  The observed accelerating expansion is accounted for by a scalar field relaxing from
+  creation-fixed initial conditions, which removes the need to tune a bare cosmological
+  constant to ~120 orders of magnitude below its natural scale: the present effective
+  Lambda is where the relaxation has got to, not a fundamental parameter.
+tier: 2
+role: accommodation
+proof_status: prose_only
+epistemic_status: conjectured
+depends_on:
+  - claim_id: PHY-002
+    dependency_type: logical
+ledger_class: D
+necessity: coherence
+forbids: "none"
+rival_account: >
+  Quintessence programmes make the identical move within standard cosmology and have for
+  decades, so the relaxation idea is not FCD's and confers no advantage; FCD's only
+  distinctive contribution is that the initial condition is DECLARED rather than derived,
+  which is a weaker position, not a stronger one. Meanwhile the bare-constant option
+  remains observationally excellent: w is measured consistent with -1, and the tuning
+  problem is a naturalness complaint rather than an empirical failure. Anthropic
+  selection within a landscape is the rival's standard response and is not obviously
+  worse than declaring the value in R.
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "5.3; 9 (P2)"
+risk_if_false: "Nothing downstream. Accommodations carry no load in the ladder."
+notes: >
+  `forbids: none` FOR A SPECIFIC AND REMEDIABLE REASON: the relaxation family is
+  undeclared (PHY-002, OPN-005), and while it is undeclared the claim excludes no w(z)
+  whatever. THE MOMENT THE FAMILY IS DECLARED THIS CLAIM SHOULD BE PROMOTED TO
+  role: prediction WITH A `falsifies` CONDITION — it is the single most promotable entry
+  in the ledger and the only accommodation here with a clear path off the
+  non-progressive list.
+  THE PATH IS TIME-LIMITED. DESI-class results are tightening w(z) now, and a family
+  declared after the data lands is an accommodation no matter how sincerely it was held.
+  Guard 2 cannot distinguish the two retrospectively. Declaring late costs the programme
+  the prediction permanently.

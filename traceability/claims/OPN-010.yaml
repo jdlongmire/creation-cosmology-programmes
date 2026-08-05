@@ -1,0 +1,46 @@
+id: OPN-010
+name: The relation to the CAC programme is undischarged
+statement: >
+  Creation Actualization Cosmology (CAC) is a separately standing research programme with
+  an overlapping hard core, a shared ontological ground, and an explicit statement that
+  its central open problem is the absence of a likelihood function. FCD's Section 8 is a
+  likelihood-shaped object. The formal relation between the two programmes — core nesting,
+  belt ownership, and which repository is the record for shared content — has been stated
+  in prose (relation-to-cac.md) and not discharged in machinery.
+tier: 2
+role: open
+proof_status: open
+epistemic_status: open
+depends_on:
+  - claim_id: AXM-002
+    dependency_type: logical
+  - claim_id: AXM-003
+    dependency_type: logical
+source_documents:
+  - doc: relation-to-cac
+    section: "whole document"
+risk_if_false: >
+  Two programmes sharing belt content with no declared owner will drift, and the drift is
+  silent: a revision landed in one repository leaves the other asserting a superseded
+  version with full traceability machinery attesting to it. Worse, the reciprocity
+  instrument becomes gameable — auxiliary structure relocated to a sibling repository
+  reduces the measured burden of both while increasing the actual burden of the joint
+  position.
+notes: >
+  THE CORE NESTING IS THE SUBSTANTIVE FINDING AND IT RUNS THE OPPOSITE WAY FROM THE FIRST
+  IMPRESSION. FCD's AXM-002 asserts the historicity of the creation narrative WITHOUT a
+  chronology commitment; CAC's core adds Day Four as the actualization of the observable
+  heavens, deep time as not necessary, and a Creation Week. CAC's core therefore ENTAILS
+  FCD's and not conversely: FCD is the MORE GENERAL programme and CAC is a specialization
+  of it. A reader can accept FCD while rejecting a young-earth chronology, which is a
+  materially different audience.
+  THE CONSEQUENCE THAT MATTERS: OPN-002's branch (a), real elapsed local time, is
+  AVAILABLE TO FCD and is NOT available to CAC. FCD can take the branch its sibling
+  cannot, and if it ever does, the two programmes genuinely part company rather than
+  merely diverging in emphasis.
+  WHAT IS ACTUALLY OWED. (1) A declared owner for each piece of shared belt content —
+  light-travel, chronometers, the dark sector, the entropy relocation — so that a
+  revision has one home. (2) A statement, on CAC's side as well as this one, that the
+  cores nest; CAC's registry does not currently record it. (3) A decision on whether
+  FCD's Section 8 is offered as an answer to CAC's OPN-011, which is JD's call to make
+  and not this repository's to assume.

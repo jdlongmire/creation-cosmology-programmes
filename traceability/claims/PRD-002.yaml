@@ -1,0 +1,51 @@
+id: PRD-002
+name: Intelligent life is confined to the mature earth-facing sector
+statement: >
+  Intelligent life exists only within the declared mature sector. Under scoped functional
+  necessity, intelligence exists where R declares it; the seed-initialized deep cosmos
+  carries no such requirement, and nothing in the deployment architecture places
+  intelligence outside the sector.
+tier: 3
+role: prediction
+proof_status: prose_only
+epistemic_status: conjectured
+depends_on:
+  - claim_id: MTH-004
+    dependency_type: logical
+  - claim_id: AXM-003
+    dependency_type: logical
+ledger_class: B
+discriminating: true
+falsifies: >
+  INDEPENDENTLY CONFIRMED EXTRASOLAR INTELLIGENCE OR A TECHNOSIGNATURE ORIGINATING
+  OUTSIDE THE DECLARED SECTOR. "Independently confirmed" means verification by multiple
+  independent instruments and teams with anthropogenic and instrumental origins excluded.
+  "Outside the declared sector" AWAITS THE D3 BOUNDARY STATEMENT (OPN-001); until that
+  lands, the operational proxy is any confirmed extrasolar origin. The dependence is
+  material rather than pedantic: without a boundary the falsifier is not fully
+  operationalized, and the claim is that much less exposed than it appears.
+risk_if_false: >
+  Refutation removes one of the programme's two predictions about nature and, more
+  seriously, falsifies the SCOPING in AXM-003 — the architectural bridge on which every
+  empirical claim in the programme sits. A confirmed extrasolar intelligence would not
+  merely subtract a prediction; it would force a rebuild of the mature-sector/seed-sector
+  partition itself.
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "9 (P5); 8.3; 7 (ledger row)"
+decisions: [D8, D3]
+notes: >
+  THE CONFIRMATION SIDE IS NEARLY WORTHLESS AND THE PAPER IS INSTRUCTED TO SAY SO PLAINLY.
+  Cosmic silence is multiply realizable under naturalist models — rare-earth constraints,
+  great-filter arguments, and the sheer difficulty of detection all predict exactly what
+  is observed. Continued silence therefore yields only weak incremental support. The
+  claim's evidential weight is carried ALMOST ENTIRELY BY ITS FALSIFICATION EXPOSURE. The
+  asymmetry is Popperian rather than Bayesian, and overclaiming from silence would be a
+  straightforward abuse of the ledger.
+  SCOPE QUESTION DELIBERATELY LEFT OPEN (D8, OPN-008): whether FCD also predicts the
+  ABSENCE OF NON-INTELLIGENT LIFE — biosignatures — outside the sector, or is silent on
+  it. The two answers have very different exposure profiles, and biosignature detection is
+  a far nearer-term prospect than technosignature detection. Answering it soon is the
+  cheapest available way to increase the programme's exposure; leaving it open past the
+  point where atmospheric spectroscopy starts returning results would be indistinguishable
+  from waiting to see.

@@ -1,0 +1,36 @@
+id: EXT-001
+name: Penrose initial-state phase-space volume estimate
+statement: >
+  Penrose estimates the phase-space volume of an initial state compatible with our
+  universe's thermodynamic history at one part in 10^(10^123), computed against the
+  Liouville measure with the Bekenstein-Hawking entropy bounding the accessible volume.
+  Penrose treats the condition as a boundary hypothesis REQUIRING EXPLANATION (the Weyl
+  curvature hypothesis) and proposes conformal cyclic cosmology to supply it.
+tier: 2
+role: imported
+proof_status: imported
+epistemic_status: conjectured
+external_citations:
+  - "Penrose, R. (1979) 'Singularities and time-asymmetry', in Hawking & Israel (eds.) General Relativity: An Einstein Centenary Survey. UNVERIFIED"
+  - "Penrose, R. (1989) The Emperor's New Mind. UNVERIFIED - locate the 10^(10^123) passage and quote directly"
+  - "Penrose, R. (2004) The Road to Reality. UNVERIFIED"
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "8.1 worked instance"
+decisions: [D10]
+risk_if_false: >
+  ACC-001 loses its quantitative force and retains only its qualitative form (the
+  initial state was thermodynamically special), which is far weaker and much more widely
+  conceded.
+notes: >
+  ADMITTED AS A CONDITIONAL QUANTITATIVE PREMISE, NOT AS AN ESTABLISHED RESULT — this is
+  the D10 scoping and it is deliberate. epistemic_status is `conjectured` because the
+  figure is contested: it depends on the Liouville measure being the right measure and
+  on the Bekenstein-Hawking bound applying as used, and the counter-literature disputes
+  both. The paper's standing instruction is to REPORT THE DISPUTE AND NOT SMOOTH IT.
+  ALL THREE CITATIONS ARE UNVERIFIED AGAINST PRIMARIES. Quoting a famous number through
+  secondary characterization is exactly the failure the programme's source protocol
+  exists to prevent, and the number is famous enough that the temptation is real.
+  SEPARATELY WORTH STATING: inflation RELOCATES rather than removes the problem, since
+  the pre-inflationary patch itself requires low-entropy conditions. That point is
+  Penrose's own and is not FCD's contribution.

@@ -1,0 +1,43 @@
+id: DEF-003
+name: Creation-boundary Weyl condition
+statement: >
+  Sigma_C satisfies C_abcd ~ 0: Weyl curvature small relative to the Ricci curvature
+  sourced by the created matter content. Gravitational entropy S_grav is defined
+  MODEL-INTERNALLY by a declared functional drawn from the candidate class in the
+  literature (Clifton-Ellis-Tavakol type proposals). Under any member of the class that
+  vanishes with Weyl curvature, the deployment state is a low-gravitational-entropy
+  state.
+tier: 2
+role: derived
+proof_status: prose_only
+epistemic_status: conjectured
+depends_on:
+  - claim_id: DEF-001
+    dependency_type: formal
+  - claim_id: MTH-004
+    dependency_type: logical
+  - claim_id: EXT-004
+    dependency_type: formal
+necessity: strong
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "3 (Def. 3.9); 8.1 worked instance"
+decisions: [D10]
+risk_if_false: >
+  ACC-001, the programme's one worked instance of the relocation pattern, rests on this
+  definition. If no member of the candidate functional class supports the identification
+  of low Weyl curvature with low gravitational entropy, the entropy argument becomes a
+  bare assertion that the initial state was special.
+notes: >
+  HELD CONDITIONALLY AND SAID SO. The identification of low Weyl curvature with low
+  gravitational entropy is a DECLARED MODEL-INTERNAL DEFINITION, not an established
+  result — there is no agreed definition of gravitational entropy in the literature. The
+  argument's DIRECTION survives any functional in the class; the EXPONENT in the
+  associated quantitative premise is estimate-specific and belongs to EXT-001.
+  THE SPECIFIC FUNCTIONAL IS NOT YET FIXED (§3 Def. 3.9 TODO) and the Clifton-Ellis-
+  Tavakol reference is UNVERIFIED against the primary. Both are blocking for any
+  quantitative use of ACC-001.
+  STRONG NECESSITY IS CLAIMED AND ARGUED: any R containing functioning thermodynamic
+  systems requires an entropy gradient, and an entropy gradient requires a low-entropy
+  past boundary. The condition therefore derives from R and not from O, which is what
+  Guard 2 requires of it.

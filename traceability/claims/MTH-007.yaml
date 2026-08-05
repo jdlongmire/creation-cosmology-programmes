@@ -1,0 +1,34 @@
+id: MTH-007
+name: Ledger restraint — the declined JWST claim
+statement: >
+  Early-massive-galaxy observations from JWST are frequently offered as support for
+  mature creation. The ledger DECLINES the claim. "Unexpectedly mature" is defined
+  relative to the rival's structure-formation timeline, and scoped functional necessity
+  does not assign the deep cosmos strong-necessity maturity — the deep cosmos is
+  seed-initialized under AXM-003. The example is retained precisely because the
+  classification rules bind against the programme's own apparent interests.
+tier: 0
+role: derived
+proof_status: prose_only
+epistemic_status: argued
+depends_on:
+  - claim_id: MTH-003
+    dependency_type: logical
+  - claim_id: MTH-004
+    dependency_type: logical
+ledger_class: declined
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "11; 7 (ledger row)"
+risk_if_false: >
+  Nothing downstream breaks if the restraint is abandoned — which is exactly why it is
+  registered. The cost of abandoning it is not structural but evidential: the programme
+  would acquire a popular talking point and lose the only demonstration it currently has
+  that its anti-accommodation rules are more than decorative.
+notes: >
+  REGISTERED AS A METHODOLOGICAL CLAIM RATHER THAN AS AN ACCOMMODATION, deliberately. It
+  is not an accommodation the programme made; it is one it refused, and counting it in
+  the accommodation ledger would inflate a number that is supposed to be uncomfortable.
+  A reader checking whether the anti-accommodation machinery ever actually fires should
+  be pointed here and at OPN-002, which are the two places it has fired against
+  something the programme wanted.

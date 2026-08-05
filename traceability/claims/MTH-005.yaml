@@ -1,0 +1,42 @@
+id: MTH-005
+name: Generative compression as the design claim
+statement: >
+  The design-relevant claim is K(R) << K(O): the declared requirement set is radically
+  shorter in description length than the observation set it organizes, where K is
+  Kolmogorov complexity approximated in practice by minimum description length. Gates
+  G1-G5 establish POSSIBILITY; G6 establishes NON-ARBITRARINESS, and G6 is therefore the
+  load-bearing element of the design claim.
+tier: 2
+role: derived
+proof_status: open
+epistemic_status: conjectured
+depends_on:
+  - claim_id: MTH-002
+    dependency_type: logical
+  - claim_id: AXM-001
+    dependency_type: logical
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "3 (Def. 3.7); 6 (G6, Remark 6.1); 8.1; 8.5"
+decisions: [D11]
+risk_if_false: >
+  If K(R) is not much less than K(O), the deployment state is an elaborate restatement
+  of the observations rather than a generative account of them, the Occam-factor argument
+  of §8.1 inverts, and the programme loses the Bayesian comparison to the rival it was
+  constructed to beat.
+notes: >
+  ASSERTED AND UNMEASURED, WHICH IS THE PROGRAMME'S LARGEST SINGLE DEBT. epistemic_status
+  is `conjectured` and proof_status `open` deliberately: no estimate of either side
+  exists. OPN-004 is the task; until it runs, G6 is a claim the programme makes about
+  itself with no number behind it, and every §8.1 parsimony argument is conditional on
+  a quantity nobody has computed.
+  TWO KNOWN COMPLICATIONS, RECORDED NOW. (1) Guard 1 (MTH-006) requires the comparison be
+  run at the same descriptive level on both sides: FCD's REALIZED B_C is enormously
+  detailed as raw data and its low complexity is a claim about the GENERATIVE
+  description only. (2) D11's constants partition cuts both ways — folding
+  anthropic-sensitive constants into R lengthens K(R) while extending generative scope,
+  and the estimate must account for both effects rather than the flattering one.
+  THE LIGHT CONE IS WHERE THIS CLAIM IS MOST EXPOSED. "Observationally coherent incoming
+  light cone" is short; the particular galaxies, fluxes and events are not. Detail
+  exceeding functional necessity must be classified as seed-sector dynamics or the
+  compression claim is SPENT rather than supported (§5.6c).

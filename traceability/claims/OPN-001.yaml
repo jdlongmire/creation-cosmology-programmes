@@ -1,0 +1,38 @@
+id: OPN-001
+name: The sector boundary has no formal statement
+statement: >
+  Where and how the mature earth-facing sector transitions to the seed-initialized deep
+  cosmos has not been formally stated, nor has it been decided whether the boundary is an
+  axiom, a scoped restriction, or an open problem in its own right (D3). The partition is
+  invoked throughout the programme and defined nowhere.
+tier: 2
+role: open
+proof_status: open
+epistemic_status: open
+depends_on:
+  - claim_id: MTH-004
+    dependency_type: logical
+  - claim_id: AXM-003
+    dependency_type: logical
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "12.4; 9 (P6); 9 (P5)"
+decisions: [D3]
+risk_if_false: >
+  This is now LOAD-BEARING rather than tidy-up. PRD-002's falsifier says "outside the
+  declared sector" and there is no declared sector, so the programme's second prediction
+  is not fully operationalized. OPN-007's entire prediction class is blocked on it. And
+  without a boundary statement, the mature/seed partition is available to be drawn
+  wherever an awkward observation requires — which is the accommodation objection with a
+  free parameter attached.
+notes: >
+  THE UNDECLARED BOUNDARY IS A HIDDEN FREE FUNCTION AND SHOULD BE COUNTED AS ONE. Every
+  time an observation is assigned to the seed sector rather than the mature sector, a
+  choice is being made that no stated rule constrains. MTH-005's compression claim is
+  affected directly: an unstated partition is not free to specify, and K(R) must include
+  it.
+  DEVELOP THE PROBLEM STATEMENT AND THE PREDICTION CLASS TOGETHER (paper §12.4). The
+  boundary is the programme's clearest liability and a potential observational ASSET at
+  the same time — a formalized boundary either predicts specific low-amplitude signatures
+  or predicts their absence above a declared threshold, and either branch is real
+  content. Solving it as a liability alone wastes it.

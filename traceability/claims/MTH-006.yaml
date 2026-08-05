@@ -1,0 +1,42 @@
+id: MTH-006
+name: The three Bayesian guards
+statement: >
+  The Occam-factor comparison between the naturalist package and R-motivated concentrated
+  priors is bound by three guards. GUARD 1, symmetric accounting: the comparison runs at
+  the same descriptive level on both sides, K(R + laws) against K(naturalist generative
+  package + laws + tuned parameters), with neither side permitted to hide complexity in
+  unexamined foundations. GUARD 2, prior independence: the concentrated prior is
+  legitimate only because R is fixed by AXM-002 independently of the observation set, and
+  no element of R may be reverse-engineered from an observable it is later credited with
+  predicting. GUARD 3, measure problem: claims of "small successful measure" over THEORY
+  space are radically underdetermined and must be stated conditionally or translated into
+  description-length terms, while the phase-space Liouville measure within a fixed theory
+  is comparatively well defined and admits conditional quantitative premises.
+tier: 0
+role: derived
+proof_status: prose_only
+epistemic_status: argued
+depends_on:
+  - claim_id: MTH-005
+    dependency_type: logical
+  - claim_id: MTH-003
+    dependency_type: logical
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "8.1; 8.4"
+decisions: [D9, D10]
+risk_if_false: >
+  Each guard blocks a specific self-inflicted defeat. Without Guard 1 the programme
+  compares its generative description against the rival's realized fit and wins by
+  equivocation. Without Guard 2 the prior is a posterior in disguise and the Occam
+  advantage evaporates entirely. Without Guard 3 the parsimony argument rests on a
+  measure nobody can define, which is the same objection the programme presses against
+  the multiverse (§12.8).
+notes: >
+  GUARD 2 IS A PARAMETRIC-CIRCULARITY CHECK IN THE STRICT SENSE and is the guard most
+  likely to be violated silently, because violating it feels like progress: an element of
+  R quietly tuned to an observation it later "predicts" reads as the model working. The
+  ledger (MTH-003) is the enforcement mechanism and the acyclic dependency graph is the
+  audit. GUARD 3 IS SCOPED, not absolute (D10) — it targets theory-space measures and
+  deliberately does not void the Liouville-measure premise in ACC-001, which is admitted
+  as conditional rather than discarded.

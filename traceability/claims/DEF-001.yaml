@@ -1,0 +1,37 @@
+id: DEF-001
+name: The deployment state as general-relativistic Cauchy data
+statement: >
+  The deployment state is the Cauchy data B_C = (Sigma_C, h_ij, K_ij, Psi, Pi_Psi) on a
+  spacelike creation hypersurface Sigma_C, where h_ij is the induced 3-metric, K_ij the
+  extrinsic curvature, and (Psi, Pi_Psi) the matter fields and their conjugate momenta,
+  SUBJECT TO the Hamiltonian and momentum constraints of general relativity. Sigma_C
+  replaces, rather than evolves from, the classical singularity and the quantum-cosmology
+  boundary; there is no pre-Sigma_C physics within the model.
+tier: 2
+role: derived
+proof_status: prose_only
+epistemic_status: argued
+depends_on:
+  - claim_id: AXM-003
+    dependency_type: logical
+  - claim_id: AXM-004
+    dependency_type: logical
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "3 (Defs. 3.1, 3.2); 5.4; 5.5"
+risk_if_false: >
+  This is the formalization that makes the programme a physics programme rather than an
+  architectural metaphor. Without constraint-satisfying Cauchy data there is no G2 to
+  attempt, no toy-model programme, and no sense in which "created mature" is a
+  mathematically specified state rather than an assertion.
+notes: >
+  THE CONSTRAINT EQUATIONS ARE NOT YET WRITTEN DOWN WITH THE CREATED COMPONENT'S
+  STRESS-ENERGY INCLUDED (§5.4 is a TODO), so `proof_status` is `prose_only` and not
+  `verified`. The formulation is standard 3+1 ADM and carries no novelty; what is novel
+  is the claim that the data are FUNCTIONALLY SPECIFIED rather than dynamically
+  generated, and that claim is what G2 must test.
+  CONTRAST OWED (§5.5, STUB): bounce cosmologies and the Hartle-Hawking no-boundary
+  proposal are rival answers to the same boundary question and the paper currently
+  gestures at them rather than engaging. Questions about "before Sigma_C" are category
+  errors under AXM-001, but saying so is not the same as engaging the rivals, and a
+  referee will not accept the first as a substitute for the second.

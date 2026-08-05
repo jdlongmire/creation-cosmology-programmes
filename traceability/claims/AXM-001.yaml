@@ -1,0 +1,27 @@
+id: AXM-001
+name: Contingency and triadic ground
+statement: >
+  The physical universe is contingent and grounded in a non-contingent source that is
+  necessarily and ontologically logical, informational and actionable — the triadic
+  co-primitives. Assumed here; argued in the LRT and TRT development lines, with the
+  negative case against the naturalist alternative in NAAN.
+tier: 1
+role: primitive
+proof_status: axiomatized
+epistemic_status: argued
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "4 (A1); 2.2"
+decisions: [D7]
+risk_if_false: >
+  Removing the triadic ground removes the derivation of MTH-001 (methodological
+  designism), which would then have to be stipulated rather than derived, and removes
+  the warrant for treating actualization by intent as an admissible causal category at
+  all. The formal machinery downstream would survive as mathematics and lose its
+  motivation.
+notes: >
+  ACYCLICITY IS LOAD-BEARING HERE. The triad warrants MD's ADMISSIBILITY; the six gates
+  alone adjudicate its PERFORMANCE. Performance confirms the triad only in the ordinary
+  abductive sense in which any successful programme confirms its hard core. No
+  evaluative step may re-enter as a premise, and the dependency graph is checked
+  mechanically for exactly this (paper §2.4, Dependency direction).

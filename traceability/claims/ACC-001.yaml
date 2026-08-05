@@ -1,0 +1,51 @@
+id: ACC-001
+name: The low-entropy boundary as specified initial data
+statement: >
+  The thermodynamically special initial state of the universe is asserted directly as a
+  boundary datum: Sigma_C satisfies the creation-boundary Weyl condition (DEF-003), fixed
+  by R rather than produced dynamically. What the rival must explain as an exponentially
+  improbable dynamical accident, FCD specifies as a feature of the admissible initial
+  data. This is the programme's WORKED INSTANCE of the relocation pattern.
+tier: 2
+role: accommodation
+proof_status: prose_only
+epistemic_status: argued
+depends_on:
+  - claim_id: DEF-003
+    dependency_type: formal
+  - claim_id: EXT-001
+    dependency_type: empirical
+  - claim_id: MTH-004
+    dependency_type: logical
+ledger_class: B
+necessity: strong
+forbids: "none"
+rival_account: >
+  Standard cosmology treats the low-entropy past as a genuine and acknowledged open
+  problem rather than a solved point — Penrose's own Weyl curvature hypothesis and
+  conformal cyclic cosmology, Carroll-Chen, and inflationary measure arguments are all
+  live attempts. Inflation is widely understood to relocate rather than remove the
+  problem, since the pre-inflationary patch itself requires low-entropy conditions. That
+  the rival has an open debt here is precisely why accommodating it is CHEAP: an
+  accommodation of an acknowledged debt distinguishes nothing, because the rival never
+  claimed to have discharged it.
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "8.1 worked instance"
+decisions: [D10]
+risk_if_false: "Nothing downstream. Accommodations carry no load in the ladder."
+notes: >
+  NON-PROGRESSIVE BY CONSTRUCTION and recorded as such: the low-entropy past was known
+  long before the claim, and `forbids: none` is the honest entry. What would promote it
+  to a prediction is a QUANTITATIVE consequence of specified initial order that
+  continuous-history cosmology does not permit — nobody has found one.
+  IT IS STILL THE STRONGEST ACCOMMODATION IN THE LEDGER, for one reason worth naming: it
+  is the only one carrying `necessity: strong` with an argument behind it. Any R
+  containing functioning thermodynamic systems requires an entropy gradient; an entropy
+  gradient requires a low-entropy past boundary; the condition therefore derives from R
+  and not from O, which is what Guard 2 demands. The other accommodations in this ledger
+  carry `coherence` and are correspondingly weaker.
+  THREE DISCIPLINES APPLY AND ARE NOT OPTIONAL. (a) The Weyl-entropy identification is a
+  declared model-internal definition held conditionally (DEF-003). (b) The 10^(10^123)
+  figure is a conditional premise under the Liouville measure per the scoped Guard 3
+  (EXT-001). (c) Strong necessity is claimed and argued rather than assumed.

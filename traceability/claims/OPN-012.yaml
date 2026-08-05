@@ -1,0 +1,39 @@
+id: OPN-012
+name: The light-travel debt is carried by forward reference
+statement: >
+  D5 resolved the light-travel-time debt to a FORWARD REFERENCE ONLY: the synchrony and
+  dilation machinery is carried by an external framework rather than developed here. D14
+  partially internalizes this via PHY-004's differential proper time, but the residual —
+  the actual construction of a dilation history meshing with the initial radiation data
+  per §5.6d — remains external and undischarged.
+tier: 2
+role: open
+proof_status: open
+epistemic_status: open
+depends_on:
+  - claim_id: PHY-004
+    dependency_type: logical
+  - claim_id: OPN-003
+    dependency_type: logical
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "5.6d; 5.7; 12.6"
+decisions: [D5, D14]
+risk_if_false: >
+  A paper claiming self-containment (D16) that forward-references its answer to the first
+  objection every reader raises is not self-contained. The gap is at the most-scrutinized
+  point in the argument.
+notes: >
+  D16 DECLARED THIS PAPER THE SOLE PUBLIC ARTIFACT AND SELF-CONTAINED. D5 leaves the
+  light-travel answer external. Those two decisions are in tension and the tension is
+  recorded here rather than resolved by hoping nobody checks. D14 reduced the tension by
+  making the dilation resource NATIVE to the Cauchy formulation — the machinery becomes a
+  realization of a general-relativistic resource rather than an imported patch — but
+  reduction is not discharge.
+  THE CONCRETE RESIDUAL IS §5.6d: any synchrony or dilation machinery invoked must MESH
+  with the initial radiation data rather than conflict with it. That is a consistency
+  requirement between two pieces of B_C, and it is stated without being demonstrated.
+  Discharging it means exhibiting a single deployment state carrying both the
+  pre-recombination thermal state and the potential structure PHY-004 needs, satisfying
+  the constraints jointly. That is the same demonstration OPN-006 needs for G2, and the
+  two should be attempted together.

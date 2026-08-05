@@ -1,0 +1,370 @@
+{
+  "nodes": [
+    "ACC-001",
+    "ACC-002",
+    "ACC-003",
+    "ACC-004",
+    "AXM-001",
+    "AXM-002",
+    "AXM-003",
+    "AXM-004",
+    "DEF-001",
+    "DEF-002",
+    "DEF-003",
+    "EXT-001",
+    "EXT-002",
+    "EXT-003",
+    "EXT-004",
+    "MTH-001",
+    "MTH-002",
+    "MTH-003",
+    "MTH-004",
+    "MTH-005",
+    "MTH-006",
+    "MTH-007",
+    "OPN-001",
+    "OPN-002",
+    "OPN-003",
+    "OPN-004",
+    "OPN-005",
+    "OPN-006",
+    "OPN-007",
+    "OPN-008",
+    "OPN-009",
+    "OPN-010",
+    "OPN-011",
+    "OPN-012",
+    "OPN-013",
+    "OPN-014",
+    "PHY-001",
+    "PHY-002",
+    "PHY-003",
+    "PHY-004",
+    "PHY-005",
+    "PRD-001",
+    "PRD-002",
+    "PRD-003"
+  ],
+  "edges": [
+    {
+      "from": "ACC-001",
+      "to": "DEF-003",
+      "type": "formal"
+    },
+    {
+      "from": "ACC-001",
+      "to": "EXT-001",
+      "type": "empirical"
+    },
+    {
+      "from": "ACC-001",
+      "to": "MTH-004",
+      "type": "logical"
+    },
+    {
+      "from": "ACC-002",
+      "to": "PHY-001",
+      "type": "logical"
+    },
+    {
+      "from": "ACC-003",
+      "to": "PHY-001",
+      "type": "logical"
+    },
+    {
+      "from": "ACC-003",
+      "to": "EXT-002",
+      "type": "empirical"
+    },
+    {
+      "from": "ACC-004",
+      "to": "PHY-002",
+      "type": "logical"
+    },
+    {
+      "from": "AXM-003",
+      "to": "AXM-002",
+      "type": "exegetical"
+    },
+    {
+      "from": "AXM-003",
+      "to": "AXM-001",
+      "type": "logical"
+    },
+    {
+      "from": "AXM-004",
+      "to": "AXM-001",
+      "type": "logical"
+    },
+    {
+      "from": "DEF-001",
+      "to": "AXM-003",
+      "type": "logical"
+    },
+    {
+      "from": "DEF-001",
+      "to": "AXM-004",
+      "type": "logical"
+    },
+    {
+      "from": "DEF-002",
+      "to": "DEF-001",
+      "type": "formal"
+    },
+    {
+      "from": "DEF-002",
+      "to": "MTH-002",
+      "type": "logical"
+    },
+    {
+      "from": "DEF-003",
+      "to": "DEF-001",
+      "type": "formal"
+    },
+    {
+      "from": "DEF-003",
+      "to": "MTH-004",
+      "type": "logical"
+    },
+    {
+      "from": "DEF-003",
+      "to": "EXT-004",
+      "type": "formal"
+    },
+    {
+      "from": "MTH-001",
+      "to": "AXM-001",
+      "type": "logical"
+    },
+    {
+      "from": "MTH-002",
+      "to": "MTH-001",
+      "type": "logical"
+    },
+    {
+      "from": "MTH-003",
+      "to": "MTH-002",
+      "type": "logical"
+    },
+    {
+      "from": "MTH-004",
+      "to": "MTH-003",
+      "type": "logical"
+    },
+    {
+      "from": "MTH-005",
+      "to": "MTH-002",
+      "type": "logical"
+    },
+    {
+      "from": "MTH-005",
+      "to": "AXM-001",
+      "type": "logical"
+    },
+    {
+      "from": "MTH-006",
+      "to": "MTH-005",
+      "type": "logical"
+    },
+    {
+      "from": "MTH-006",
+      "to": "MTH-003",
+      "type": "logical"
+    },
+    {
+      "from": "MTH-007",
+      "to": "MTH-003",
+      "type": "logical"
+    },
+    {
+      "from": "MTH-007",
+      "to": "MTH-004",
+      "type": "logical"
+    },
+    {
+      "from": "OPN-001",
+      "to": "MTH-004",
+      "type": "logical"
+    },
+    {
+      "from": "OPN-001",
+      "to": "AXM-003",
+      "type": "logical"
+    },
+    {
+      "from": "OPN-002",
+      "to": "PHY-005",
+      "type": "logical"
+    },
+    {
+      "from": "OPN-002",
+      "to": "MTH-004",
+      "type": "logical"
+    },
+    {
+      "from": "OPN-002",
+      "to": "AXM-003",
+      "type": "logical"
+    },
+    {
+      "from": "OPN-003",
+      "to": "PHY-003",
+      "type": "logical"
+    },
+    {
+      "from": "OPN-003",
+      "to": "PHY-004",
+      "type": "logical"
+    },
+    {
+      "from": "OPN-003",
+      "to": "MTH-003",
+      "type": "logical"
+    },
+    {
+      "from": "OPN-004",
+      "to": "MTH-005",
+      "type": "logical"
+    },
+    {
+      "from": "OPN-004",
+      "to": "MTH-006",
+      "type": "logical"
+    },
+    {
+      "from": "OPN-005",
+      "to": "PHY-002",
+      "type": "logical"
+    },
+    {
+      "from": "OPN-006",
+      "to": "DEF-002",
+      "type": "formal"
+    },
+    {
+      "from": "OPN-007",
+      "to": "OPN-001",
+      "type": "logical"
+    },
+    {
+      "from": "OPN-008",
+      "to": "PRD-002",
+      "type": "logical"
+    },
+    {
+      "from": "OPN-009",
+      "to": "PHY-004",
+      "type": "formal"
+    },
+    {
+      "from": "OPN-010",
+      "to": "AXM-002",
+      "type": "logical"
+    },
+    {
+      "from": "OPN-010",
+      "to": "AXM-003",
+      "type": "logical"
+    },
+    {
+      "from": "OPN-011",
+      "to": "MTH-006",
+      "type": "logical"
+    },
+    {
+      "from": "OPN-012",
+      "to": "PHY-004",
+      "type": "logical"
+    },
+    {
+      "from": "OPN-012",
+      "to": "OPN-003",
+      "type": "logical"
+    },
+    {
+      "from": "OPN-013",
+      "to": "MTH-005",
+      "type": "logical"
+    },
+    {
+      "from": "OPN-014",
+      "to": "MTH-003",
+      "type": "logical"
+    },
+    {
+      "from": "OPN-014",
+      "to": "PHY-002",
+      "type": "logical"
+    },
+    {
+      "from": "PHY-001",
+      "to": "DEF-001",
+      "type": "formal"
+    },
+    {
+      "from": "PHY-002",
+      "to": "DEF-001",
+      "type": "formal"
+    },
+    {
+      "from": "PHY-003",
+      "to": "DEF-001",
+      "type": "formal"
+    },
+    {
+      "from": "PHY-003",
+      "to": "MTH-003",
+      "type": "logical"
+    },
+    {
+      "from": "PHY-003",
+      "to": "EXT-003",
+      "type": "empirical"
+    },
+    {
+      "from": "PHY-004",
+      "to": "DEF-001",
+      "type": "formal"
+    },
+    {
+      "from": "PHY-004",
+      "to": "PHY-003",
+      "type": "formal"
+    },
+    {
+      "from": "PHY-005",
+      "to": "MTH-004",
+      "type": "logical"
+    },
+    {
+      "from": "PHY-005",
+      "to": "AXM-003",
+      "type": "logical"
+    },
+    {
+      "from": "PRD-001",
+      "to": "PHY-001",
+      "type": "logical"
+    },
+    {
+      "from": "PRD-002",
+      "to": "MTH-004",
+      "type": "logical"
+    },
+    {
+      "from": "PRD-002",
+      "to": "AXM-003",
+      "type": "logical"
+    },
+    {
+      "from": "PRD-003",
+      "to": "PHY-003",
+      "type": "logical"
+    },
+    {
+      "from": "PRD-003",
+      "to": "EXT-003",
+      "type": "empirical"
+    }
+  ]
+}

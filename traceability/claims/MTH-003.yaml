@@ -1,0 +1,36 @@
+id: MTH-003
+name: Observable ledger and the prohibited explanatory move
+statement: >
+  Every target observable is classified IN ADVANCE as exactly one of (B) a boundary
+  datum encoded in B_C, (D) a dynamical consequence of evolution from B_C, or an
+  explicit decomposition into both with the decomposition stated. A measurement-operator
+  column records how the observable is accessed empirically. UNCLASSIFIED OBSERVABLES
+  MAY NOT BE CLAIMED AS SUPPORT, and no observable may migrate to the boundary column
+  after the fact.
+tier: 0
+role: derived
+proof_status: prose_only
+epistemic_status: argued
+depends_on:
+  - claim_id: MTH-002
+    dependency_type: logical
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "3 (Def. 3.6); 7; 8.4"
+risk_if_false: >
+  This rule and MTH-004 are the entire answer to the accommodation objection. A
+  deployment model that can encode any observation in B_C has a diffuse likelihood and
+  loses the Bayesian comparison on Occam grounds by its own §8.1 argument. Losing this
+  rule does not weaken the programme; it ends it.
+notes: >
+  MECHANIZED, NOT MERELY STATED. The schema requires `ledger_class` on every claim that
+  asserts an observable, and `0-program-methods/ops/ledger_hygiene_check.py` re-reads
+  the paper's §7 table on every build, refusing a row with no class and refusing a claim
+  that cites an `open` row as support. A rule of this importance held only in prose is a
+  rule the programme will break under pressure, and the pressure arrives precisely when
+  a hard observation shows up.
+  SIX ROWS ARE CURRENTLY `open` and therefore currently unusable as support: the Hubble
+  tension, chronometric ratios, white-dwarf cooling and local isochrones, large-scale
+  isotropy statistics, high-redshift steady flux, and extra-sector transients. One row
+  is `declined` (MTH-007). That the open rows include most of the observations a
+  sympathetic reader would want to claim is the rule working as designed.

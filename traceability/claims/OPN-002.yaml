@@ -1,0 +1,50 @@
+id: OPN-002
+name: Chronometric concordance without strong-necessity cover
+statement: >
+  Radiometric chronometric structure inside the mature sector — accumulated STABLE
+  daughters (Pb-206, Pb-207, Ar-40), isochron slopes across co-genetic minerals, and
+  cross-system concordance among independent decay constants — is excess specification
+  with no strong-necessity argument covering it. Stable daughters contribute nothing to
+  the thermal function that licenses the parent inventory (PHY-005), and isochron methods
+  are insensitive to initial daughter composition BY CONSTRUCTION, so reproducing an
+  observed slope requires correlated ratios arranged across minerals with no functional
+  role whatever.
+tier: 2
+role: open
+proof_status: open
+epistemic_status: open
+depends_on:
+  - claim_id: PHY-005
+    dependency_type: logical
+  - claim_id: MTH-004
+    dependency_type: logical
+  - claim_id: AXM-003
+    dependency_type: logical
+ledger_class: open
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "12.7; 7 (chronometric ratios ledger row)"
+decisions: [D12, D15]
+risk_if_false: >
+  This sits INSIDE the sector where maturity is claimed most strongly, which is what makes
+  it the hardest problem the programme has. If no admissible resolution exists, either
+  MTH-004 must be relaxed — which ends the programme's answer to the accommodation
+  objection — or AXM-003's scoping must be rethought. Neither is a small repair.
+notes: >
+  THE PROBLEM IS NARROWED, NOT SOFTENED (D15). The thermal inventory is licensed; the
+  concordance structure is not. Narrowing sharpened the problem by removing the part that
+  had an answer and leaving the part that does not.
+  ONE EXIT IS CLOSED FROM THE INSIDE. Accelerated decay is the standard move and PHY-005
+  makes it INTERNALLY INCONSISTENT with R: compressing the integrated decay energy into a
+  short chronology is catastrophically anti-functional, cooking the thing the heat was
+  fine-tuned to sustain. The exit is not merely debt-laden; it is self-defeating, and the
+  programme closed it on its own premises rather than under external pressure.
+  TWO LIVE BRANCHES REMAIN, AND NEITHER EXISTS YET. (a) Real elapsed local time, which
+  requires rethinking AXM-003's scoping — available to FCD in a way it is NOT available
+  to the sibling CAC programme, because FCD's AXM-002 asserts historicity WITHOUT a
+  chronology commitment (see relation-to-cac.md). (b) An as-yet-unidentified
+  strong-necessity argument covering the concordance structure itself. As of this draft
+  neither has been supplied, and the paper says so without smoothing.
+  PHY-004 DOES NOT HELP AND MAKES IT WORSE. Short mature-sector proper time makes locally
+  recorded long chronometer readings HARDER to classify, not easier. The two hardest
+  problems do not share a solution candidate.

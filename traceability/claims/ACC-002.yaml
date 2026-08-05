@@ -1,0 +1,39 @@
+id: ACC-002
+name: Galaxy rotation curves from the created collisionless component
+statement: >
+  Flat galactic rotation curves are accounted for by the gravitational effect of the
+  created collisionless component present in B_C, with subsequent orbital dynamics
+  evolving under ordinary law.
+tier: 2
+role: accommodation
+proof_status: prose_only
+epistemic_status: argued
+depends_on:
+  - claim_id: PHY-001
+    dependency_type: logical
+ledger_class: "B+D"
+necessity: coherence
+forbids: "none"
+rival_account: >
+  Cold dark matter halos with NFW or Einasto profiles fit rotation curves across a wide
+  range of galaxy types, and do so with a HISTORY that FCD lacks: the halos are produced
+  by a structure-formation calculation rather than posited. Stated at full strength, the
+  rival's account is better here, not merely equal — it derives the profile shape from
+  simulation rather than fitting it. The genuinely hard cases for the rival are on the
+  other side: the baryonic Tully-Fisher relation and the tightness of the radial
+  acceleration relation are arguably better handled by MOND than by either FCD or CDM,
+  and FCD has said nothing about them at all.
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "7 (ledger row); 5.1"
+risk_if_false: "Nothing downstream. Accommodations carry no load in the ladder."
+notes: >
+  NON-PROGRESSIVE. Rotation curves were known for half a century before this claim. The
+  created component reproduces them by having the same gravitational effect as the
+  rival's relic, which is the definition of a non-discriminating account.
+  THE PROFILE SHAPE IS AN UNADDRESSED LIABILITY AND IS RECORDED HERE RATHER THAN OMITTED.
+  FCD does not predict what the halo density profile should BE — under a created-component
+  thesis the profile is a free function of the initial data, so any observed profile is
+  accommodated. The rival's profile comes out of a calculation and is therefore falsifiable
+  in a way FCD's is not. This is MTH-005's compression problem in miniature: a free
+  function is long to specify, and the ledger should not pretend otherwise.

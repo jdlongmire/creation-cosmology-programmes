@@ -1,0 +1,171 @@
+# FCD Claim Schema
+# Version: 1.0.0
+# Purpose: structure for every claim file. Adapted from the CAC traceability schema
+# (itself adapted from TRT, from LRT), with three FCD-specific changes:
+#   - the prefix set is re-cut for a formal initial-data programme: AXM (axioms),
+#     MTH (methodological + evaluative apparatus), DEF (formal definitions),
+#     PHY (belt physics), OBS (observable-ledger classifications)
+#   - `ledger_class` on any claim that asserts an observable, carrying the Def. 3.6
+#     classification (B / D / B+D / declined / open). A claim that touches an
+#     observable without a ledger class is the prohibited explanatory move, and the
+#     build refuses it.
+#   - `necessity` on any claim that asserts a maturity property, carrying the Def. 3.8
+#     distinction (strong / coherence). Only `strong` licenses a maturity claim.
+#
+# The accommodation machinery (`forbids`, `rival_account`) is inherited from CAC
+# unchanged and for the same reason: post-hoc reinterpretation of an already-known
+# fact is tracked as a first-class NON-progressive category rather than blurring
+# into `prediction`.
+
+$schema: "https://json-schema.org/draft/2020-12/schema"
+$id: "https://functional-cosmological-deployment/claim.schema.yaml"
+
+type: object
+required: [id, name, statement, tier, role, proof_status, epistemic_status]
+
+properties:
+  id:
+    type: string
+    pattern: "^(AXM|MTH|DEF|PHY|OBS|ACC|PRD|OPN|EXT)-[0-9]{3}$"
+    description: |
+      Unique identifier with semantic prefix:
+        AXM - axioms (hard core, A1-A4)
+        MTH - methodological and evaluative apparatus (MD, the six gates, the ledger
+              rule, scoped functional necessity, the compression claim, the guards)
+        DEF - formal definitions (deployment state, admissibility set, Weyl condition)
+        PHY - protective-belt physics (initial-data content and its dynamics)
+        OBS - observable-ledger classifications promoted to claims
+        ACC - accommodations of already-known facts (non-progressive by construction)
+        PRD - differential predictions (severe tests)
+        OPN - open problems
+        EXT - imported external results
+
+  name: { type: string, maxLength: 100 }
+  statement: { type: string, description: "Precise statement of the claim" }
+
+  tier:
+    type: integer
+    enum: [0, 1, 2, 3]
+    description: "Falsifiability tier: 0 strategy, 1 hard core, 2 belt, 3 prediction"
+
+  role:
+    type: string
+    enum: [primitive, bridge, derived, imported, accommodation, prediction, open]
+    description: |
+      Grounding role (Lakatos):
+        primitive/bridge = hard core; derived/imported = belt;
+        accommodation = post-hoc handling of an ALREADY-KNOWN fact (non-progressive);
+        prediction = severe test; open = frontier
+
+  proof_status:
+    type: string
+    enum: [verified, axiomatized, imported, prose_only, open]
+    description: "Formalization status (verified = reproduced computation or proven result)"
+
+  epistemic_status:
+    type: string
+    enum: [established, argued, conjectured, open]
+    description: "Confidence (maps to HIGH/MEDIUM/LOW/UNCERTAIN in prose)"
+
+  depends_on:
+    type: array
+    items:
+      type: object
+      required: [claim_id]
+      properties:
+        claim_id: { type: string, pattern: "^(AXM|MTH|DEF|PHY|OBS|ACC|PRD|OPN|EXT)-[0-9]{3}$" }
+        dependency_type:
+          type: string
+          enum: [logical, formal, exegetical, interpretive, empirical]
+    description: "Immediate dependencies only. The graph MUST be acyclic (circularity discipline)."
+
+  ledger_class:
+    type: string
+    enum: [B, D, "B+D", declined, open]
+    description: |
+      REQUIRED for any claim that asserts or depends on an observable — that is, every
+      ACC, PRD and OBS claim, and any PHY claim whose content is observationally
+      laden. Def. 3.6:
+        B        - boundary datum encoded in the deployment state B_C
+        D        - dynamical consequence of evolution from B_C
+        B+D      - decomposed, with the decomposition stated in `statement` or `notes`
+        declined - the ledger refuses to claim this observable as support
+        open     - classification not yet made; MAY NOT be cited as support anywhere
+      An unclassified observable claimed as support is the prohibited explanatory move.
+
+  necessity:
+    type: string
+    enum: [strong, coherence]
+    description: |
+      REQUIRED for any claim asserting that a property was present at initialization.
+      Def. 3.8:
+        strong    - the property MUST exist at initialization for some r_i in R to hold;
+                    this is the only value that licenses a maturity claim
+        coherence - the property is consistent with, and jointly compressible under, R;
+                    licenses admissibility only, never maturity
+      Recording `coherence` is the honest answer wherever the necessity argument has not
+      been made, and it is what keeps the boundary column from absorbing the observations.
+
+  formal_artifacts:
+    type: object
+    properties:
+      computation:
+        type: array
+        items:
+          type: object
+          required: [notebook]
+          properties:
+            notebook: { type: string, description: "Path to the computational artifact" }
+            result: { type: string }
+            status: { type: string, enum: [reproduces, contradicts, pending] }
+    description: "Links to computational implementation"
+
+  source_documents:
+    type: array
+    items:
+      type: object
+      properties:
+        doc: { type: string, description: "e.g. FCD-v0.5.2" }
+        section: { type: string }
+    description: "Where this claim appears in prose"
+
+  decisions:
+    type: array
+    items: { type: string, pattern: "^D[0-9]{1,2}$" }
+    description: "Decision Log entries (paper §Decision Log) that govern this claim"
+
+  external_citations: { type: array, items: { type: string } }
+
+  risk_if_false:
+    type: string
+    description: "What breaks downstream if this claim fails (the failure condition)"
+
+  falsifies:
+    type: string
+    description: "REQUIRED for role=prediction — what evidence would refute this (Popperian)"
+
+  discriminating:
+    type: boolean
+    description: |
+      For role=prediction. FALSE where the rival programme makes the same prediction,
+      so the claim carries no differential weight however well it is confirmed (paper
+      §8.2 concession set). A prediction shared with the rival is a consistency
+      requirement wearing a prediction's clothes, and the ledger says so.
+
+  forbids:
+    type: string
+    description: |
+      REQUIRED for role=accommodation. What observation, if made, would be
+      INCONSISTENT with this claim. The literal string "none" is a legitimate and
+      expected answer, and is what makes the claim non-progressive: it is recorded,
+      not hidden. A claim that forbids something is a candidate for promotion to
+      role=prediction with a `falsifies` condition.
+
+  rival_account:
+    type: string
+    description: |
+      For role=accommodation — how standard cosmology handles the same observation,
+      at its strongest (research-practices.md #6). An accommodation stated without
+      its rival is not yet assessable.
+
+  notes: { type: string }

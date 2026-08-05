@@ -1,0 +1,27 @@
+id: EXT-002
+name: Bullet Cluster lensing-mass offset
+statement: >
+  In merging cluster systems of the 1E 0657-558 class, the weak-lensing mass centroid is
+  offset from the X-ray-emitting baryonic gas, which is shocked and lags behind. The
+  observation is standardly read as direct evidence for a collisionless massive
+  component distinct from the baryons.
+tier: 2
+role: imported
+proof_status: imported
+epistemic_status: established
+external_citations:
+  - "Clowe, D. et al. (2006) 'A direct empirical proof of the existence of dark matter'. UNVERIFIED - retrieve primary"
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "7 (ledger row); 12.1"
+risk_if_false: >
+  ACC-003 has no content, and the created-component thesis loses the observation that
+  most cleanly distinguishes a collisionless component from modified-gravity rivals.
+notes: >
+  THIS OBSERVATION IS EVIDENCE FOR A COLLISIONLESS COMPONENT, NOT FOR FCD. It is the
+  standard argument for PARTICLE dark matter and the standard argument AGAINST MOND
+  (§12.1). FCD's created component and the rival's thermally produced relic both
+  accommodate it equally well, which is why ACC-003 forbids nothing. Citing the Bullet
+  Cluster as FCD support would be the prohibited explanatory move in its most tempting
+  form: the observation is genuinely striking, genuinely relevant, and genuinely
+  non-discriminating.

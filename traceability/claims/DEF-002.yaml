@@ -1,0 +1,33 @@
+id: DEF-002
+name: Admissibility set and the empty-admissibility falsification condition
+statement: >
+  The admissibility set A_C(R) is the set of deployment states jointly satisfying
+  (i) the functional requirements R, (ii) the gravitational constraint equations,
+  (iii) constitutive compatibility with known microphysics or explicitly declared new
+  degrees of freedom, and (iv) observational coherence with the present data set O.
+  FCD IS FALSIFIED, for a declared R, if A_C(R) is empty.
+tier: 2
+role: derived
+proof_status: open
+epistemic_status: conjectured
+depends_on:
+  - claim_id: DEF-001
+    dependency_type: formal
+  - claim_id: MTH-002
+    dependency_type: logical
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "3 (Defs. 3.3, 3.4, 3.5); 9 (P4); 10"
+risk_if_false: >
+  Empty admissibility is the programme's cleanest falsification condition and the one
+  most fully under its own control. Losing it would leave falsification resting entirely
+  on PRD-001 and PRD-002, both of which depend on external experimental programmes the
+  model does not run.
+notes: >
+  THE CONDITION IS ONLY AS SHARP AS R IS DECLARED, AND R IS NOT YET DECLARED. Def. 3.3
+  requires R to be fixed in advance of evaluation; the paper supplies one example
+  (a habitable earth-facing sector with operational luminaries, Gen 1:14-18) and no
+  enumerated roster. Until R is a list, "A_C(R) is empty" is not a checkable condition
+  and P4 is not a checkable prediction — which is why P4 is registered as OPN-006 rather
+  than as a PRD. Writing R down is cheap, unglamorous, and blocks more downstream work
+  than anything else on the roadmap.

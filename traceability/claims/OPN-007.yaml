@@ -1,0 +1,38 @@
+id: OPN-007
+name: The boundary-imprint prediction class is underived
+statement: >
+  Paper §9's P6 holds that a formalized sector boundary either predicts specific
+  low-amplitude signatures — a preferred direction, particular multipole structure — or
+  predicts their ABSENCE above a declared threshold. Neither branch has been derived,
+  because the boundary formalism it must be derived from does not exist (OPN-001).
+tier: 2
+role: open
+proof_status: open
+epistemic_status: open
+depends_on:
+  - claim_id: OPN-001
+    dependency_type: logical
+ledger_class: open
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "9 (P6); 12.4; 7 (isotropy ledger row); 13"
+decisions: [D3]
+risk_if_false: >
+  The sector boundary remains pure liability. This claim is the only route by which the
+  programme's most-criticized structural feature could become an observational asset, and
+  it is blocked on the boundary statement that has not been written.
+notes: >
+  ONE DISCIPLINE IS NON-NEGOTIABLE AND MUST BE ENFORCED BY SEQUENCE, NOT BY INTENTION: the
+  prediction class must be derived from the boundary formalism BEFORE consulting the
+  CMB-anomaly literature. Existing anomaly claims — the hemispherical asymmetry, the cold
+  spot, low-quadrupole alignments — may be classified afterward via the ledger, and MAY
+  NOT be cited as motivation. The anomalies are well known, tempting, and exactly the
+  shape a boundary might produce, which is precisely why deriving after reading them
+  would be unfalsifiable in practice whatever the derivation looked like on paper.
+  THE NULL BRANCH IS THE FLOOR, NOT A FALLBACK. "No boundary imprint above level X" is a
+  real commitment with a real falsifier and is worth registering on its own. A programme
+  that can only produce content when the answer is positive has not understood what
+  content is.
+  PHY-004 INTERACTS HERE: the preferred location implied by the dilation history is a
+  candidate generator of dipole and gradient signatures, which makes this claim a
+  potential meeting point of the programme's two structural liabilities.

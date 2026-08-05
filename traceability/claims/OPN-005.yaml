@@ -1,0 +1,33 @@
+id: OPN-005
+name: The dark-energy relaxation family is undeclared
+statement: >
+  Paper §9's P2 states that dark-energy evolution will be consistent with scalar
+  relaxation from fixed initial conditions, and the specific w(z) family is TBD in §5.3.
+  Until the family is declared, P2 excludes nothing — any observed w(z) is consistent with
+  SOME scalar field — and it cannot be registered as a prediction, since the schema
+  requires a Popperian `falsifies` condition and none can be written.
+tier: 2
+role: open
+proof_status: open
+epistemic_status: open
+depends_on:
+  - claim_id: PHY-002
+    dependency_type: logical
+ledger_class: open
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "5.3; 9 (P2); 13"
+risk_if_false: >
+  A cheap and available prediction goes unregistered, leaving the programme with two
+  novel-fact claims where it could have three, and leaving ACC-004 permanently among the
+  non-progressive accommodations.
+notes: >
+  THIS IS THE CHEAPEST OPEN ITEM IN THE PROGRAMME AND IT IS BEING SPENT BY DELAY. Declaring
+  an action class is ordinary theoretical work with no conceptual obstacle; the obstacle is
+  entirely one of not having done it.
+  THE WINDOW IS CLOSING AND CLOSES PERMANENTLY. DESI-class results are tightening w(z) now.
+  A family declared AFTER the data lands is an accommodation however sincerely it was held
+  beforehand, and Guard 2 (MTH-006) cannot distinguish the two retrospectively — nor should
+  a referee be expected to take the programme's word for it. Declare the family, register
+  the falsifier, and promote ACC-004; or accept that the opportunity was forfeited and say
+  so in the appraisal log.

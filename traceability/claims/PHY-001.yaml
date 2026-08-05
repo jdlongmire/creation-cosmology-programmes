@@ -1,0 +1,41 @@
+id: PHY-001
+name: Dark matter as a created collisionless component of B_C
+statement: >
+  Dark matter is modeled as a created collisionless component of the deployment state: a
+  matter field with GRAVITATIONAL COUPLING ONLY, present in the initial data rather than
+  produced by a thermal freeze-out history. There is no non-gravitational coupling to
+  the standard model, and therefore no cross section to measure.
+tier: 2
+role: derived
+proof_status: prose_only
+epistemic_status: conjectured
+depends_on:
+  - claim_id: DEF-001
+    dependency_type: formal
+ledger_class: B
+necessity: coherence
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "5.1; 5.2; 7 (ledger rows); 9 (P1)"
+decisions: [D1]
+risk_if_false: >
+  PRD-001, the programme's only novel-fact prediction about nature, is a direct
+  consequence of this claim and falls with it. A confirmed direct detection refutes both
+  together.
+notes: >
+  NECESSITY IS `coherence`, NOT `strong`, AND THE DISTINCTION IS NOT COSMETIC. No
+  argument has been given that a collisionless massive component is REQUIRED by any
+  element of R — a life-permitting earth-facing sector does not obviously demand one.
+  The component is admissible and jointly compressible under R; it is not licensed as a
+  maturity claim under MTH-004. Anyone tempted to describe dark matter as "part of the
+  designed architecture" is making a stronger claim than the ledger supports.
+  SUPERSEDED PREDECESSOR RECORDED, NOT HIDDEN (D1, paper §5.2). An earlier formulation
+  treated the dark sector as residual dynamics encoded in an initialization-constraint
+  tensor C_mu_nu. It was retired for two independent reasons, both fatal: the contracted
+  Bianchi identity forces any such term into effective stress-energy, and a static
+  residual field fails the Bullet Cluster offset (EXT-002). The created-component thesis
+  inherits the explanatory targets without those defects. Recording a refuted variant of
+  one's own is the belt working as Lakatos describes it.
+  G3 IS ONLY PARTIALLY MET HERE: the component is a declared new degree of freedom, but
+  no covariant action has been written for it, and §5.4's constraint statement including
+  its stress-energy is a TODO.

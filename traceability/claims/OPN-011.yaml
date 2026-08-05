@@ -1,0 +1,40 @@
+id: OPN-011
+name: The Bayesian framework has no prior families and no computed numbers
+statement: >
+  Section 8 specifies a comparison structure and no quantities. The prior families for
+  theta_F are not fixed (§8.1 TODO); the worked cumulative Bayes factor over the
+  direct-detection null sequence is not computed (§8.3, D4); the MDL route for
+  theory-space measure claims is not written (§8.1 Guard 3 TODO). The framework is
+  currently an argument about how a comparison SHOULD be run, with the comparison unrun.
+tier: 2
+role: open
+proof_status: open
+epistemic_status: open
+depends_on:
+  - claim_id: MTH-006
+    dependency_type: logical
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "8.1; 8.3; 8.5"
+decisions: [D4, D9]
+risk_if_false: >
+  The programme's central comparative claim — that concentrated R-motivated priors beat
+  the naturalist package on Occam grounds — is asserted with no arithmetic behind it. A
+  referee is entitled to treat an unquantified Occam-factor argument as rhetoric, and
+  would be right to.
+notes: >
+  D4 SCOPED THIS DELIBERATELY: structural framework plus ONE worked computation (the
+  detection-null cumulative Bayes factor), with full numerical comparison deferred until
+  MDL and prior families exist. The scoping is sound; what is missing is the one worked
+  computation the scoping promised.
+  THE DETECTION-NULL BAYES FACTOR IS THE RIGHT PLACE TO START and is tractable: define the
+  detection event space, integrate the rival's prior over the cross-section space
+  surviving each experiment generation, and tabulate the cumulative ratio. THE LIKELY
+  RESULT IS UNFLATTERING AND SHOULD BE PUBLISHED ANYWAY — nulls are multiply realizable
+  under the rival (a WIMP below the neutrino floor, an axion in an unprobed window), so
+  the per-generation likelihood ratio is probably modest, and the honest finding may be
+  that the accumulated null sequence has moved the comparison much less than the prose
+  implies.
+  BLOCKED ON OPN-004 for anything involving K(R): the compression term entering the model
+  prior cannot be evaluated before the MDL estimate exists, and cannot be evaluated at all
+  before R is declared (OPN-006).

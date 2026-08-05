@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you reference this research programme, please cite it as below."
+title: "Functional Cosmological Deployment: A Formal Research Formulation"
+subtitle: "Creation as a Scoped Initial-Data Problem"
+abstract: >-
+  A cosmological research programme treating the universe's initial state as
+  general-relativistic Cauchy data satisfying a declared set of functional
+  requirements, rather than as the simple starting point of an uninterrupted
+  developmental history. Defines an admissibility set over functionally specified
+  initial data, a six-gate evaluation hierarchy, and an observable ledger separating
+  boundary conditions from dynamical consequences, with falsification stated as an
+  empty-admissibility condition over a declared requirement set.
+type: software
+authors:
+  - family-names: Longmire
+    given-names: James D.
+    orcid: "https://orcid.org/0009-0009-1383-7698"
+    email: jdlongmire@outlook.com
+version: "0.5.2"
+date-released: "2026-08-05"
+license: [Apache-2.0, CC-BY-4.0]
+keywords:
+  - cosmology
+  - initial-data problem
+  - Cauchy data
+  - research programme
+  - Lakatos
+  - falsifiability
+  - methodological designism

@@ -1,0 +1,37 @@
+id: MTH-002
+name: The six-gate evaluation hierarchy
+statement: >
+  Evaluation proceeds through an ordered hierarchy, and failure at any gate halts
+  advancement. G1 logical compatibility (R internally consistent); G2 constraint
+  admissibility (some B_C satisfying R satisfies the GR constraints); G3 constitutive
+  compatibility (matter content consistent with known microphysics or declared new
+  degrees of freedom from a covariant action); G4 observational coherence (evolution
+  from B_C reproduces the classified observables); G5 dynamical stability over the
+  claimed operational history; G6 generative compression, K(R) << K(O).
+tier: 0
+role: derived
+proof_status: prose_only
+epistemic_status: argued
+depends_on:
+  - claim_id: MTH-001
+    dependency_type: logical
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "6; 2.2 Remark 2.1"
+risk_if_false: >
+  The gates are the whole of the programme's claim to evaluation under MD. Without them
+  MD is a licence to posit rather than a method, and §2.4's "demarcation by performance
+  under shared gates" has no shared gates to appeal to.
+notes: >
+  CURRENT STANDING AGAINST ITS OWN GATES, so it is not discovered later. G1 is
+  plausible but unchecked, since R has never been written down as an enumerated set —
+  the paper gives one example (Gen 1:14-18 luminaries) and no roster. G2 is UNPASSED and
+  is what OPN-006 exists to attempt. G3 is partially met, the created collisionless
+  component being a declared new degree of freedom without a covariant action yet.
+  G4 is met for some rows of the ledger and OPEN for six. G5 is untested. G6 is
+  ASSERTED AND UNMEASURED (MTH-005, OPN-004). A six-gate hierarchy with one gate
+  arguably cleared is a research plan, and the appraisal log must not read otherwise.
+  Remark 2.1 maps the gates to the triad: G1 realizes the logical member, G6 the
+  informational, and the deployment event itself the actionable. Remark 6.2 maps them to
+  systems engineering: G2-G5 are verification, G6 is validation, R is a requirement set
+  and the ledger is a traceability matrix.

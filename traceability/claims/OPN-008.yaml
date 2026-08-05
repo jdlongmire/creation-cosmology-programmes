@@ -1,0 +1,33 @@
+id: OPN-008
+name: Biosignature scope is undeclared
+statement: >
+  D8 adopted P5 for INTELLIGENT life and left undeclared whether FCD also predicts the
+  absence of NON-INTELLIGENT life — biosignatures — outside the mature sector. The two
+  answers carry very different exposure, and the programme has stated neither.
+tier: 2
+role: open
+proof_status: open
+epistemic_status: open
+depends_on:
+  - claim_id: PRD-002
+    dependency_type: logical
+ledger_class: open
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "9 (P5); 7 (ETI ledger row)"
+decisions: [D8]
+risk_if_false: >
+  Leaving it open past the point where atmospheric spectroscopy begins returning
+  candidate biosignatures is indistinguishable from waiting to see which answer is safe,
+  and Guard 2 (MTH-006) treats a commitment made after the relevant data as an
+  accommodation regardless of what was privately believed.
+notes: >
+  THE CHEAPEST AVAILABLE INCREASE IN THE PROGRAMME'S EXPOSURE, and unlike OPN-005 it costs
+  no new theoretical work at all — it costs a decision. Declaring the strong form (no
+  extrasolar life of any kind) is a genuinely risky prediction with a near-term test, since
+  JWST-class transmission spectroscopy is already probing terrestrial-planet atmospheres.
+  Declaring the weak form (silent on biosignatures) is defensible but should be stated as
+  a deliberate limitation with its reason, not left as an omission.
+  THE TIMING ARGUMENT IS THE WHOLE ARGUMENT. Both answers are respectable NOW. Neither is
+  respectable after the first credible biosignature claim, and the field's trajectory makes
+  that a matter of years rather than decades.

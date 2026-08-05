@@ -1,0 +1,49 @@
+id: PHY-005
+name: Radiogenic thermal inventory as strong-necessity boundary data
+statement: >
+  Fine-tuned radiogenic heat is a NECESSARY CONDITION for a sui generis life-permitting
+  earth: mantle convection, plate tectonics with its carbonate-silicate regulation, and
+  the geodynamo all depend on it. A specific parent inventory (U, Th, K) at the
+  functionally required abundances, with decay chains populated to secular equilibrium
+  for immediate steady heat output, therefore passes the Def. 3.8 strong-necessity test
+  and is licensed boundary data. The thermal engine is in R.
+tier: 2
+role: derived
+proof_status: prose_only
+epistemic_status: argued
+depends_on:
+  - claim_id: MTH-004
+    dependency_type: logical
+  - claim_id: AXM-003
+    dependency_type: logical
+ledger_class: B
+necessity: strong
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "7 (radiogenic heat ledger row); 12.7"
+decisions: [D15, D12]
+risk_if_false: >
+  D12 reverts from NARROWED to its original full width, and the parent inventory joins
+  the chronometric structure as unlicensed excess specification. The programme would then
+  be encoding the entire isotopic state of the earth with no functional argument for any
+  of it, which is the accommodation objection landing at full strength on the sector
+  where maturity is claimed most confidently.
+notes: >
+  WHAT THIS LICENSES AND WHAT IT POINTEDLY DOES NOT. Licensed: the parent inventory and
+  chain secular equilibrium, because a thermal engine that has to spin up from zero does
+  not deliver a functioning geodynamo at t=0. NOT licensed: stable-daughter accumulations
+  (Pb-206, Pb-207, Ar-40), isochron slopes across co-genetic minerals, and cross-system
+  concordance among independent decay constants. Stable daughters contribute NOTHING to
+  the thermal function; the chronometric signal lives in structure with no functional
+  role. That residual is OPN-002 and it is the programme's hardest problem.
+  THIS CLAIM CLOSES AN EXIT RATHER THAN OPENING ONE (D15). Accelerated decay is the
+  standard move available here, and the fine-tuning premise makes it INTERNALLY
+  INCONSISTENT with R: compressing the integrated decay energy into a short chronology is
+  catastrophically anti-functional — it cooks the thing the heat was fine-tuned to
+  sustain. Trilemma branch (c) is therefore not merely debt-laden but self-defeating.
+  Consequence owned in D15: mature-sector chronology runs on ordinary decay constants per
+  AXM-004, with no new dynamical mechanism introduced.
+  A NECESSITY ARGUMENT IS OWED IN QUANTITATIVE FORM AND DOES NOT YET EXIST. "Fine-tuned"
+  is asserted, not computed. The honest version states a required heat-flow range from
+  the geodynamo and tectonic requirements and derives the implied abundance window; until
+  that is done, epistemic_status stays `argued` and cannot go to `established`.

@@ -1,0 +1,33 @@
+id: PHY-002
+name: Dark energy as scalar relaxation from creation-fixed initial conditions
+statement: >
+  Dark energy is modeled as a scalar field relaxing from creation-fixed initial
+  conditions under a covariant action, yielding an effective Lambda(t) — or
+  Lambda(t,x) — rather than a bare cosmological constant.
+tier: 2
+role: derived
+proof_status: open
+epistemic_status: conjectured
+depends_on:
+  - claim_id: DEF-001
+    dependency_type: formal
+ledger_class: D
+necessity: coherence
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "5.3; 9 (P2)"
+risk_if_false: >
+  Little downstream, which is itself the finding: the claim is currently doing no work.
+  It generates no test until the action class is specified, and generating a test is the
+  only reason it is in the programme.
+notes: >
+  THE ACTION CLASS IS NOT SPECIFIED (§5.3 TODO), AND UNTIL IT IS THIS CLAIM CANNOT BE A
+  PREDICTION. That is why P2 is registered as OPN-005 rather than as a PRD: the schema
+  requires a `falsifies` condition on every prediction, and "w(z) consistent with scalar
+  relaxation" excludes nothing while the relaxation family is undeclared. Any w(z) at all
+  is consistent with SOME scalar field.
+  THE DECLARATION IS TIME-SENSITIVE AND THE WINDOW IS CLOSING. DESI-class data is
+  tightening the w(z) constraints now. A family declared AFTER the data lands is an
+  accommodation however sincerely it was held beforehand, and Guard 2 (MTH-006) will not
+  distinguish the two retrospectively. This is the cheapest available opportunity in the
+  programme to register a genuine risky prediction, and it is being spent by delay.

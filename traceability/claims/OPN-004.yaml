@@ -1,0 +1,38 @@
+id: OPN-004
+name: The compression claim has never been estimated
+statement: >
+  G6 asserts K(R) << K(O) and no estimate of either side exists. The MDL worked estimate
+  (paper §8.5) is unwritten, so the programme's load-bearing design claim carries no
+  number, and every §8.1 parsimony argument is conditional on a quantity nobody has
+  computed.
+tier: 2
+role: open
+proof_status: open
+epistemic_status: open
+depends_on:
+  - claim_id: MTH-005
+    dependency_type: logical
+  - claim_id: MTH-006
+    dependency_type: logical
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "8.5; 6 (G6); 13"
+decisions: [D4, D9, D11]
+risk_if_false: >
+  G6 is what converts admissibility into non-arbitrariness (Remark 6.1). Without it the
+  programme can at best show that a functionally specified deployment state is POSSIBLE,
+  which is a claim almost nobody disputes and which distinguishes FCD from nothing.
+notes: >
+  FIRST-PRIORITY FORMAL TASK, AND IT NOW ARBITRATES TWO THINGS RATHER THAN ONE: gate G6
+  and the §8.1 prior comparison. Even a crude but explicit estimate would convert the
+  free-parameter and low-entropy critiques from rhetorical advantages into measured ones.
+  FOUR CAUTIONS BIND THE ESTIMATE AND THREE OF THEM CUT AGAINST FCD. (1) Shared physical
+  laws cancel from both sides. (2) The naturalist side's length is dominated by PRIOR
+  VOLUME AND TUNING, not raw parameter count — counting ~19 parameters and declaring
+  victory is the error the estimate exists to avoid. (3) The FCD side must DESCRIBE the
+  B_C class, not merely name it, and several of its components are currently free
+  functions: the halo density profile (ACC-002), the sector boundary (OPN-001), and the
+  dilation history (PHY-004). (4) D11's constants partition lengthens K(R) while
+  extending generative scope, and both effects must be carried.
+  A CRUDE ESTIMATE DONE BADLY IS WORSE THAN NONE, so the estimate ships with its
+  assumptions tabulated and its sensitivity to them stated, or it does not ship.

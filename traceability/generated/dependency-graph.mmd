@@ -1,0 +1,109 @@
+graph TD
+  ACC-001["ACC-001<br/>accommodation/prose_only"]
+  ACC-002["ACC-002<br/>accommodation/prose_only"]
+  ACC-003["ACC-003<br/>accommodation/prose_only"]
+  ACC-004["ACC-004<br/>accommodation/prose_only"]
+  AXM-001["AXM-001<br/>primitive/axiomatized"]
+  AXM-002["AXM-002<br/>primitive/axiomatized"]
+  AXM-003["AXM-003<br/>bridge/axiomatized"]
+  AXM-004["AXM-004<br/>primitive/axiomatized"]
+  DEF-001["DEF-001<br/>derived/prose_only"]
+  DEF-002["DEF-002<br/>derived/open"]
+  DEF-003["DEF-003<br/>derived/prose_only"]
+  EXT-001["EXT-001<br/>imported/imported"]
+  EXT-002["EXT-002<br/>imported/imported"]
+  EXT-003["EXT-003<br/>imported/imported"]
+  EXT-004["EXT-004<br/>imported/imported"]
+  MTH-001["MTH-001<br/>derived/prose_only"]
+  MTH-002["MTH-002<br/>derived/prose_only"]
+  MTH-003["MTH-003<br/>derived/prose_only"]
+  MTH-004["MTH-004<br/>derived/prose_only"]
+  MTH-005["MTH-005<br/>derived/open"]
+  MTH-006["MTH-006<br/>derived/prose_only"]
+  MTH-007["MTH-007<br/>derived/prose_only"]
+  OPN-001["OPN-001<br/>open/open"]
+  OPN-002["OPN-002<br/>open/open"]
+  OPN-003["OPN-003<br/>open/open"]
+  OPN-004["OPN-004<br/>open/open"]
+  OPN-005["OPN-005<br/>open/open"]
+  OPN-006["OPN-006<br/>open/open"]
+  OPN-007["OPN-007<br/>open/open"]
+  OPN-008["OPN-008<br/>open/open"]
+  OPN-009["OPN-009<br/>open/open"]
+  OPN-010["OPN-010<br/>open/open"]
+  OPN-011["OPN-011<br/>open/open"]
+  OPN-012["OPN-012<br/>open/open"]
+  OPN-013["OPN-013<br/>open/open"]
+  OPN-014["OPN-014<br/>open/open"]
+  PHY-001["PHY-001<br/>derived/prose_only"]
+  PHY-002["PHY-002<br/>derived/open"]
+  PHY-003["PHY-003<br/>derived/open"]
+  PHY-004["PHY-004<br/>derived/open"]
+  PHY-005["PHY-005<br/>derived/prose_only"]
+  PRD-001["PRD-001<br/>prediction/prose_only"]
+  PRD-002["PRD-002<br/>prediction/prose_only"]
+  PRD-003["PRD-003<br/>prediction/prose_only"]
+  ACC-001 --> DEF-003
+  ACC-001 --> EXT-001
+  ACC-001 --> MTH-004
+  ACC-002 --> PHY-001
+  ACC-003 --> PHY-001
+  ACC-003 --> EXT-002
+  ACC-004 --> PHY-002
+  AXM-003 --> AXM-002
+  AXM-003 --> AXM-001
+  AXM-004 --> AXM-001
+  DEF-001 --> AXM-003
+  DEF-001 --> AXM-004
+  DEF-002 --> DEF-001
+  DEF-002 --> MTH-002
+  DEF-003 --> DEF-001
+  DEF-003 --> MTH-004
+  DEF-003 --> EXT-004
+  MTH-001 --> AXM-001
+  MTH-002 --> MTH-001
+  MTH-003 --> MTH-002
+  MTH-004 --> MTH-003
+  MTH-005 --> MTH-002
+  MTH-005 --> AXM-001
+  MTH-006 --> MTH-005
+  MTH-006 --> MTH-003
+  MTH-007 --> MTH-003
+  MTH-007 --> MTH-004
+  OPN-001 --> MTH-004
+  OPN-001 --> AXM-003
+  OPN-002 --> PHY-005
+  OPN-002 --> MTH-004
+  OPN-002 --> AXM-003
+  OPN-003 --> PHY-003
+  OPN-003 --> PHY-004
+  OPN-003 --> MTH-003
+  OPN-004 --> MTH-005
+  OPN-004 --> MTH-006
+  OPN-005 --> PHY-002
+  OPN-006 --> DEF-002
+  OPN-007 --> OPN-001
+  OPN-008 --> PRD-002
+  OPN-009 --> PHY-004
+  OPN-010 --> AXM-002
+  OPN-010 --> AXM-003
+  OPN-011 --> MTH-006
+  OPN-012 --> PHY-004
+  OPN-012 --> OPN-003
+  OPN-013 --> MTH-005
+  OPN-014 --> MTH-003
+  OPN-014 --> PHY-002
+  PHY-001 --> DEF-001
+  PHY-002 --> DEF-001
+  PHY-003 --> DEF-001
+  PHY-003 --> MTH-003
+  PHY-003 --> EXT-003
+  PHY-004 --> DEF-001
+  PHY-004 --> PHY-003
+  PHY-005 --> MTH-004
+  PHY-005 --> AXM-003
+  PRD-001 --> PHY-001
+  PRD-002 --> MTH-004
+  PRD-002 --> AXM-003
+  PRD-003 --> PHY-003
+  PRD-003 --> EXT-003

@@ -1,0 +1,30 @@
+id: MTH-004
+name: Scoped functional necessity
+statement: >
+  Distinguish STRONG NECESSITY (property p must exist at initialization for some
+  requirement r_i in R to hold) from CONFIGURATIONAL COHERENCE (p is consistent with,
+  and jointly compressible under, R). Only strong necessity licenses a maturity claim;
+  coherence licenses admissibility only.
+tier: 0
+role: derived
+proof_status: prose_only
+epistemic_status: argued
+depends_on:
+  - claim_id: MTH-003
+    dependency_type: logical
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "3 (Def. 3.8); 12.3; 12.9"
+risk_if_false: >
+  Scoped FNC is what retires the Omphalos objection (§12.3) and what distinguishes FCD
+  from unrestricted apparent-age frameworks (§12.9). Without it, maturity is claimable
+  wherever it is convenient, and the difference between this programme and Gosse's is
+  presentational.
+notes: >
+  THE TEST BINDS AGAINST THE PROGRAMME'S OWN INTERESTS AND THAT IS THE POINT. It licenses
+  the radiogenic thermal inventory (PHY-005, `strong`) and REFUSES the chronometric
+  concordance structure that sits in the same rocks (OPN-002), because stable daughters
+  contribute nothing to the thermal function and isochron slopes across co-genetic
+  minerals have no functional role. A necessity test that never returned "no" would not
+  be a test. Mechanized via the schema's `necessity` field on every initialization
+  claim.

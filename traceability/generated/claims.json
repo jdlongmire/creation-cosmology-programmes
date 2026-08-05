@@ -1,0 +1,1231 @@
+{
+  "ACC-001": {
+    "decisions": [
+      "D10"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "DEF-003",
+        "dependency_type": "formal"
+      },
+      {
+        "claim_id": "EXT-001",
+        "dependency_type": "empirical"
+      },
+      {
+        "claim_id": "MTH-004",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "forbids": "none",
+    "id": "ACC-001",
+    "ledger_class": "B",
+    "name": "The low-entropy boundary as specified initial data",
+    "necessity": "strong",
+    "notes": "NON-PROGRESSIVE BY CONSTRUCTION and recorded as such: the low-entropy past was known long before the claim, and `forbids: none` is the honest entry. What would promote it to a prediction is a QUANTITATIVE consequence of specified initial order that continuous-history cosmology does not permit \u2014 nobody has found one. IT IS STILL THE STRONGEST ACCOMMODATION IN THE LEDGER, for one reason worth naming: it is the only one carrying `necessity: strong` with an argument behind it. Any R containing functioning thermodynamic systems requires an entropy gradient; an entropy gradient requires a low-entropy past boundary; the condition therefore derives from R and not from O, which is what Guard 2 demands. The other accommodations in this ledger carry `coherence` and are correspondingly weaker. THREE DISCIPLINES APPLY AND ARE NOT OPTIONAL. (a) The Weyl-entropy identification is a declared model-internal definition held conditionally (DEF-003). (b) The 10^(10^123) figure is a conditional premise under the Liouville measure per the scoped Guard 3 (EXT-001). (c) Strong necessity is claimed and argued rather than assumed.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "Nothing downstream. Accommodations carry no load in the ladder.",
+    "rival_account": "Standard cosmology treats the low-entropy past as a genuine and acknowledged open problem rather than a solved point \u2014 Penrose's own Weyl curvature hypothesis and conformal cyclic cosmology, Carroll-Chen, and inflationary measure arguments are all live attempts. Inflation is widely understood to relocate rather than remove the problem, since the pre-inflationary patch itself requires low-entropy conditions. That the rival has an open debt here is precisely why accommodating it is CHEAP: an accommodation of an acknowledged debt distinguishes nothing, because the rival never claimed to have discharged it.\n",
+    "role": "accommodation",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "8.1 worked instance"
+      }
+    ],
+    "statement": "The thermodynamically special initial state of the universe is asserted directly as a boundary datum: Sigma_C satisfies the creation-boundary Weyl condition (DEF-003), fixed by R rather than produced dynamically. What the rival must explain as an exponentially improbable dynamical accident, FCD specifies as a feature of the admissible initial data. This is the programme's WORKED INSTANCE of the relocation pattern.\n",
+    "tier": 2
+  },
+  "ACC-002": {
+    "depends_on": [
+      {
+        "claim_id": "PHY-001",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "forbids": "none",
+    "id": "ACC-002",
+    "ledger_class": "B+D",
+    "name": "Galaxy rotation curves from the created collisionless component",
+    "necessity": "coherence",
+    "notes": "NON-PROGRESSIVE. Rotation curves were known for half a century before this claim. The created component reproduces them by having the same gravitational effect as the rival's relic, which is the definition of a non-discriminating account. THE PROFILE SHAPE IS AN UNADDRESSED LIABILITY AND IS RECORDED HERE RATHER THAN OMITTED. FCD does not predict what the halo density profile should BE \u2014 under a created-component thesis the profile is a free function of the initial data, so any observed profile is accommodated. The rival's profile comes out of a calculation and is therefore falsifiable in a way FCD's is not. This is MTH-005's compression problem in miniature: a free function is long to specify, and the ledger should not pretend otherwise.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "Nothing downstream. Accommodations carry no load in the ladder.",
+    "rival_account": "Cold dark matter halos with NFW or Einasto profiles fit rotation curves across a wide range of galaxy types, and do so with a HISTORY that FCD lacks: the halos are produced by a structure-formation calculation rather than posited. Stated at full strength, the rival's account is better here, not merely equal \u2014 it derives the profile shape from simulation rather than fitting it. The genuinely hard cases for the rival are on the other side: the baryonic Tully-Fisher relation and the tightness of the radial acceleration relation are arguably better handled by MOND than by either FCD or CDM, and FCD has said nothing about them at all.\n",
+    "role": "accommodation",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "7 (ledger row); 5.1"
+      }
+    ],
+    "statement": "Flat galactic rotation curves are accounted for by the gravitational effect of the created collisionless component present in B_C, with subsequent orbital dynamics evolving under ordinary law.\n",
+    "tier": 2
+  },
+  "ACC-003": {
+    "depends_on": [
+      {
+        "claim_id": "PHY-001",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "EXT-002",
+        "dependency_type": "empirical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "forbids": "none",
+    "id": "ACC-003",
+    "ledger_class": "B+D",
+    "name": "Bullet Cluster offset from the collisionless created component",
+    "necessity": "coherence",
+    "notes": "NON-PROGRESSIVE, AND THE MOST TEMPTING ROW IN THE LEDGER TO OVERCLAIM. The Bullet Cluster is visually striking, widely known, and genuinely relevant to the dark sector, which is exactly the combination that produces the prohibited explanatory move. It discriminates between COLLISIONAL AND COLLISIONLESS, not between CREATED AND EVOLVED, and FCD's account of it is the rival's account with a different origin story bolted on. ITS REAL FUNCTION IN THIS PROGRAMME IS AS A CONSTRAINT ON FCD'S OWN HISTORY: it is one of the two reasons the superseded residual-dynamics formulation was retired (PHY-001, D1), since a static residual field cannot produce the offset. The observation did work against an FCD variant. It does none for the surviving one.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "Nothing downstream. Accommodations carry no load in the ladder.",
+    "rival_account": "This observation is the STANDARD ARGUMENT FOR particle dark matter and the standard argument against modified-gravity alternatives, and the rival account is not merely adequate but canonical. Nothing about the offset favours a created component over a thermally produced relic: both are collisionless, and collisionlessness is the entire content of the explanation.\n",
+    "role": "accommodation",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "7 (ledger row); 12.1"
+      }
+    ],
+    "statement": "In merging cluster systems the lensing-mass centroid leads the shocked X-ray gas because the created component is collisionless and passes through while the baryonic gas shocks and lags. The offset is decomposed as B (the collisionless component in the initial data) plus D (the merger dynamics, which are ordinary post-deployment physics).\n",
+    "tier": 2
+  },
+  "ACC-004": {
+    "depends_on": [
+      {
+        "claim_id": "PHY-002",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "conjectured",
+    "forbids": "none",
+    "id": "ACC-004",
+    "ledger_class": "D",
+    "name": "Dark energy as relaxation rather than a tuned constant",
+    "necessity": "coherence",
+    "notes": "`forbids: none` FOR A SPECIFIC AND REMEDIABLE REASON: the relaxation family is undeclared (PHY-002, OPN-005), and while it is undeclared the claim excludes no w(z) whatever. THE MOMENT THE FAMILY IS DECLARED THIS CLAIM SHOULD BE PROMOTED TO role: prediction WITH A `falsifies` CONDITION \u2014 it is the single most promotable entry in the ledger and the only accommodation here with a clear path off the non-progressive list. THE PATH IS TIME-LIMITED. DESI-class results are tightening w(z) now, and a family declared after the data lands is an accommodation no matter how sincerely it was held. Guard 2 cannot distinguish the two retrospectively. Declaring late costs the programme the prediction permanently.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "Nothing downstream. Accommodations carry no load in the ladder.",
+    "rival_account": "Quintessence programmes make the identical move within standard cosmology and have for decades, so the relaxation idea is not FCD's and confers no advantage; FCD's only distinctive contribution is that the initial condition is DECLARED rather than derived, which is a weaker position, not a stronger one. Meanwhile the bare-constant option remains observationally excellent: w is measured consistent with -1, and the tuning problem is a naturalness complaint rather than an empirical failure. Anthropic selection within a landscape is the rival's standard response and is not obviously worse than declaring the value in R.\n",
+    "role": "accommodation",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "5.3; 9 (P2)"
+      }
+    ],
+    "statement": "The observed accelerating expansion is accounted for by a scalar field relaxing from creation-fixed initial conditions, which removes the need to tune a bare cosmological constant to ~120 orders of magnitude below its natural scale: the present effective Lambda is where the relaxation has got to, not a fundamental parameter.\n",
+    "tier": 2
+  },
+  "AXM-001": {
+    "decisions": [
+      "D7"
+    ],
+    "epistemic_status": "argued",
+    "id": "AXM-001",
+    "name": "Contingency and triadic ground",
+    "notes": "ACYCLICITY IS LOAD-BEARING HERE. The triad warrants MD's ADMISSIBILITY; the six gates alone adjudicate its PERFORMANCE. Performance confirms the triad only in the ordinary abductive sense in which any successful programme confirms its hard core. No evaluative step may re-enter as a premise, and the dependency graph is checked mechanically for exactly this (paper \u00a72.4, Dependency direction).\n",
+    "proof_status": "axiomatized",
+    "risk_if_false": "Removing the triadic ground removes the derivation of MTH-001 (methodological designism), which would then have to be stipulated rather than derived, and removes the warrant for treating actualization by intent as an admissible causal category at all. The formal machinery downstream would survive as mathematics and lose its motivation.\n",
+    "role": "primitive",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "4 (A1); 2.2"
+      }
+    ],
+    "statement": "The physical universe is contingent and grounded in a non-contingent source that is necessarily and ontologically logical, informational and actionable \u2014 the triadic co-primitives. Assumed here; argued in the LRT and TRT development lines, with the negative case against the naturalist alternative in NAAN.\n",
+    "tier": 1
+  },
+  "AXM-002": {
+    "epistemic_status": "argued",
+    "id": "AXM-002",
+    "name": "Historicity of the creation narrative",
+    "notes": "The exegetical and theological warrant for this axiom is argued elsewhere, not here. This repository's job is the belt and the predictions. Stating that plainly is the same discipline the sibling CAC programme adopts (see relation-to-cac.md): a hard core held by methodological DECISION is orthodox Lakatos; a core held by decision while CLAIMING necessity is the conventionalist twist Popper warned against. SCOPE NOTE, AND IT IS THE DIFFERENCE FROM CAC. A2 asserts historicity. It does NOT assert a six-day chronology, a young earth, or a Day Four reading. FCD's core is strictly weaker than CAC's on exactly this point, which is why D12 can leave \"real elapsed local time\" as a live branch without contradicting anything in the core.\n",
+    "proof_status": "axiomatized",
+    "risk_if_false": "The requirement set R loses its independent source. Guard 2 of the Bayesian framework (MTH-006) depends on R being fixed by A2 PRIOR TO and INDEPENDENTLY OF the observation set O; without an independent source for R, the concentrated prior is a posterior in disguise and the entire Occam-factor argument collapses.\n",
+    "role": "primitive",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "4 (A2)"
+      }
+    ],
+    "statement": "Genesis records genuine historical events. \"Stretching out the heavens\" (Isa 40:22; 42:5; 44:24; 45:12; Zech 12:1, ESV) denotes an actual creative act described theologically rather than technically.\n",
+    "tier": 1
+  },
+  "AXM-003": {
+    "depends_on": [
+      {
+        "claim_id": "AXM-002",
+        "dependency_type": "exegetical"
+      },
+      {
+        "claim_id": "AXM-001",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "id": "AXM-003",
+    "name": "Functional maturity, scoped by revealed function",
+    "necessity": "strong",
+    "notes": "THE WORD \"SCOPED\" CARRIES THE WHOLE WEIGHT. Unscoped maturity is the Omphalos position and is unfalsifiable, because any observation can be absorbed by asserting it was created that way. The scope is what converts the axiom into an architecture with costs: it is why the JWST early-structure observations are DECLINED as support (MTH-007), why extra-sector transients are a genuine open problem (OPN-003) rather than an encoding opportunity, and why D12 is hard instead of trivial. An axiom whose chief function is to generate the programme's hardest problems is not doing apologetic work.\n",
+    "proof_status": "axiomatized",
+    "risk_if_false": "This is the architectural bridge: every empirical claim in the programme lives downstream of it. Without scoped maturity there is no principled boundary between what is encoded in B_C and what evolves, and the ledger's B/D distinction (MTH-003) has nothing to be principled ABOUT.\n",
+    "role": "bridge",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "4 (A3); 4 Remark 4.1"
+      }
+    ],
+    "statement": "Divine creative action characteristically produces immediately operational systems. Maturity claims are SCOPED: the earth-facing sector is initialized mature; the deep cosmos receives seed initialization with genuine subsequent dynamics. The scope is set by A2's revealed function, not by explanatory convenience.\n",
+    "tier": 1
+  },
+  "AXM-004": {
+    "decisions": [
+      "D15"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "AXM-001",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "id": "AXM-004",
+    "name": "Operational fidelity",
+    "notes": "A4 IS WHAT CLOSES THE ACCELERATED-DECAY EXIT, and the closure is load-bearing rather than incidental (D15). Mature-sector chronology runs on ordinary decay constants. The programme could have bought itself an easy answer to D12 by relaxing this axiom and declined to, on two grounds: the fine-tuning premise of PHY-005 makes compressed decay catastrophically anti-functional and therefore internally inconsistent with R, and a programme that adjusts its laws to absorb its hardest observation has stopped being testable. The cost is that D12 stays open. That is the correct trade.\n",
+    "proof_status": "axiomatized",
+    "risk_if_false": "Evolution from B_C would be unconstrained and gate G4 (observational coherence) would be unfalsifiable, since any mismatch between the evolved solution and observation could be absorbed by adjusting the law rather than the model.\n",
+    "role": "primitive",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "4 (A4)"
+      }
+    ],
+    "statement": "Post-deployment, creation behaves lawfully. Operational science accurately describes repeatable present processes; no post-deployment suspension, alteration or tuning of physical law is invoked.\n",
+    "tier": 1
+  },
+  "DEF-001": {
+    "depends_on": [
+      {
+        "claim_id": "AXM-003",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "AXM-004",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "id": "DEF-001",
+    "name": "The deployment state as general-relativistic Cauchy data",
+    "notes": "THE CONSTRAINT EQUATIONS ARE NOT YET WRITTEN DOWN WITH THE CREATED COMPONENT'S STRESS-ENERGY INCLUDED (\u00a75.4 is a TODO), so `proof_status` is `prose_only` and not `verified`. The formulation is standard 3+1 ADM and carries no novelty; what is novel is the claim that the data are FUNCTIONALLY SPECIFIED rather than dynamically generated, and that claim is what G2 must test. CONTRAST OWED (\u00a75.5, STUB): bounce cosmologies and the Hartle-Hawking no-boundary proposal are rival answers to the same boundary question and the paper currently gestures at them rather than engaging. Questions about \"before Sigma_C\" are category errors under AXM-001, but saying so is not the same as engaging the rivals, and a referee will not accept the first as a substitute for the second.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "This is the formalization that makes the programme a physics programme rather than an architectural metaphor. Without constraint-satisfying Cauchy data there is no G2 to attempt, no toy-model programme, and no sense in which \"created mature\" is a mathematically specified state rather than an assertion.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "3 (Defs. 3.1, 3.2); 5.4; 5.5"
+      }
+    ],
+    "statement": "The deployment state is the Cauchy data B_C = (Sigma_C, h_ij, K_ij, Psi, Pi_Psi) on a spacelike creation hypersurface Sigma_C, where h_ij is the induced 3-metric, K_ij the extrinsic curvature, and (Psi, Pi_Psi) the matter fields and their conjugate momenta, SUBJECT TO the Hamiltonian and momentum constraints of general relativity. Sigma_C replaces, rather than evolves from, the classical singularity and the quantum-cosmology boundary; there is no pre-Sigma_C physics within the model.\n",
+    "tier": 2
+  },
+  "DEF-002": {
+    "depends_on": [
+      {
+        "claim_id": "DEF-001",
+        "dependency_type": "formal"
+      },
+      {
+        "claim_id": "MTH-002",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "conjectured",
+    "id": "DEF-002",
+    "name": "Admissibility set and the empty-admissibility falsification condition",
+    "notes": "THE CONDITION IS ONLY AS SHARP AS R IS DECLARED, AND R IS NOT YET DECLARED. Def. 3.3 requires R to be fixed in advance of evaluation; the paper supplies one example (a habitable earth-facing sector with operational luminaries, Gen 1:14-18) and no enumerated roster. Until R is a list, \"A_C(R) is empty\" is not a checkable condition and P4 is not a checkable prediction \u2014 which is why P4 is registered as OPN-006 rather than as a PRD. Writing R down is cheap, unglamorous, and blocks more downstream work than anything else on the roadmap.\n",
+    "proof_status": "open",
+    "risk_if_false": "Empty admissibility is the programme's cleanest falsification condition and the one most fully under its own control. Losing it would leave falsification resting entirely on PRD-001 and PRD-002, both of which depend on external experimental programmes the model does not run.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "3 (Defs. 3.3, 3.4, 3.5); 9 (P4); 10"
+      }
+    ],
+    "statement": "The admissibility set A_C(R) is the set of deployment states jointly satisfying (i) the functional requirements R, (ii) the gravitational constraint equations, (iii) constitutive compatibility with known microphysics or explicitly declared new degrees of freedom, and (iv) observational coherence with the present data set O. FCD IS FALSIFIED, for a declared R, if A_C(R) is empty.\n",
+    "tier": 2
+  },
+  "DEF-003": {
+    "decisions": [
+      "D10"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "DEF-001",
+        "dependency_type": "formal"
+      },
+      {
+        "claim_id": "MTH-004",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "EXT-004",
+        "dependency_type": "formal"
+      }
+    ],
+    "epistemic_status": "conjectured",
+    "id": "DEF-003",
+    "name": "Creation-boundary Weyl condition",
+    "necessity": "strong",
+    "notes": "HELD CONDITIONALLY AND SAID SO. The identification of low Weyl curvature with low gravitational entropy is a DECLARED MODEL-INTERNAL DEFINITION, not an established result \u2014 there is no agreed definition of gravitational entropy in the literature. The argument's DIRECTION survives any functional in the class; the EXPONENT in the associated quantitative premise is estimate-specific and belongs to EXT-001. THE SPECIFIC FUNCTIONAL IS NOT YET FIXED (\u00a73 Def. 3.9 TODO) and the Clifton-Ellis- Tavakol reference is UNVERIFIED against the primary. Both are blocking for any quantitative use of ACC-001. STRONG NECESSITY IS CLAIMED AND ARGUED: any R containing functioning thermodynamic systems requires an entropy gradient, and an entropy gradient requires a low-entropy past boundary. The condition therefore derives from R and not from O, which is what Guard 2 requires of it.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "ACC-001, the programme's one worked instance of the relocation pattern, rests on this definition. If no member of the candidate functional class supports the identification of low Weyl curvature with low gravitational entropy, the entropy argument becomes a bare assertion that the initial state was special.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "3 (Def. 3.9); 8.1 worked instance"
+      }
+    ],
+    "statement": "Sigma_C satisfies C_abcd ~ 0: Weyl curvature small relative to the Ricci curvature sourced by the created matter content. Gravitational entropy S_grav is defined MODEL-INTERNALLY by a declared functional drawn from the candidate class in the literature (Clifton-Ellis-Tavakol type proposals). Under any member of the class that vanishes with Weyl curvature, the deployment state is a low-gravitational-entropy state.\n",
+    "tier": 2
+  },
+  "EXT-001": {
+    "decisions": [
+      "D10"
+    ],
+    "epistemic_status": "conjectured",
+    "external_citations": [
+      "Penrose, R. (1979) 'Singularities and time-asymmetry', in Hawking & Israel (eds.) General Relativity: An Einstein Centenary Survey. UNVERIFIED",
+      "Penrose, R. (1989) The Emperor's New Mind. UNVERIFIED - locate the 10^(10^123) passage and quote directly",
+      "Penrose, R. (2004) The Road to Reality. UNVERIFIED"
+    ],
+    "id": "EXT-001",
+    "name": "Penrose initial-state phase-space volume estimate",
+    "notes": "ADMITTED AS A CONDITIONAL QUANTITATIVE PREMISE, NOT AS AN ESTABLISHED RESULT \u2014 this is the D10 scoping and it is deliberate. epistemic_status is `conjectured` because the figure is contested: it depends on the Liouville measure being the right measure and on the Bekenstein-Hawking bound applying as used, and the counter-literature disputes both. The paper's standing instruction is to REPORT THE DISPUTE AND NOT SMOOTH IT. ALL THREE CITATIONS ARE UNVERIFIED AGAINST PRIMARIES. Quoting a famous number through secondary characterization is exactly the failure the programme's source protocol exists to prevent, and the number is famous enough that the temptation is real. SEPARATELY WORTH STATING: inflation RELOCATES rather than removes the problem, since the pre-inflationary patch itself requires low-entropy conditions. That point is Penrose's own and is not FCD's contribution.\n",
+    "proof_status": "imported",
+    "risk_if_false": "ACC-001 loses its quantitative force and retains only its qualitative form (the initial state was thermodynamically special), which is far weaker and much more widely conceded.\n",
+    "role": "imported",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "8.1 worked instance"
+      }
+    ],
+    "statement": "Penrose estimates the phase-space volume of an initial state compatible with our universe's thermodynamic history at one part in 10^(10^123), computed against the Liouville measure with the Bekenstein-Hawking entropy bounding the accessible volume. Penrose treats the condition as a boundary hypothesis REQUIRING EXPLANATION (the Weyl curvature hypothesis) and proposes conformal cyclic cosmology to supply it.\n",
+    "tier": 2
+  },
+  "EXT-002": {
+    "epistemic_status": "established",
+    "external_citations": [
+      "Clowe, D. et al. (2006) 'A direct empirical proof of the existence of dark matter'. UNVERIFIED - retrieve primary"
+    ],
+    "id": "EXT-002",
+    "name": "Bullet Cluster lensing-mass offset",
+    "notes": "THIS OBSERVATION IS EVIDENCE FOR A COLLISIONLESS COMPONENT, NOT FOR FCD. It is the standard argument for PARTICLE dark matter and the standard argument AGAINST MOND (\u00a712.1). FCD's created component and the rival's thermally produced relic both accommodate it equally well, which is why ACC-003 forbids nothing. Citing the Bullet Cluster as FCD support would be the prohibited explanatory move in its most tempting form: the observation is genuinely striking, genuinely relevant, and genuinely non-discriminating.\n",
+    "proof_status": "imported",
+    "risk_if_false": "ACC-003 has no content, and the created-component thesis loses the observation that most cleanly distinguishes a collisionless component from modified-gravity rivals.\n",
+    "role": "imported",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "7 (ledger row); 12.1"
+      }
+    ],
+    "statement": "In merging cluster systems of the 1E 0657-558 class, the weak-lensing mass centroid is offset from the X-ray-emitting baryonic gas, which is shocked and lags behind. The observation is standardly read as direct evidence for a collisionless massive component distinct from the baryons.\n",
+    "tier": 2
+  },
+  "EXT-003": {
+    "decisions": [
+      "D13"
+    ],
+    "epistemic_status": "established",
+    "external_citations": [
+      "Planck Collaboration, cosmological parameter and polarization papers. UNVERIFIED - retrieve primaries"
+    ],
+    "id": "EXT-003",
+    "name": "E-mode polarization is generated by plasma dynamics through last scattering",
+    "notes": "THIS IMPORTED RESULT CONSTRAINS FCD RATHER THAN SUPPORTING IT, and it is registered for that reason. It forces the D13 resolution onto the pre-recombination branch: B_C must carry the right pre-recombination thermal and perturbation state, and last scattering must be a genuine dynamical event. The accepted cost, stated in D13, is that the chronology machinery becomes LOAD-BEARING for last scattering and for every observed transient \u2014 the programme took the expensive branch because the cheap one was inadmissible under its own ledger rule.\n",
+    "proof_status": "imported",
+    "risk_if_false": "The E-mode argument is what rules out Branch A \u2014 a boundary-encoded, already free-streaming CMB. Without it the programme could take the cheap branch, and would then be encoding a detailed pattern in B_C with no functional necessity behind it, spending MTH-005's compression claim to do so.\n",
+    "role": "imported",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "5.6a; 7 (CMB ledger row); 9 (P3)"
+      }
+    ],
+    "statement": "The observed acoustic peak structure and E-mode polarization of the microwave background are generated by photon-baryon plasma dynamics through the epoch of last scattering, with the polarization pattern phase-correlated with the temperature anisotropies in a manner characteristic of causal evolution rather than of an imposed pattern.\n",
+    "tier": 2
+  },
+  "EXT-004": {
+    "decisions": [
+      "D10"
+    ],
+    "epistemic_status": "conjectured",
+    "external_citations": [
+      "Clifton, T., Ellis, G.F.R. and Tavakol, R. (2013) 'A gravitational entropy proposal', Classical and Quantum Gravity 30(12), 125009. UNVERIFIED"
+    ],
+    "id": "EXT-004",
+    "name": "Candidate gravitational-entropy functionals",
+    "notes": "epistemic_status is `conjectured` because THERE IS NO SETTLED DEFINITION OF GRAVITATIONAL ENTROPY in general relativity; the candidate class is a live research area with competing proposals and no consensus. The programme's honest position is that it borrows a contested construct, declares which member it uses, and holds the conclusion conditionally on that choice. THE SPECIFIC FUNCTIONAL IS NOT YET FIXED and the citation is UNVERIFIED. Both are blocking for quantitative use.\n",
+    "proof_status": "imported",
+    "risk_if_false": "DEF-003's model-internal definition loses its anchor in the literature and becomes a bespoke definition adopted because it gives the programme the answer it wants \u2014 which is a fair characterization if no independent candidate class exists.\n",
+    "role": "imported",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "3 (Def. 3.9)"
+      }
+    ],
+    "statement": "A class of proposals in the literature defines a gravitational entropy functional built from the Weyl and Ricci curvature invariants, constructed so that the functional vanishes in conformally flat (Weyl-zero) configurations and grows with Weyl dominance. Clifton-Ellis-Tavakol type proposals are representative of the class.\n",
+    "tier": 2
+  },
+  "MTH-001": {
+    "decisions": [
+      "D6",
+      "D7"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "AXM-001",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "id": "MTH-001",
+    "name": "Methodological designism",
+    "notes": "TWO GUARDS SHIP WITH THIS CLAIM AND BOTH CUT AGAINST IT. (1) The historical argument (\u00a72.3: Kepler, Boyle, Newton's General Scholium) cuts only NEGATIVELY \u2014 it shows MN is optional, and does not by itself justify MD. Confidence is HIGH that the primary texts support the weak characterization and MEDIUM on any stronger causal thesis about why science arose where it did; the paper is instructed to keep the claim at the weaker level. (2) MD must never function as an explanation-stopper: \"designed\" is a constraint on admissible initial data, never a substitute for a mechanism or a ledger classification, and MTH-003 is binding on the programme's own advocates. The positive justification is pragmatic and symmetric with how MN is actually defended \u2014 explanatory performance \u2014 which routes into MTH-002.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "Without the derivation MD is a stipulation, and a stipulated methodology is exactly what the programme accuses MN of being. The charge would then be symmetric and the demarcation objection (paper \u00a712.5) would land.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "2.1 (Def. 2.2); 2.2; 2.4"
+      }
+    ],
+    "statement": "The investigative posture under which natural systems may be examined as engineered systems: deployment-architecture hypotheses are admissible, and are evaluated by the same gates, ledger and falsification conditions as any rival. MD is DERIVED from AXM-001 rather than stipulated \u2014 the logical member of the triad grounds intelligibility, the informational member grounds specification, the actionable member grounds actualization by intent as an admissible causal category. Methodological naturalism accepts the first two in practice and excludes the third by convention.\n",
+    "tier": 0
+  },
+  "MTH-002": {
+    "depends_on": [
+      {
+        "claim_id": "MTH-001",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "id": "MTH-002",
+    "name": "The six-gate evaluation hierarchy",
+    "notes": "CURRENT STANDING AGAINST ITS OWN GATES, so it is not discovered later. G1 is plausible but unchecked, since R has never been written down as an enumerated set \u2014 the paper gives one example (Gen 1:14-18 luminaries) and no roster. G2 is UNPASSED and is what OPN-006 exists to attempt. G3 is partially met, the created collisionless component being a declared new degree of freedom without a covariant action yet. G4 is met for some rows of the ledger and OPEN for six. G5 is untested. G6 is ASSERTED AND UNMEASURED (MTH-005, OPN-004). A six-gate hierarchy with one gate arguably cleared is a research plan, and the appraisal log must not read otherwise. Remark 2.1 maps the gates to the triad: G1 realizes the logical member, G6 the informational, and the deployment event itself the actionable. Remark 6.2 maps them to systems engineering: G2-G5 are verification, G6 is validation, R is a requirement set and the ledger is a traceability matrix.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "The gates are the whole of the programme's claim to evaluation under MD. Without them MD is a licence to posit rather than a method, and \u00a72.4's \"demarcation by performance under shared gates\" has no shared gates to appeal to.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "6; 2.2 Remark 2.1"
+      }
+    ],
+    "statement": "Evaluation proceeds through an ordered hierarchy, and failure at any gate halts advancement. G1 logical compatibility (R internally consistent); G2 constraint admissibility (some B_C satisfying R satisfies the GR constraints); G3 constitutive compatibility (matter content consistent with known microphysics or declared new degrees of freedom from a covariant action); G4 observational coherence (evolution from B_C reproduces the classified observables); G5 dynamical stability over the claimed operational history; G6 generative compression, K(R) << K(O).\n",
+    "tier": 0
+  },
+  "MTH-003": {
+    "depends_on": [
+      {
+        "claim_id": "MTH-002",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "id": "MTH-003",
+    "name": "Observable ledger and the prohibited explanatory move",
+    "notes": "MECHANIZED, NOT MERELY STATED. The schema requires `ledger_class` on every claim that asserts an observable, and `0-program-methods/ops/ledger_hygiene_check.py` re-reads the paper's \u00a77 table on every build, refusing a row with no class and refusing a claim that cites an `open` row as support. A rule of this importance held only in prose is a rule the programme will break under pressure, and the pressure arrives precisely when a hard observation shows up. SIX ROWS ARE CURRENTLY `open` and therefore currently unusable as support: the Hubble tension, chronometric ratios, white-dwarf cooling and local isochrones, large-scale isotropy statistics, high-redshift steady flux, and extra-sector transients. One row is `declined` (MTH-007). That the open rows include most of the observations a sympathetic reader would want to claim is the rule working as designed.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "This rule and MTH-004 are the entire answer to the accommodation objection. A deployment model that can encode any observation in B_C has a diffuse likelihood and loses the Bayesian comparison on Occam grounds by its own \u00a78.1 argument. Losing this rule does not weaken the programme; it ends it.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "3 (Def. 3.6); 7; 8.4"
+      }
+    ],
+    "statement": "Every target observable is classified IN ADVANCE as exactly one of (B) a boundary datum encoded in B_C, (D) a dynamical consequence of evolution from B_C, or an explicit decomposition into both with the decomposition stated. A measurement-operator column records how the observable is accessed empirically. UNCLASSIFIED OBSERVABLES MAY NOT BE CLAIMED AS SUPPORT, and no observable may migrate to the boundary column after the fact.\n",
+    "tier": 0
+  },
+  "MTH-004": {
+    "depends_on": [
+      {
+        "claim_id": "MTH-003",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "id": "MTH-004",
+    "name": "Scoped functional necessity",
+    "notes": "THE TEST BINDS AGAINST THE PROGRAMME'S OWN INTERESTS AND THAT IS THE POINT. It licenses the radiogenic thermal inventory (PHY-005, `strong`) and REFUSES the chronometric concordance structure that sits in the same rocks (OPN-002), because stable daughters contribute nothing to the thermal function and isochron slopes across co-genetic minerals have no functional role. A necessity test that never returned \"no\" would not be a test. Mechanized via the schema's `necessity` field on every initialization claim.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "Scoped FNC is what retires the Omphalos objection (\u00a712.3) and what distinguishes FCD from unrestricted apparent-age frameworks (\u00a712.9). Without it, maturity is claimable wherever it is convenient, and the difference between this programme and Gosse's is presentational.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "3 (Def. 3.8); 12.3; 12.9"
+      }
+    ],
+    "statement": "Distinguish STRONG NECESSITY (property p must exist at initialization for some requirement r_i in R to hold) from CONFIGURATIONAL COHERENCE (p is consistent with, and jointly compressible under, R). Only strong necessity licenses a maturity claim; coherence licenses admissibility only.\n",
+    "tier": 0
+  },
+  "MTH-005": {
+    "decisions": [
+      "D11"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "MTH-002",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "AXM-001",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "conjectured",
+    "id": "MTH-005",
+    "name": "Generative compression as the design claim",
+    "notes": "ASSERTED AND UNMEASURED, WHICH IS THE PROGRAMME'S LARGEST SINGLE DEBT. epistemic_status is `conjectured` and proof_status `open` deliberately: no estimate of either side exists. OPN-004 is the task; until it runs, G6 is a claim the programme makes about itself with no number behind it, and every \u00a78.1 parsimony argument is conditional on a quantity nobody has computed. TWO KNOWN COMPLICATIONS, RECORDED NOW. (1) Guard 1 (MTH-006) requires the comparison be run at the same descriptive level on both sides: FCD's REALIZED B_C is enormously detailed as raw data and its low complexity is a claim about the GENERATIVE description only. (2) D11's constants partition cuts both ways \u2014 folding anthropic-sensitive constants into R lengthens K(R) while extending generative scope, and the estimate must account for both effects rather than the flattering one. THE LIGHT CONE IS WHERE THIS CLAIM IS MOST EXPOSED. \"Observationally coherent incoming light cone\" is short; the particular galaxies, fluxes and events are not. Detail exceeding functional necessity must be classified as seed-sector dynamics or the compression claim is SPENT rather than supported (\u00a75.6c).\n",
+    "proof_status": "open",
+    "risk_if_false": "If K(R) is not much less than K(O), the deployment state is an elaborate restatement of the observations rather than a generative account of them, the Occam-factor argument of \u00a78.1 inverts, and the programme loses the Bayesian comparison to the rival it was constructed to beat.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "3 (Def. 3.7); 6 (G6, Remark 6.1); 8.1; 8.5"
+      }
+    ],
+    "statement": "The design-relevant claim is K(R) << K(O): the declared requirement set is radically shorter in description length than the observation set it organizes, where K is Kolmogorov complexity approximated in practice by minimum description length. Gates G1-G5 establish POSSIBILITY; G6 establishes NON-ARBITRARINESS, and G6 is therefore the load-bearing element of the design claim.\n",
+    "tier": 2
+  },
+  "MTH-006": {
+    "decisions": [
+      "D9",
+      "D10"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "MTH-005",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "MTH-003",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "id": "MTH-006",
+    "name": "The three Bayesian guards",
+    "notes": "GUARD 2 IS A PARAMETRIC-CIRCULARITY CHECK IN THE STRICT SENSE and is the guard most likely to be violated silently, because violating it feels like progress: an element of R quietly tuned to an observation it later \"predicts\" reads as the model working. The ledger (MTH-003) is the enforcement mechanism and the acyclic dependency graph is the audit. GUARD 3 IS SCOPED, not absolute (D10) \u2014 it targets theory-space measures and deliberately does not void the Liouville-measure premise in ACC-001, which is admitted as conditional rather than discarded.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "Each guard blocks a specific self-inflicted defeat. Without Guard 1 the programme compares its generative description against the rival's realized fit and wins by equivocation. Without Guard 2 the prior is a posterior in disguise and the Occam advantage evaporates entirely. Without Guard 3 the parsimony argument rests on a measure nobody can define, which is the same objection the programme presses against the multiverse (\u00a712.8).\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "8.1; 8.4"
+      }
+    ],
+    "statement": "The Occam-factor comparison between the naturalist package and R-motivated concentrated priors is bound by three guards. GUARD 1, symmetric accounting: the comparison runs at the same descriptive level on both sides, K(R + laws) against K(naturalist generative package + laws + tuned parameters), with neither side permitted to hide complexity in unexamined foundations. GUARD 2, prior independence: the concentrated prior is legitimate only because R is fixed by AXM-002 independently of the observation set, and no element of R may be reverse-engineered from an observable it is later credited with predicting. GUARD 3, measure problem: claims of \"small successful measure\" over THEORY space are radically underdetermined and must be stated conditionally or translated into description-length terms, while the phase-space Liouville measure within a fixed theory is comparatively well defined and admits conditional quantitative premises.\n",
+    "tier": 0
+  },
+  "MTH-007": {
+    "depends_on": [
+      {
+        "claim_id": "MTH-003",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "MTH-004",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "id": "MTH-007",
+    "ledger_class": "declined",
+    "name": "Ledger restraint \u2014 the declined JWST claim",
+    "notes": "REGISTERED AS A METHODOLOGICAL CLAIM RATHER THAN AS AN ACCOMMODATION, deliberately. It is not an accommodation the programme made; it is one it refused, and counting it in the accommodation ledger would inflate a number that is supposed to be uncomfortable. A reader checking whether the anti-accommodation machinery ever actually fires should be pointed here and at OPN-002, which are the two places it has fired against something the programme wanted.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "Nothing downstream breaks if the restraint is abandoned \u2014 which is exactly why it is registered. The cost of abandoning it is not structural but evidential: the programme would acquire a popular talking point and lose the only demonstration it currently has that its anti-accommodation rules are more than decorative.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "11; 7 (ledger row)"
+      }
+    ],
+    "statement": "Early-massive-galaxy observations from JWST are frequently offered as support for mature creation. The ledger DECLINES the claim. \"Unexpectedly mature\" is defined relative to the rival's structure-formation timeline, and scoped functional necessity does not assign the deep cosmos strong-necessity maturity \u2014 the deep cosmos is seed-initialized under AXM-003. The example is retained precisely because the classification rules bind against the programme's own apparent interests.\n",
+    "tier": 0
+  },
+  "OPN-001": {
+    "decisions": [
+      "D3"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "MTH-004",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "AXM-003",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "open",
+    "id": "OPN-001",
+    "name": "The sector boundary has no formal statement",
+    "notes": "THE UNDECLARED BOUNDARY IS A HIDDEN FREE FUNCTION AND SHOULD BE COUNTED AS ONE. Every time an observation is assigned to the seed sector rather than the mature sector, a choice is being made that no stated rule constrains. MTH-005's compression claim is affected directly: an unstated partition is not free to specify, and K(R) must include it. DEVELOP THE PROBLEM STATEMENT AND THE PREDICTION CLASS TOGETHER (paper \u00a712.4). The boundary is the programme's clearest liability and a potential observational ASSET at the same time \u2014 a formalized boundary either predicts specific low-amplitude signatures or predicts their absence above a declared threshold, and either branch is real content. Solving it as a liability alone wastes it.\n",
+    "proof_status": "open",
+    "risk_if_false": "This is now LOAD-BEARING rather than tidy-up. PRD-002's falsifier says \"outside the declared sector\" and there is no declared sector, so the programme's second prediction is not fully operationalized. OPN-007's entire prediction class is blocked on it. And without a boundary statement, the mature/seed partition is available to be drawn wherever an awkward observation requires \u2014 which is the accommodation objection with a free parameter attached.\n",
+    "role": "open",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "12.4; 9 (P6); 9 (P5)"
+      }
+    ],
+    "statement": "Where and how the mature earth-facing sector transitions to the seed-initialized deep cosmos has not been formally stated, nor has it been decided whether the boundary is an axiom, a scoped restriction, or an open problem in its own right (D3). The partition is invoked throughout the programme and defined nowhere.\n",
+    "tier": 2
+  },
+  "OPN-002": {
+    "decisions": [
+      "D12",
+      "D15"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "PHY-005",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "MTH-004",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "AXM-003",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "open",
+    "id": "OPN-002",
+    "ledger_class": "open",
+    "name": "Chronometric concordance without strong-necessity cover",
+    "notes": "THE PROBLEM IS NARROWED, NOT SOFTENED (D15). The thermal inventory is licensed; the concordance structure is not. Narrowing sharpened the problem by removing the part that had an answer and leaving the part that does not. ONE EXIT IS CLOSED FROM THE INSIDE. Accelerated decay is the standard move and PHY-005 makes it INTERNALLY INCONSISTENT with R: compressing the integrated decay energy into a short chronology is catastrophically anti-functional, cooking the thing the heat was fine-tuned to sustain. The exit is not merely debt-laden; it is self-defeating, and the programme closed it on its own premises rather than under external pressure. TWO LIVE BRANCHES REMAIN, AND NEITHER EXISTS YET. (a) Real elapsed local time, which requires rethinking AXM-003's scoping \u2014 available to FCD in a way it is NOT available to the sibling CAC programme, because FCD's AXM-002 asserts historicity WITHOUT a chronology commitment (see relation-to-cac.md). (b) An as-yet-unidentified strong-necessity argument covering the concordance structure itself. As of this draft neither has been supplied, and the paper says so without smoothing. PHY-004 DOES NOT HELP AND MAKES IT WORSE. Short mature-sector proper time makes locally recorded long chronometer readings HARDER to classify, not easier. The two hardest problems do not share a solution candidate.\n",
+    "proof_status": "open",
+    "risk_if_false": "This sits INSIDE the sector where maturity is claimed most strongly, which is what makes it the hardest problem the programme has. If no admissible resolution exists, either MTH-004 must be relaxed \u2014 which ends the programme's answer to the accommodation objection \u2014 or AXM-003's scoping must be rethought. Neither is a small repair.\n",
+    "role": "open",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "12.7; 7 (chronometric ratios ledger row)"
+      }
+    ],
+    "statement": "Radiometric chronometric structure inside the mature sector \u2014 accumulated STABLE daughters (Pb-206, Pb-207, Ar-40), isochron slopes across co-genetic minerals, and cross-system concordance among independent decay constants \u2014 is excess specification with no strong-necessity argument covering it. Stable daughters contribute nothing to the thermal function that licenses the parent inventory (PHY-005), and isochron methods are insensitive to initial daughter composition BY CONSTRUCTION, so reproducing an observed slope requires correlated ratios arranged across minerals with no functional role whatever.\n",
+    "tier": 2
+  },
+  "OPN-003": {
+    "decisions": [
+      "D13",
+      "D14"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "PHY-003",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "PHY-004",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "MTH-003",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "open",
+    "id": "OPN-003",
+    "ledger_class": "open",
+    "name": "Extra-sector transients encode events that did not occur",
+    "notes": "THE PROGRAMME CLOSED THE EASY DOOR ITSELF AND THAT IS WHY THIS IS HARD. Encoding the 1987A neutrino burst in B_C would dissolve the problem instantly, and MTH-003 forbids it \u2014 the ledger rule binding against the programme's own convenience in the most expensive place it does so anywhere. THE LIVE BRANCH IS PHY-004: extra-sector transients can be GENUINE post-deployment events occurring in long deep-cosmos proper time while mature-sector proper time is short. This is a real resolution and not a dodge, but it inherits every one of PHY-004's guards, and the magnitude constraint (OPN-009) is the one most likely to be fatal. CROSS-CHANNEL CONSISTENCY IS THE SHARP EDGE. A single-channel signal might be argued about. A neutrino burst arriving hours before an optical light curve, from a source whose ring geometry independently fixes the distance, is three instruments agreeing on one history. Any account must explain not merely arrival but the INTERNAL CONSISTENCY of processes unfolding at distance.\n",
+    "proof_status": "open",
+    "risk_if_false": "The programme's SECOND-HARDEST problem, after OPN-002. The trilemma has one live branch and it runs entirely through PHY-004's dilation history, which is itself unevaluated (OPN-009). If the dilation magnitude proves inadmissible on flux-loading grounds, this problem has no remaining branch at all.\n",
+    "role": "open",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "5.6b; 7 (extra-sector transients ledger row); 12.6"
+      }
+    ],
+    "statement": "Transient signals from beyond the mature sector encode SPECIFIC EVENTS with internal duration and cross-channel consistency: SN 1987A arrived as a light curve plus a coincident neutrino burst from ~168,000 ly; gravitational-wave chirps encode long inspiral histories; multimessenger events of the GW170817 class encode the same history consistently across independent channels. Boundary-encoding such signals asserts events that never occurred, which is prohibited apparent history under MTH-003 and MTH-004, and no functional-observation requirement plausibly demands witnessing a particular stellar death. Every observed extra-sector transient is therefore EITHER a genuine post-deployment event, reinstating the light-travel problem at full strength for that signal, OR a counterexample to the in-transit sub-branch.\n",
+    "tier": 2
+  },
+  "OPN-004": {
+    "decisions": [
+      "D4",
+      "D9",
+      "D11"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "MTH-005",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "MTH-006",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "open",
+    "id": "OPN-004",
+    "name": "The compression claim has never been estimated",
+    "notes": "FIRST-PRIORITY FORMAL TASK, AND IT NOW ARBITRATES TWO THINGS RATHER THAN ONE: gate G6 and the \u00a78.1 prior comparison. Even a crude but explicit estimate would convert the free-parameter and low-entropy critiques from rhetorical advantages into measured ones. FOUR CAUTIONS BIND THE ESTIMATE AND THREE OF THEM CUT AGAINST FCD. (1) Shared physical laws cancel from both sides. (2) The naturalist side's length is dominated by PRIOR VOLUME AND TUNING, not raw parameter count \u2014 counting ~19 parameters and declaring victory is the error the estimate exists to avoid. (3) The FCD side must DESCRIBE the B_C class, not merely name it, and several of its components are currently free functions: the halo density profile (ACC-002), the sector boundary (OPN-001), and the dilation history (PHY-004). (4) D11's constants partition lengthens K(R) while extending generative scope, and both effects must be carried. A CRUDE ESTIMATE DONE BADLY IS WORSE THAN NONE, so the estimate ships with its assumptions tabulated and its sensitivity to them stated, or it does not ship.\n",
+    "proof_status": "open",
+    "risk_if_false": "G6 is what converts admissibility into non-arbitrariness (Remark 6.1). Without it the programme can at best show that a functionally specified deployment state is POSSIBLE, which is a claim almost nobody disputes and which distinguishes FCD from nothing.\n",
+    "role": "open",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "8.5; 6 (G6); 13"
+      }
+    ],
+    "statement": "G6 asserts K(R) << K(O) and no estimate of either side exists. The MDL worked estimate (paper \u00a78.5) is unwritten, so the programme's load-bearing design claim carries no number, and every \u00a78.1 parsimony argument is conditional on a quantity nobody has computed.\n",
+    "tier": 2
+  },
+  "OPN-005": {
+    "depends_on": [
+      {
+        "claim_id": "PHY-002",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "open",
+    "id": "OPN-005",
+    "ledger_class": "open",
+    "name": "The dark-energy relaxation family is undeclared",
+    "notes": "THIS IS THE CHEAPEST OPEN ITEM IN THE PROGRAMME AND IT IS BEING SPENT BY DELAY. Declaring an action class is ordinary theoretical work with no conceptual obstacle; the obstacle is entirely one of not having done it. THE WINDOW IS CLOSING AND CLOSES PERMANENTLY. DESI-class results are tightening w(z) now. A family declared AFTER the data lands is an accommodation however sincerely it was held beforehand, and Guard 2 (MTH-006) cannot distinguish the two retrospectively \u2014 nor should a referee be expected to take the programme's word for it. Declare the family, register the falsifier, and promote ACC-004; or accept that the opportunity was forfeited and say so in the appraisal log.\n",
+    "proof_status": "open",
+    "risk_if_false": "A cheap and available prediction goes unregistered, leaving the programme with two novel-fact claims where it could have three, and leaving ACC-004 permanently among the non-progressive accommodations.\n",
+    "role": "open",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "5.3; 9 (P2); 13"
+      }
+    ],
+    "statement": "Paper \u00a79's P2 states that dark-energy evolution will be consistent with scalar relaxation from fixed initial conditions, and the specific w(z) family is TBD in \u00a75.3. Until the family is declared, P2 excludes nothing \u2014 any observed w(z) is consistent with SOME scalar field \u2014 and it cannot be registered as a prediction, since the schema requires a Popperian `falsifies` condition and none can be written.\n",
+    "tier": 2
+  },
+  "OPN-006": {
+    "depends_on": [
+      {
+        "claim_id": "DEF-002",
+        "dependency_type": "formal"
+      }
+    ],
+    "epistemic_status": "open",
+    "id": "OPN-006",
+    "name": "Non-emptiness of the admissibility set is unproven, and R is undeclared",
+    "notes": "DECLARING R IS THE SINGLE HIGHEST-LEVERAGE UNBLOCKED TASK IN THE PROGRAMME and it is also the least glamorous. It gates: this claim, the G1 consistency check, OPN-004's MDL estimate (which cannot measure K(R) without R), and OPN-001's boundary statement. It requires no new physics and no new mathematics. It requires writing a list. THE ORDER MATTERS AND THE NATURAL INSTINCT IS WRONG. The instinct is to build the toy models first and derive R from what turns out to be constructible; that inverts the Def. 3.3 requirement that R be declared IN ADVANCE, and it is Guard 2 violation by workflow rather than by intent. Write R down first, then attempt T2 (the simpler binary stellar constraint problem) before T1.\n",
+    "proof_status": "open",
+    "risk_if_false": "Empty admissibility is the programme's cleanest and most self-controlled falsification condition, and it is currently uncheckable in both directions: FCD can neither be falsified by it nor supported by it. Meanwhile G2 unpassed means the programme has not demonstrated that constraint-satisfying functionally specified Cauchy data EXIST at all.\n",
+    "role": "open",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "9 (P4); 10; 3 (Def. 3.3); 13"
+      }
+    ],
+    "statement": "Paper \u00a79's P4 asserts that A_C(R) is non-empty, to be demonstrated constructively for the declared toy models. Neither half is in place: no toy model has been constructed (\u00a710 T1 and T2 are stubs with no numerical approach or constraint-solver choice), and R ITSELF HAS NEVER BEEN WRITTEN DOWN as an enumerated set \u2014 Def. 3.3 requires it in advance of evaluation and the paper supplies one example plus no roster. Gate G2 is therefore unpassed, and G1 is unchecked.\n",
+    "tier": 2
+  },
+  "OPN-007": {
+    "decisions": [
+      "D3"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "OPN-001",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "open",
+    "id": "OPN-007",
+    "ledger_class": "open",
+    "name": "The boundary-imprint prediction class is underived",
+    "notes": "ONE DISCIPLINE IS NON-NEGOTIABLE AND MUST BE ENFORCED BY SEQUENCE, NOT BY INTENTION: the prediction class must be derived from the boundary formalism BEFORE consulting the CMB-anomaly literature. Existing anomaly claims \u2014 the hemispherical asymmetry, the cold spot, low-quadrupole alignments \u2014 may be classified afterward via the ledger, and MAY NOT be cited as motivation. The anomalies are well known, tempting, and exactly the shape a boundary might produce, which is precisely why deriving after reading them would be unfalsifiable in practice whatever the derivation looked like on paper. THE NULL BRANCH IS THE FLOOR, NOT A FALLBACK. \"No boundary imprint above level X\" is a real commitment with a real falsifier and is worth registering on its own. A programme that can only produce content when the answer is positive has not understood what content is. PHY-004 INTERACTS HERE: the preferred location implied by the dilation history is a candidate generator of dipole and gradient signatures, which makes this claim a potential meeting point of the programme's two structural liabilities.\n",
+    "proof_status": "open",
+    "risk_if_false": "The sector boundary remains pure liability. This claim is the only route by which the programme's most-criticized structural feature could become an observational asset, and it is blocked on the boundary statement that has not been written.\n",
+    "role": "open",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "9 (P6); 12.4; 7 (isotropy ledger row); 13"
+      }
+    ],
+    "statement": "Paper \u00a79's P6 holds that a formalized sector boundary either predicts specific low-amplitude signatures \u2014 a preferred direction, particular multipole structure \u2014 or predicts their ABSENCE above a declared threshold. Neither branch has been derived, because the boundary formalism it must be derived from does not exist (OPN-001).\n",
+    "tier": 2
+  },
+  "OPN-008": {
+    "decisions": [
+      "D8"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "PRD-002",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "open",
+    "id": "OPN-008",
+    "ledger_class": "open",
+    "name": "Biosignature scope is undeclared",
+    "notes": "THE CHEAPEST AVAILABLE INCREASE IN THE PROGRAMME'S EXPOSURE, and unlike OPN-005 it costs no new theoretical work at all \u2014 it costs a decision. Declaring the strong form (no extrasolar life of any kind) is a genuinely risky prediction with a near-term test, since JWST-class transmission spectroscopy is already probing terrestrial-planet atmospheres. Declaring the weak form (silent on biosignatures) is defensible but should be stated as a deliberate limitation with its reason, not left as an omission. THE TIMING ARGUMENT IS THE WHOLE ARGUMENT. Both answers are respectable NOW. Neither is respectable after the first credible biosignature claim, and the field's trajectory makes that a matter of years rather than decades.\n",
+    "proof_status": "open",
+    "risk_if_false": "Leaving it open past the point where atmospheric spectroscopy begins returning candidate biosignatures is indistinguishable from waiting to see which answer is safe, and Guard 2 (MTH-006) treats a commitment made after the relevant data as an accommodation regardless of what was privately believed.\n",
+    "role": "open",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "9 (P5); 7 (ETI ledger row)"
+      }
+    ],
+    "statement": "D8 adopted P5 for INTELLIGENT life and left undeclared whether FCD also predicts the absence of NON-INTELLIGENT life \u2014 biosignatures \u2014 outside the mature sector. The two answers carry very different exposure, and the programme has stated neither.\n",
+    "tier": 2
+  },
+  "OPN-009": {
+    "decisions": [
+      "D14"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "PHY-004",
+        "dependency_type": "formal"
+      }
+    ],
+    "epistemic_status": "open",
+    "id": "OPN-009",
+    "ledger_class": "open",
+    "name": "The dilation history may be inadmissible on flux and thermal grounds",
+    "notes": "THIS IS A WELL-POSED, DEMANDING, AND IMMEDIATELY ATTEMPTABLE CALCULATION, which distinguishes it sharply from OPN-002 \u2014 it needs no new concept, only the integration of the incident flux over a candidate dilation history against a habitability bound. IT MAY WELL COME OUT FATAL, and the programme should want to know that early rather than build further on top of it. A FALSIFIABLE TEST THAT CAN OVERRULE THE PROPOSAL IS WORTH MORE THAN THE ARGUMENT FOR IT. D14 was approved on the strength of a structural argument; this claim is the test of that argument, and it should be run before PHY-004 accumulates any more dependents. PRIOR ART IS OWED AND UNVERIFIED: Humphreys-class white-hole cosmologies reached the near-critical regime via horizon structure and were criticized on closely related grounds. The paper must cite them, verify against primaries, and STATE THE DIFFERENCES rather than quietly reinventing a position with a known critical literature.\n",
+    "proof_status": "open",
+    "risk_if_false": "PHY-004 fails, and with it the ONLY live branch of OPN-003's transient trilemma. The light-travel and transient problems would both revert to being carried by an external framework the paper merely forward-references (OPN-012). This is the load-bearing calculation of the entire chronology limb.\n",
+    "role": "open",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "5.7b; 7 (dilation-epoch flux ledger row)"
+      }
+    ],
+    "statement": "PHY-004 requires a mature-sector-to-deep-cosmos proper-time ratio of order 10^5 to 10^6, which requires near-critical potentials with Phi/c^2 approaching unity. Incoming deep-cosmos radiation during the high-dilation epoch then arrives TIME-COMPRESSED AND BLUESHIFTED, so flux and thermal loading on the mature sector constrain admissible dilation histories, and the observed 2.725 K sky constrains the integrated redshift history. Whether ANY dilation history satisfies both the magnitude requirement and the loading constraint has not been evaluated.\n",
+    "tier": 2
+  },
+  "OPN-010": {
+    "depends_on": [
+      {
+        "claim_id": "AXM-002",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "AXM-003",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "open",
+    "id": "OPN-010",
+    "name": "The relation to the CAC programme is undischarged",
+    "notes": "THE CORE NESTING IS THE SUBSTANTIVE FINDING AND IT RUNS THE OPPOSITE WAY FROM THE FIRST IMPRESSION. FCD's AXM-002 asserts the historicity of the creation narrative WITHOUT a chronology commitment; CAC's core adds Day Four as the actualization of the observable heavens, deep time as not necessary, and a Creation Week. CAC's core therefore ENTAILS FCD's and not conversely: FCD is the MORE GENERAL programme and CAC is a specialization of it. A reader can accept FCD while rejecting a young-earth chronology, which is a materially different audience. THE CONSEQUENCE THAT MATTERS: OPN-002's branch (a), real elapsed local time, is AVAILABLE TO FCD and is NOT available to CAC. FCD can take the branch its sibling cannot, and if it ever does, the two programmes genuinely part company rather than merely diverging in emphasis. WHAT IS ACTUALLY OWED. (1) A declared owner for each piece of shared belt content \u2014 light-travel, chronometers, the dark sector, the entropy relocation \u2014 so that a revision has one home. (2) A statement, on CAC's side as well as this one, that the cores nest; CAC's registry does not currently record it. (3) A decision on whether FCD's Section 8 is offered as an answer to CAC's OPN-011, which is JD's call to make and not this repository's to assume.\n",
+    "proof_status": "open",
+    "risk_if_false": "Two programmes sharing belt content with no declared owner will drift, and the drift is silent: a revision landed in one repository leaves the other asserting a superseded version with full traceability machinery attesting to it. Worse, the reciprocity instrument becomes gameable \u2014 auxiliary structure relocated to a sibling repository reduces the measured burden of both while increasing the actual burden of the joint position.\n",
+    "role": "open",
+    "source_documents": [
+      {
+        "doc": "relation-to-cac",
+        "section": "whole document"
+      }
+    ],
+    "statement": "Creation Actualization Cosmology (CAC) is a separately standing research programme with an overlapping hard core, a shared ontological ground, and an explicit statement that its central open problem is the absence of a likelihood function. FCD's Section 8 is a likelihood-shaped object. The formal relation between the two programmes \u2014 core nesting, belt ownership, and which repository is the record for shared content \u2014 has been stated in prose (relation-to-cac.md) and not discharged in machinery.\n",
+    "tier": 2
+  },
+  "OPN-011": {
+    "decisions": [
+      "D4",
+      "D9"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "MTH-006",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "open",
+    "id": "OPN-011",
+    "name": "The Bayesian framework has no prior families and no computed numbers",
+    "notes": "D4 SCOPED THIS DELIBERATELY: structural framework plus ONE worked computation (the detection-null cumulative Bayes factor), with full numerical comparison deferred until MDL and prior families exist. The scoping is sound; what is missing is the one worked computation the scoping promised. THE DETECTION-NULL BAYES FACTOR IS THE RIGHT PLACE TO START and is tractable: define the detection event space, integrate the rival's prior over the cross-section space surviving each experiment generation, and tabulate the cumulative ratio. THE LIKELY RESULT IS UNFLATTERING AND SHOULD BE PUBLISHED ANYWAY \u2014 nulls are multiply realizable under the rival (a WIMP below the neutrino floor, an axion in an unprobed window), so the per-generation likelihood ratio is probably modest, and the honest finding may be that the accumulated null sequence has moved the comparison much less than the prose implies. BLOCKED ON OPN-004 for anything involving K(R): the compression term entering the model prior cannot be evaluated before the MDL estimate exists, and cannot be evaluated at all before R is declared (OPN-006).\n",
+    "proof_status": "open",
+    "risk_if_false": "The programme's central comparative claim \u2014 that concentrated R-motivated priors beat the naturalist package on Occam grounds \u2014 is asserted with no arithmetic behind it. A referee is entitled to treat an unquantified Occam-factor argument as rhetoric, and would be right to.\n",
+    "role": "open",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "8.1; 8.3; 8.5"
+      }
+    ],
+    "statement": "Section 8 specifies a comparison structure and no quantities. The prior families for theta_F are not fixed (\u00a78.1 TODO); the worked cumulative Bayes factor over the direct-detection null sequence is not computed (\u00a78.3, D4); the MDL route for theory-space measure claims is not written (\u00a78.1 Guard 3 TODO). The framework is currently an argument about how a comparison SHOULD be run, with the comparison unrun.\n",
+    "tier": 2
+  },
+  "OPN-012": {
+    "decisions": [
+      "D5",
+      "D14"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "PHY-004",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "OPN-003",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "open",
+    "id": "OPN-012",
+    "name": "The light-travel debt is carried by forward reference",
+    "notes": "D16 DECLARED THIS PAPER THE SOLE PUBLIC ARTIFACT AND SELF-CONTAINED. D5 leaves the light-travel answer external. Those two decisions are in tension and the tension is recorded here rather than resolved by hoping nobody checks. D14 reduced the tension by making the dilation resource NATIVE to the Cauchy formulation \u2014 the machinery becomes a realization of a general-relativistic resource rather than an imported patch \u2014 but reduction is not discharge. THE CONCRETE RESIDUAL IS \u00a75.6d: any synchrony or dilation machinery invoked must MESH with the initial radiation data rather than conflict with it. That is a consistency requirement between two pieces of B_C, and it is stated without being demonstrated. Discharging it means exhibiting a single deployment state carrying both the pre-recombination thermal state and the potential structure PHY-004 needs, satisfying the constraints jointly. That is the same demonstration OPN-006 needs for G2, and the two should be attempted together.\n",
+    "proof_status": "open",
+    "risk_if_false": "A paper claiming self-containment (D16) that forward-references its answer to the first objection every reader raises is not self-contained. The gap is at the most-scrutinized point in the argument.\n",
+    "role": "open",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "5.6d; 5.7; 12.6"
+      }
+    ],
+    "statement": "D5 resolved the light-travel-time debt to a FORWARD REFERENCE ONLY: the synchrony and dilation machinery is carried by an external framework rather than developed here. D14 partially internalizes this via PHY-004's differential proper time, but the residual \u2014 the actual construction of a dilation history meshing with the initial radiation data per \u00a75.6d \u2014 remains external and undischarged.\n",
+    "tier": 2
+  },
+  "OPN-013": {
+    "decisions": [
+      "D11"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "MTH-005",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "open",
+    "id": "OPN-013",
+    "name": "The constants-of-nature partition is unexecuted",
+    "notes": "D11 ALSO REJECTED A TEMPTING MOVE AND THE REJECTION IS WORTH PRESERVING: deriving the constants from AXM-001's triadic ground. No such derivation exists, and NECESSITY WITHOUT DERIVATION IS EXPOSURE WITHOUT PAYOFF \u2014 the programme would inherit the burden of explaining every constant while gaining no predictive content. Declining an available strengthening because it cannot be cashed is the correct call and an unusual one. THE PARTITION CUTS BOTH WAYS ON G6 and the estimate must carry both effects: folding anthropic-sensitive constants into R LENGTHENS K(R) while EXTENDING generative scope. Reporting only the scope gain would be the flattering half of a two-sided ledger entry. BLOCKED IN PRACTICE ON OPN-006: constants cannot be assigned to R before R exists as an enumerated set.\n",
+    "proof_status": "open",
+    "risk_if_false": "The compression claim and the Bayesian prior drift apart \u2014 which is the specific failure Remark 4.2 says the partition exists to prevent. K(R)'s target is unfixed, so OPN-004's MDL estimate cannot run against a stable definition of R.\n",
+    "role": "open",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "4 Remark 4.2; 13"
+      }
+    ],
+    "statement": "D11 decided that dimensionless constants are partitioned by the Def. 3.8 test \u2014 anthropic-sensitive constants entering R and the concentrated prior, the remainder standing as open parameters of the deployed lawset claimed neither as necessary nor as designed. The decision is approved; the partition has not been carried out. No constant has actually been assigned to either side.\n",
+    "tier": 2
+  },
+  "OPN-014": {
+    "depends_on": [
+      {
+        "claim_id": "MTH-003",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "PHY-002",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "open",
+    "id": "OPN-014",
+    "ledger_class": "open",
+    "name": "The Hubble tension is unclassified",
+    "notes": "REGISTERED BECAUSE THE LEDGER GATE DEMANDED AN OWNER, and the demand was correct. The \u00a77 row previously read \"[OPEN]\" with no owner at all, which meant the programme's most tempting unclassified observable had no registered home and would not have appeared in the generated open-problems report. It does now. THE HONEST DIFFICULTY IS THAT FCD HAS NO OBVIOUS ADVANTAGE HERE. The tension is a discrepancy between two INFERENCE CHAINS, both of which run through auxiliary assumptions, and a deployment model does not automatically resolve it: a created collisionless component and a relaxing scalar field both leave the late-time expansion history to be computed, and the computation has not been done (OPN-011). Classifying the tension as a boundary datum would be the prohibited explanatory move in a particularly transparent form, since the tension is a relationship between measurements rather than a state of the world that could be encoded in B_C. THE PLAUSIBLE CLASSIFICATION IS D, NOT B, and it is not free: a dynamical classification obliges the programme to derive the tension, or its absence, from evolution off B_C \u2014 which requires PHY-002's undeclared action class (OPN-005) and the unrun Bayesian machinery (OPN-011). Classifying it honestly therefore costs real work, which is presumably why it has stayed open. \u00a78.3 ALREADY FLAGS THE RELATED FAILURE: the \"tension trajectory\" bullet is marked OPEN with the note that, as stated in the absorbed position draft, it is UNFALSIFIABLE. Either state it as a precise prediction over a declared future data set, or demote it to heuristic and stop citing it. Both are acceptable; leaving it in its current form is not.\n",
+    "proof_status": "open",
+    "risk_if_false": "An unclassified observable cannot be cited as support under MTH-003, so the tension is currently unusable in either direction. The risk is not that the programme loses an argument; it is that the tension is the single most cited \"crack in the concordance model\" in popular and semi-technical writing, which makes it the observation most likely to be reached for informally while remaining formally unclaimed.\n",
+    "role": "open",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "7 (Hubble tension ledger row); 8.3; 13"
+      }
+    ],
+    "statement": "The discrepancy between distance-ladder and CMB-inferred determinations of H_0 has no ledger classification. The paper's \u00a77 row records it as a candidate for classification with the instruction \"do not claim until classified\", and no classification has been made: it is not decided whether the tension is a boundary datum, a dynamical consequence, a decomposition, or an observation the programme should decline.\n",
+    "tier": 2
+  },
+  "PHY-001": {
+    "decisions": [
+      "D1"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "DEF-001",
+        "dependency_type": "formal"
+      }
+    ],
+    "epistemic_status": "conjectured",
+    "id": "PHY-001",
+    "ledger_class": "B",
+    "name": "Dark matter as a created collisionless component of B_C",
+    "necessity": "coherence",
+    "notes": "NECESSITY IS `coherence`, NOT `strong`, AND THE DISTINCTION IS NOT COSMETIC. No argument has been given that a collisionless massive component is REQUIRED by any element of R \u2014 a life-permitting earth-facing sector does not obviously demand one. The component is admissible and jointly compressible under R; it is not licensed as a maturity claim under MTH-004. Anyone tempted to describe dark matter as \"part of the designed architecture\" is making a stronger claim than the ledger supports. SUPERSEDED PREDECESSOR RECORDED, NOT HIDDEN (D1, paper \u00a75.2). An earlier formulation treated the dark sector as residual dynamics encoded in an initialization-constraint tensor C_mu_nu. It was retired for two independent reasons, both fatal: the contracted Bianchi identity forces any such term into effective stress-energy, and a static residual field fails the Bullet Cluster offset (EXT-002). The created-component thesis inherits the explanatory targets without those defects. Recording a refuted variant of one's own is the belt working as Lakatos describes it. G3 IS ONLY PARTIALLY MET HERE: the component is a declared new degree of freedom, but no covariant action has been written for it, and \u00a75.4's constraint statement including its stress-energy is a TODO.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "PRD-001, the programme's only novel-fact prediction about nature, is a direct consequence of this claim and falls with it. A confirmed direct detection refutes both together.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "5.1; 5.2; 7 (ledger rows); 9 (P1)"
+      }
+    ],
+    "statement": "Dark matter is modeled as a created collisionless component of the deployment state: a matter field with GRAVITATIONAL COUPLING ONLY, present in the initial data rather than produced by a thermal freeze-out history. There is no non-gravitational coupling to the standard model, and therefore no cross section to measure.\n",
+    "tier": 2
+  },
+  "PHY-002": {
+    "depends_on": [
+      {
+        "claim_id": "DEF-001",
+        "dependency_type": "formal"
+      }
+    ],
+    "epistemic_status": "conjectured",
+    "id": "PHY-002",
+    "ledger_class": "D",
+    "name": "Dark energy as scalar relaxation from creation-fixed initial conditions",
+    "necessity": "coherence",
+    "notes": "THE ACTION CLASS IS NOT SPECIFIED (\u00a75.3 TODO), AND UNTIL IT IS THIS CLAIM CANNOT BE A PREDICTION. That is why P2 is registered as OPN-005 rather than as a PRD: the schema requires a `falsifies` condition on every prediction, and \"w(z) consistent with scalar relaxation\" excludes nothing while the relaxation family is undeclared. Any w(z) at all is consistent with SOME scalar field. THE DECLARATION IS TIME-SENSITIVE AND THE WINDOW IS CLOSING. DESI-class data is tightening the w(z) constraints now. A family declared AFTER the data lands is an accommodation however sincerely it was held beforehand, and Guard 2 (MTH-006) will not distinguish the two retrospectively. This is the cheapest available opportunity in the programme to register a genuine risky prediction, and it is being spent by delay.\n",
+    "proof_status": "open",
+    "risk_if_false": "Little downstream, which is itself the finding: the claim is currently doing no work. It generates no test until the action class is specified, and generating a test is the only reason it is in the programme.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "5.3; 9 (P2)"
+      }
+    ],
+    "statement": "Dark energy is modeled as a scalar field relaxing from creation-fixed initial conditions under a covariant action, yielding an effective Lambda(t) \u2014 or Lambda(t,x) \u2014 rather than a bare cosmological constant.\n",
+    "tier": 2
+  },
+  "PHY-003": {
+    "decisions": [
+      "D13",
+      "D5"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "DEF-001",
+        "dependency_type": "formal"
+      },
+      {
+        "claim_id": "MTH-003",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "EXT-003",
+        "dependency_type": "empirical"
+      }
+    ],
+    "epistemic_status": "conjectured",
+    "id": "PHY-003",
+    "ledger_class": "B+D",
+    "name": "Light-cone initial data on the pre-recombination branch",
+    "necessity": "coherence",
+    "notes": "THE DECOMPOSITION IS THE CONTENT AND IT MUST STAY EXPLICIT. B: the pre-recombination thermal and perturbation state, plus steady illumination in transit. D: last scattering, acoustic peak structure, polarization, and everything downstream of them. THE EXPENSIVE BRANCH WAS TAKEN ON PURPOSE. Branch A was cheaper and the programme's own ledger rule forbade it (EXT-003). The accepted cost, named in D13: the chronology machinery becomes LOAD-BEARING for last scattering and for every observed transient. TWO OBLIGATIONS REMAIN UNDISCHARGED. (c) The initial radiation stress-energy and any gravitational-wave or curvature content must satisfy the Hamiltonian and momentum constraints JOINTLY with the created collisionless component and the mature-sector data \u2014 not yet demonstrated. (d) Any synchrony or dilation machinery invoked must MESH with the initial radiation data rather than conflict with it; PHY-004 is the attempt to internalize this, and OPN-012 records what is still carried by forward reference. COMPRESSION EXPOSURE (\u00a75.6c): \"observationally coherent incoming light cone\" is short; the particular galaxies, fluxes and events are not. Detail exceeding functional necessity must be classified as seed-sector dynamics or MTH-005 is spent rather than supported.\n",
+    "proof_status": "open",
+    "risk_if_false": "If the pre-recombination branch proves unworkable, the only remaining branch is the one already ruled inadmissible, and the CMB becomes an observation the programme cannot classify. Under MTH-003 an unclassifiable observable cannot be claimed as support \u2014 but the CMB is not optional, so the failure would not be a lost talking point; it would be a gate G4 failure on the best-measured dataset in cosmology.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "5.6; 12.6"
+      }
+    ],
+    "statement": "The radiation field and metric configuration on Sigma_C are specified so that observers in the mature sector receive a coherent, functionally adequate sky, with the arrangement attributed to R rather than to a deep evolutionary timeline. The E-mode fork is resolved to the PRE-RECOMBINATION branch: B_C carries the pre-recombination thermal and perturbation state, and last scattering is a genuine dynamical event. Boundary encoding of an already free-streaming, polarization-bearing radiation field (Branch A) is REJECTED as inadmissible under the ledger rule. In-transit light is restricted to steady illumination at most.\n",
+    "tier": 2
+  },
+  "PHY-004": {
+    "decisions": [
+      "D14",
+      "D5"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "DEF-001",
+        "dependency_type": "formal"
+      },
+      {
+        "claim_id": "PHY-003",
+        "dependency_type": "formal"
+      }
+    ],
+    "epistemic_status": "conjectured",
+    "id": "PHY-004",
+    "ledger_class": "B",
+    "name": "Relativistic time structure \u2014 differential proper time from metric inhomogeneity",
+    "necessity": "coherence",
+    "notes": "THREE GUARDS SHIP WITH THIS CLAIM AND THE FIRST TWO ARE ADVERSARIAL. (a) NO GAUGE FALLACY. Foliation choice alone is pure gauge and alters no observable. The physical resource is differential proper time from metric inhomogeneity; slicing is bookkeeping. B_C must ACTUALLY CONTAIN the potential structure that produces the differential aging, and that structure enters the ledger as an observable-laden commitment rather than as a description convenience. A version of this claim that cashes out as \"choose a different time slicing\" is refuted before it starts. (b) MAGNITUDE AND SIDE EFFECTS ARE ADMISSIBILITY CONSTRAINTS, NOT FOOTNOTES. A mature-sector-to-deep-cosmos proper-time ratio of order 10^5 to 10^6 requires near-critical potentials with Phi/c^2 approaching unity \u2014 the regime prior dilation cosmologies reached via horizon structure (Humphreys-class white-hole models: PRIOR ART TO CITE, VERIFY, AND DIFFERENTIATE FROM). Incoming deep-cosmos radiation during the high-dilation epoch arrives time-compressed and blueshifted, so flux and thermal loading on the mature sector CONSTRAIN admissible dilation histories, and the observed 2.725 K sky constrains the integrated redshift history. OPN-009 carries this as an open problem because the constraint may well be fatal and has not been evaluated. (c) SCOPE. This addresses the light-travel and transient problems. It does NOT address D12 and in fact SHARPENS it: short mature-sector proper time makes locally recorded long chronometer readings harder to classify, not easier. The two hardest problems do not share this solution candidate, and every summary of this section must say so. THE IMPLIED PREFERRED LOCATION is a liability and a potential asset simultaneously \u2014 it interfaces with the P6 boundary-imprint prediction class (OPN-007) as a possible generator of dipole and gradient signatures.\n",
+    "proof_status": "open",
+    "risk_if_false": "The light-travel problem and the transient-signal problem both revert to being carried entirely by an external framework the paper only forward-references (OPN-012), and \u00a75.6b's transient trilemma loses its one live branch \u2014 every observed extra-sector transient would then be a counterexample to the in-transit sub-branch rather than a genuine post-deployment event in long deep-cosmos proper time.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "5.7; 12.6"
+      }
+    ],
+    "statement": "Metric inhomogeneity in B_C produces differential proper time along worldlines, so that gravitational dilation permits a short proper-time history in the mature sector to coexist with long proper-time histories in the deep cosmos, preserving the dynamical status of the microwave background and satisfying the constraint equations throughout. This partially internalizes the external chronology dependency: the synchrony and dilation machinery becomes a realization of a general-relativistic resource rather than an external patch.\n",
+    "tier": 2
+  },
+  "PHY-005": {
+    "decisions": [
+      "D15",
+      "D12"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "MTH-004",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "AXM-003",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "id": "PHY-005",
+    "ledger_class": "B",
+    "name": "Radiogenic thermal inventory as strong-necessity boundary data",
+    "necessity": "strong",
+    "notes": "WHAT THIS LICENSES AND WHAT IT POINTEDLY DOES NOT. Licensed: the parent inventory and chain secular equilibrium, because a thermal engine that has to spin up from zero does not deliver a functioning geodynamo at t=0. NOT licensed: stable-daughter accumulations (Pb-206, Pb-207, Ar-40), isochron slopes across co-genetic minerals, and cross-system concordance among independent decay constants. Stable daughters contribute NOTHING to the thermal function; the chronometric signal lives in structure with no functional role. That residual is OPN-002 and it is the programme's hardest problem. THIS CLAIM CLOSES AN EXIT RATHER THAN OPENING ONE (D15). Accelerated decay is the standard move available here, and the fine-tuning premise makes it INTERNALLY INCONSISTENT with R: compressing the integrated decay energy into a short chronology is catastrophically anti-functional \u2014 it cooks the thing the heat was fine-tuned to sustain. Trilemma branch (c) is therefore not merely debt-laden but self-defeating. Consequence owned in D15: mature-sector chronology runs on ordinary decay constants per AXM-004, with no new dynamical mechanism introduced. A NECESSITY ARGUMENT IS OWED IN QUANTITATIVE FORM AND DOES NOT YET EXIST. \"Fine-tuned\" is asserted, not computed. The honest version states a required heat-flow range from the geodynamo and tectonic requirements and derives the implied abundance window; until that is done, epistemic_status stays `argued` and cannot go to `established`.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "D12 reverts from NARROWED to its original full width, and the parent inventory joins the chronometric structure as unlicensed excess specification. The programme would then be encoding the entire isotopic state of the earth with no functional argument for any of it, which is the accommodation objection landing at full strength on the sector where maturity is claimed most confidently.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "7 (radiogenic heat ledger row); 12.7"
+      }
+    ],
+    "statement": "Fine-tuned radiogenic heat is a NECESSARY CONDITION for a sui generis life-permitting earth: mantle convection, plate tectonics with its carbonate-silicate regulation, and the geodynamo all depend on it. A specific parent inventory (U, Th, K) at the functionally required abundances, with decay chains populated to secular equilibrium for immediate steady heat output, therefore passes the Def. 3.8 strong-necessity test and is licensed boundary data. The thermal engine is in R.\n",
+    "tier": 2
+  },
+  "PRD-001": {
+    "depends_on": [
+      {
+        "claim_id": "PHY-001",
+        "dependency_type": "logical"
+      }
+    ],
+    "discriminating": true,
+    "epistemic_status": "conjectured",
+    "falsifies": "CONFIRMED PARTICLE DETECTION WITH A MEASURED NON-GRAVITATIONAL COUPLING. Specifically: a direct-detection signal in a nuclear- or electron-recoil experiment, reproduced by an independent collaboration using a different target material, with an inferred interaction cross section inconsistent with zero, and with known backgrounds and instrumental origins excluded. An indirect-detection excess or a collider missing-energy signature does not by itself refute the claim, since neither uniquely identifies a galactic dark-matter component; a coincident and consistent determination across channels does.\n",
+    "id": "PRD-001",
+    "ledger_class": "B",
+    "name": "Permanent direct-detection nulls for dark matter",
+    "notes": "THE PROGRAMME'S ONE PIECE OF GENUINE NOVEL CONTENT, AND ITS CORROBORATION TO DATE MUST NOT BE BANKED. Direct-detection nulls through 2026 were ALREADY KNOWN when this claim was registered, so the accumulated exclusion history is accommodation, not corroboration, and counting it would be the exact error the progressiveness ledger exists to prevent. Only FUTURE nulls, from experiment generations not yet reported, can count toward corroboration. The appraisal log must state this every time the claim is cited. THE CONFIRMATION SIDE IS WEAK AND THE EXPOSURE SIDE IS STRONG, which is the correct Popperian shape but a poor Bayesian yield. Continued nulls are multiply realizable under the rival \u2014 a WIMP below the neutrino floor, an axion in an unprobed mass window, or any of a dozen weakly coupled candidates all predict nulls too \u2014 so each null yields only a modest likelihood ratio. A single confirmed detection refutes FCD outright. High exposure, low confirmation yield, stated plainly rather than dressed up. \u00a78.3'S WORKED CUMULATIVE BAYES FACTOR IS NOT YET COMPUTED (D4). Until it is, the likelihood ratio favouring FCD from the null sequence is asserted with no number, and the honest position is that the programme does not know whether the accumulated nulls have moved the comparison appreciably at all.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "This is the programme's ONLY novel-fact prediction about nature. Its refutation removes the single claim that distinguishes FCD from a reinterpretation exercise, and it takes PHY-001 with it. There is no fallback formulation of the created-component thesis that survives a measured cross section.\n",
+    "role": "prediction",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "5.1; 9 (P1); 8.3; 7 (ledger row)"
+      }
+    ],
+    "statement": "Direct-detection experiments will yield permanent null results. Because the created collisionless component couples gravitationally only, NO COUPLING CONSTANT EXISTS TO BE MEASURED, and the exclusion-limit progression terminates at zero rather than converging on a discovery. This is a claim about nature, not about the rival's model development.\n",
+    "tier": 3
+  },
+  "PRD-002": {
+    "decisions": [
+      "D8",
+      "D3"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "MTH-004",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "AXM-003",
+        "dependency_type": "logical"
+      }
+    ],
+    "discriminating": true,
+    "epistemic_status": "conjectured",
+    "falsifies": "INDEPENDENTLY CONFIRMED EXTRASOLAR INTELLIGENCE OR A TECHNOSIGNATURE ORIGINATING OUTSIDE THE DECLARED SECTOR. \"Independently confirmed\" means verification by multiple independent instruments and teams with anthropogenic and instrumental origins excluded. \"Outside the declared sector\" AWAITS THE D3 BOUNDARY STATEMENT (OPN-001); until that lands, the operational proxy is any confirmed extrasolar origin. The dependence is material rather than pedantic: without a boundary the falsifier is not fully operationalized, and the claim is that much less exposed than it appears.\n",
+    "id": "PRD-002",
+    "ledger_class": "B",
+    "name": "Intelligent life is confined to the mature earth-facing sector",
+    "notes": "THE CONFIRMATION SIDE IS NEARLY WORTHLESS AND THE PAPER IS INSTRUCTED TO SAY SO PLAINLY. Cosmic silence is multiply realizable under naturalist models \u2014 rare-earth constraints, great-filter arguments, and the sheer difficulty of detection all predict exactly what is observed. Continued silence therefore yields only weak incremental support. The claim's evidential weight is carried ALMOST ENTIRELY BY ITS FALSIFICATION EXPOSURE. The asymmetry is Popperian rather than Bayesian, and overclaiming from silence would be a straightforward abuse of the ledger. SCOPE QUESTION DELIBERATELY LEFT OPEN (D8, OPN-008): whether FCD also predicts the ABSENCE OF NON-INTELLIGENT LIFE \u2014 biosignatures \u2014 outside the sector, or is silent on it. The two answers have very different exposure profiles, and biosignature detection is a far nearer-term prospect than technosignature detection. Answering it soon is the cheapest available way to increase the programme's exposure; leaving it open past the point where atmospheric spectroscopy starts returning results would be indistinguishable from waiting to see.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "Refutation removes one of the programme's two predictions about nature and, more seriously, falsifies the SCOPING in AXM-003 \u2014 the architectural bridge on which every empirical claim in the programme sits. A confirmed extrasolar intelligence would not merely subtract a prediction; it would force a rebuild of the mature-sector/seed-sector partition itself.\n",
+    "role": "prediction",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "9 (P5); 8.3; 7 (ledger row)"
+      }
+    ],
+    "statement": "Intelligent life exists only within the declared mature sector. Under scoped functional necessity, intelligence exists where R declares it; the seed-initialized deep cosmos carries no such requirement, and nothing in the deployment architecture places intelligence outside the sector.\n",
+    "tier": 3
+  },
+  "PRD-003": {
+    "decisions": [
+      "D13"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "PHY-003",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "EXT-003",
+        "dependency_type": "empirical"
+      }
+    ],
+    "discriminating": false,
+    "epistemic_status": "argued",
+    "falsifies": "A demonstration that the observed E-mode pattern is inconsistent with generation by causal plasma dynamics through last scattering \u2014 for example, phase relationships between temperature and polarization that no causal evolution from admissible pre-recombination data can produce. Since B_C must supply the pre-recombination thermal and perturbation state, the refutation would have to show that NO admissible pre-recombination state evolves to the observed pattern, which is a strong and currently unmet burden.\n",
+    "id": "PRD-003",
+    "ledger_class": "D",
+    "name": "E-mode polarization remains consistent with a dynamical CMB",
+    "notes": "`discriminating: false`, AND THIS IS THE HONEST CLASSIFICATION RATHER THAN A HEDGE. THE RIVAL MAKES THE IDENTICAL PREDICTION. Standard cosmology also holds that E-modes are generated by plasma dynamics through last scattering \u2014 that is where FCD got the result (EXT-003). A prediction shared with the rival carries NO DIFFERENTIAL WEIGHT however well it is confirmed, and belongs in the \u00a78.2 concession set rather than among the differential likelihoods of \u00a78.3. IT IS REGISTERED AS A PREDICTION ANYWAY BECAUSE IT GENUINELY FORBIDS SOMETHING TO FCD, and the thing it forbids is the cheap branch. Its function is to hold the programme to the expensive resolution it chose in D13 \u2014 it is a self-binding commitment, and those are worth registering precisely because they are the ones a programme under pressure quietly abandons. The ledger must not count it as evidence FOR FCD, and the appraisal log is instructed accordingly.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "PHY-003's pre-recombination branch fails, and the only alternative branch is one the programme's own ledger rule has already ruled inadmissible. The CMB would become an observable FCD cannot classify \u2014 a gate G4 failure on the best-measured dataset in cosmology, not a lost talking point.\n",
+    "role": "prediction",
+    "source_documents": [
+      {
+        "doc": "FCD-v0.5.2",
+        "section": "9 (P3); 5.6a"
+      }
+    ],
+    "statement": "The polarization structure of the microwave background will continue to be consistent with generation by plasma dynamics through a genuine last-scattering event, and will not be found to require a boundary-encoded, already free-streaming radiation field. This is a CONSISTENCY REQUIREMENT FCD IMPOSES ON ITSELF, arising from the D13 resolution of the E-mode fork.\n",
+    "tier": 3
+  }
+}

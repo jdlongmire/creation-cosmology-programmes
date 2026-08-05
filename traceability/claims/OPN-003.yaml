@@ -1,0 +1,48 @@
+id: OPN-003
+name: Extra-sector transients encode events that did not occur
+statement: >
+  Transient signals from beyond the mature sector encode SPECIFIC EVENTS with internal
+  duration and cross-channel consistency: SN 1987A arrived as a light curve plus a
+  coincident neutrino burst from ~168,000 ly; gravitational-wave chirps encode long
+  inspiral histories; multimessenger events of the GW170817 class encode the same history
+  consistently across independent channels. Boundary-encoding such signals asserts events
+  that never occurred, which is prohibited apparent history under MTH-003 and MTH-004, and
+  no functional-observation requirement plausibly demands witnessing a particular stellar
+  death. Every observed extra-sector transient is therefore EITHER a genuine
+  post-deployment event, reinstating the light-travel problem at full strength for that
+  signal, OR a counterexample to the in-transit sub-branch.
+tier: 2
+role: open
+proof_status: open
+epistemic_status: open
+depends_on:
+  - claim_id: PHY-003
+    dependency_type: logical
+  - claim_id: PHY-004
+    dependency_type: logical
+  - claim_id: MTH-003
+    dependency_type: logical
+ledger_class: open
+source_documents:
+  - doc: FCD-v0.5.2
+    section: "5.6b; 7 (extra-sector transients ledger row); 12.6"
+decisions: [D13, D14]
+risk_if_false: >
+  The programme's SECOND-HARDEST problem, after OPN-002. The trilemma has one live branch
+  and it runs entirely through PHY-004's dilation history, which is itself unevaluated
+  (OPN-009). If the dilation magnitude proves inadmissible on flux-loading grounds, this
+  problem has no remaining branch at all.
+notes: >
+  THE PROGRAMME CLOSED THE EASY DOOR ITSELF AND THAT IS WHY THIS IS HARD. Encoding the
+  1987A neutrino burst in B_C would dissolve the problem instantly, and MTH-003 forbids
+  it — the ledger rule binding against the programme's own convenience in the most
+  expensive place it does so anywhere.
+  THE LIVE BRANCH IS PHY-004: extra-sector transients can be GENUINE post-deployment
+  events occurring in long deep-cosmos proper time while mature-sector proper time is
+  short. This is a real resolution and not a dodge, but it inherits every one of PHY-004's
+  guards, and the magnitude constraint (OPN-009) is the one most likely to be fatal.
+  CROSS-CHANNEL CONSISTENCY IS THE SHARP EDGE. A single-channel signal might be argued
+  about. A neutrino burst arriving hours before an optical light curve, from a source
+  whose ring geometry independently fixes the distance, is three instruments agreeing on
+  one history. Any account must explain not merely arrival but the INTERNAL CONSISTENCY
+  of processes unfolding at distance.
