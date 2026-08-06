@@ -1,0 +1,189 @@
+# FCD execution environment — machine-readable realization of Charter Appendix B.
+#
+# Appendix B is normative; this file is its implementation. Where the two disagree the
+# appendix governs and this file is wrong.
+#
+# Every value here is checked by environment_preflight.py against the LIVE OpenRouter
+# catalog before a session convenes. Appendix B item 2 says to verify provider terms "at
+# configuration time, not from memory" — this file is memory, so it is never trusted on
+# its own. It is the declaration that the preflight tests.
+
+gateway:
+  name: openrouter
+  base_url: https://openrouter.ai/api/v1
+  key_env: OPENROUTER_API_KEY
+  key_file: ~/.config/thinx/model-keys.env       # thinx workstation; 0600
+  catalog_verified: 2026-08-06                    # re-verify at each session convening
+
+# ---------------------------------------------------------------------------
+# Roles — Charter Appendix A, resolved to endpoints that exist.
+#
+# `providers` are OpenRouter endpoint tags, not vendor names. Give a list when the role
+# runs one model, or a slug-keyed mapping when it runs several — a shared list across
+# models from different vendors is meaningless, since no xAI endpoint serves an OpenAI
+# model. `critical_slot: true` marks the two slots where Appendix B item 1 forbids
+# fallback routing outright: a silent endpoint substitution there corrupts a session
+# invisibly.
+# ---------------------------------------------------------------------------
+roles:
+  lead-formalizer:
+    charter_role: Lead Formalizer / Constraint & Ledger Architect
+    models: [anthropic/claude-opus-5]
+    escalation_model: anthropic/claude-fable-5    # "maximum-difficulty passes"
+    providers: [anthropic]
+    allow_fallbacks: false
+    critical_slot: true
+
+  relativistic-specialist:
+    charter_role: Relativistic & Initial-Data Specialist
+    # Appendix A reads "Grok 4.5 + GPT-5.6 Sol". The "+" is two independent drafts,
+    # not a preference order: the same prompt runs on both and the divergence between
+    # them is itself signal for the comparative pass.
+    models: [x-ai/grok-4.5, openai/gpt-5.6-sol]
+    providers:
+      x-ai/grok-4.5: [xai]
+      openai/gpt-5.6-sol: [openai]
+    allow_fallbacks: false
+    critical_slot: false
+
+  long-context-reviewer:
+    charter_role: Long-Context & Parallel Consistency Reviewer
+    models: [google/gemini-3.6-flash]
+    escalation_model: google/gemini-3.1-pro-preview   # "best available Gemini Pro variant"
+    providers: [google-ai-studio, google-vertex/global]
+    allow_fallbacks: true
+    critical_slot: false
+    notes: >
+      The Appendix A secondary is "best available Gemini Pro variant". As of the
+      2026-08-06 catalog check the only Gemini 3.x Pro entries are PREVIEW endpoints,
+      which sits awkwardly beside Appendix B item 1 — a preview endpoint's behaviour is
+      not stable across a session series. Escalate deliberately, not by default.
+
+  theological-auditor:
+    charter_role: Theological / Hermeneutic Auditor
+    models: [anthropic/claude-fable-5]
+    providers: [anthropic]
+    allow_fallbacks: false
+    critical_slot: false
+
+  bayesian-analyst:
+    charter_role: Bayesian & Compression Analyst
+    models: [anthropic/claude-opus-5, openai/gpt-5.6-sol]
+    providers:
+      anthropic/claude-opus-5: [anthropic]
+      openai/gpt-5.6-sol: [openai]
+    allow_fallbacks: false
+    critical_slot: false
+    notes: Not staffed for the D3 session; convened for the 8.5 MDL work item.
+
+  adversarial-critic:
+    charter_role: Adversarial Critic / Falsification Probe
+    models: [x-ai/grok-4.5]
+    providers: [xai/zdr]        # zero-data-retention endpoint; see item-2 note below
+    allow_fallbacks: false
+    critical_slot: true
+
+  citation-officer:
+    charter_role: Citation Integrity Officer
+    staffed_by: long-context-reviewer     # Charter Sec. 2 permits this
+    models: [google/gemini-3.6-flash]
+    providers: [google-ai-studio, google-vertex/global]
+    allow_fallbacks: true
+    critical_slot: false
+    notes: Distinct deliverable regardless of staffing (Charter Sec. 2).
+
+# ---------------------------------------------------------------------------
+# Sessions — prompt-to-role assignment and stage ordering.
+#
+# The stage structure is NOT decoration. Prompt C compares the candidate definitions and
+# Prompt D attacks them, so both must run after A and B have returned. That dependency is
+# also what makes the Appendix B item 2 split a fact about the traffic rather than a
+# convention: stage 1 carries only the public Rule 0 package, stages 2 and 3 carry other
+# models' unpublished CANDIDATE output by construction.
+#
+# The prompt-to-role assignment is an IMPLEMENTATION CHOICE. Charter Sec. 4 gives the
+# prompts and Appendix A gives the roles; neither joins them. The joins below follow each
+# role's standing orders in Sec. 2 and are the human lead's to overrule.
+# ---------------------------------------------------------------------------
+sessions:
+  D3:
+    goal: Sector boundary — decision-ready statement unblocking P5, P6 and D8.
+    stages:
+      - stage: 1
+        candidate_bearing: false        # public Rule 0 package + a fresh prompt only
+        dispatch:
+          - prompt: A-functional
+            role: theological-auditor
+            rationale: >
+              Prompt A inherits the textual fixity of R; the auditor's standing order is
+              exactly A2/A3 scoping and the declared requirement set.
+          - prompt: B-geometric
+            role: relativistic-specialist
+            rationale: >
+              Prompt B constructs boundary geometry on Sigma_C with matching and
+              constraint-satisfaction conditions.
+      - stage: 2
+        candidate_bearing: true         # carries stage-1 candidates
+        dispatch:
+          - prompt: C-comparative
+            role: lead-formalizer
+          - prompt: D-adversarial
+            role: adversarial-critic
+      - stage: 3
+        candidate_bearing: true         # carries every candidate produced
+        dispatch:
+          - prompt: E-consistency
+            role: long-context-reviewer
+            rationale: >
+              Charter Sec. 2 makes the long-context pass MANDATORY on every
+              multi-candidate package, and Sec. 3.3 makes it a precondition of promotion
+              eligibility. It is a required stage, not an option.
+          - prompt: F-citation
+            role: citation-officer
+
+# ---------------------------------------------------------------------------
+# Appendix B item 2 — data-policy filter, as re-scoped in charter-v0.3.3.
+#
+# The ratified corpus is public, so the filter attaches to CANDIDATE-bearing traffic
+# rather than to every request. Enforced per stage, from the flag above.
+# ---------------------------------------------------------------------------
+data_policy:
+  candidate_bearing:
+    data_collection: deny      # OpenRouter provider field: exclude training/retaining routes
+    require_zdr_where_available: true
+  public_package_only:
+    data_collection: allow     # applying the filter here narrows the roster for no protection
+  note: >
+    The Adversarial Critic slot resolves both requirements with one pin. Grok 4.5 exposes
+    an xai/zdr zero-data-retention endpoint, and the critic runs Prompt D, which is
+    candidate-bearing by construction — so the integrity pin (item 1) and the
+    confidentiality pin (item 2) land on the same endpoint tag rather than competing.
+
+# ---------------------------------------------------------------------------
+# Appendix B item 3 — context ceiling.
+# ---------------------------------------------------------------------------
+context:
+  # Measured 2026-08-06: each Rule 0 package is ~14.5k tokens (~57 KB). Stage 3 carries
+  # the package plus every candidate. The budget below is what the preflight tests
+  # against the PINNED ENDPOINT's context length, not against the model-level figure —
+  # a gateway that routes to a shorter endpoint is the failure item 3 names.
+  candidate_tokens_each: 8000
+  max_candidates: 6
+  min_headroom_ratio: 2.0     # endpoint ctx must be >= 2x the largest assembled request
+
+# ---------------------------------------------------------------------------
+# Appendix B item 4 — session record.
+# ---------------------------------------------------------------------------
+session_record:
+  dir: 0-program-methods/sessions/records
+  # Request and response are archived per call, with the package digest, so a later
+  # reader can prove which draft each deliverable was actually working from. That is the
+  # audit trail behind every Decision Log ratification the session produces.
+  redact_env: true            # never write the API key into the record
+
+# ---------------------------------------------------------------------------
+# Spend — methods discipline, not a charter requirement.
+# ---------------------------------------------------------------------------
+spend:
+  output_tokens_budget: 16000   # per call, for the estimate AND the max_tokens cap
+  estimate_only_by_default: true

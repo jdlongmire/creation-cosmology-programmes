@@ -156,6 +156,22 @@ def main():
             (err_cc or out_cc).strip().splitlines()[0] if (err_cc or out_cc).strip()
             else "charter diverges from the ratified draft without a declared record")
 
+    # 5e. Execution environment — roster/assembler consistency (Appendix B, offline half).
+    #     The LIVE verification is a separate run at session convening and needs network;
+    #     what belongs in a wrap gate is the drift that happens between sessions, when
+    #     roster.yaml and session_package.py are edited independently and a session ends
+    #     up assigning a prompt nothing builds.
+    rc_ep, out_ep, err_ep = run(["python3", "0-program-methods/ops/environment_preflight.py",
+                                 "--session", "D3", "--config-only"])
+    if rc_ep == 0:
+        add("PASS", "execution environment",
+            next((l.strip() for l in (out_ep or "").splitlines()
+                  if l.startswith("OK")), "roster/assembler consistent"))
+    else:
+        add("FAIL", "execution environment",
+            (err_ep or out_ep).strip().splitlines()[0] if (err_ep or out_ep).strip()
+            else "roster.yaml and the package assembler disagree")
+
     # 6. GitHub-safe LaTeX (math-lint)
     rc, hits, _ = run(r"grep -rn '\operatorname' --include='*.md' . | grep -v '`' || true",
                       shell=True)

@@ -45,9 +45,9 @@ A falsifiable test that can overrule a proposal is worth more than the argument 
 
 ## Sequencing (indicative, revised each PI)
 
-**PI-1 — stand the programme up and declare what it requires.** Register the claims (done). Mechanize the ledger, decision-log and charter-consistency rules (done). **Declare R.** Fix the specific gravitational-entropy functional. Retrieve the primary sources currently marked UNVERIFIED. **Resolve the D5 divergence** recorded in [`charter-reconciliation.md`](charter-reconciliation.md) — the charter enumerates three open decisions and the draft yields four.
+**PI-1 — stand the programme up and declare what it requires.** Register the claims (done). Mechanize the ledger, decision-log and charter-consistency rules (done). Stand up the execution environment (done — [`execution-environment.md`](execution-environment.md)). Close the charter/draft divergences (done, ratified 2026-08-06 as charter-v0.3.3; the charter now enumerates four open decisions, D3/D5/D8/D12, matching the draft). **Declare R.** Fix the specific gravitational-entropy functional. Retrieve the primary sources currently marked UNVERIFIED.
 
-**The first chartered work session is D3**, per [`charter.md`](charter.md) §4. Rule 0 packages are assembled mechanically: `python3 0-program-methods/ops/session_package.py --session D3 --out <dir>`.
+**The first chartered work session is D3**, per [`charter.md`](charter.md) §4. It is convened, not improvised: `environment_preflight.py --session D3` verifies Appendix B against the live catalog, then `session_dispatch.py --session D3` dry-runs it and `--confirm-spend` sends it. D5's own closure is sequenced into PI-3, behind the constructive work that would actually discharge it.
 
 **PI-2 — spend the closing windows and run the fatal check.** Declare the $w(z)$ family. Decide the biosignature scope. Run OPN-009. Classify the Hubble tension ([OPN-014](../traceability/claims/OPN-014.yaml)) or demote the §8.3 tension-trajectory bullet, which is currently unfalsifiable as stated.
 

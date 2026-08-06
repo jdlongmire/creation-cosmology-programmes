@@ -18,6 +18,18 @@ __pycache__/
 .venv/
 env/
 
+# Session records (Charter Appendix B item 4).
+#
+# This repository is PUBLIC and Charter Rule 8 makes unpublished CANDIDATE output and
+# pre-ratification deliberation the protected material. Committing raw deliverables here
+# would publish exactly what that rule protects, so the split is: the MANIFEST is
+# committed (which draft, which model, which provider, response digest — the audit trail
+# item 4 asks for), and the candidate prose is not. Ratified text reaches the public
+# record by being promoted into the draft, which is what ratification means.
+0-program-methods/sessions/records/**/*.CANDIDATE.md
+0-program-methods/sessions/records/**/*.full.json
+0-program-methods/sessions/records/**/*.DRYRUN.request.md
+
 # Editor and OS noise
 .DS_Store
 *.swp

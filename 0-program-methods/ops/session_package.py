@@ -23,14 +23,17 @@ writes one self-contained markdown file per role prompt, each carrying:
   5. the current ratified master draft, verbatim
   6. the full Decision Log, verbatim, re-extracted from that draft
 
-One design decision is deliberate and worth stating, because it inverts the charter's
-literal text. THE PREAMBLE'S OPEN LIST IS DERIVED FROM THE DRAFT, NOT COPIED FROM THE
-CHARTER. The charter's Sec. 4 preamble says "OPEN items are exactly D3, D8, and D12";
-the ratified draft records D5 as "PROPOSED: forward reference only", which is unresolved.
-Copying the charter's list verbatim would brief every model in the session that D5 is
-settled -- and Rule 0 exists precisely to stop stale claims reaching the roster. Under
-Rule 0 the draft is authoritative, so the draft wins, and the divergence is surfaced in
-the preamble rather than silently resolved either way.
+One design decision is deliberate and worth stating, because it does not depend on the
+charter happening to be correct. THE PREAMBLE'S OPEN LIST IS DERIVED FROM THE DRAFT, NOT
+COPIED FROM THE CHARTER. When this assembler was written the charter's Sec. 4 preamble
+said "OPEN items are exactly D3, D8, and D12" while the ratified draft recorded D5 as
+"PROPOSED: forward reference only" -- unresolved. Copying the charter's list verbatim
+would have briefed every model in the session that D5 was settled, which is precisely the
+stale-claim propagation Rule 0 exists to stop. That divergence was ratified and corrected
+in charter-v0.3.3, so the two lists now agree; the derivation stays anyway, because a
+package that is correct only while the charter is correct has no Rule 0 guarantee in it.
+Declared divergences, when any exist, are surfaced in the preamble rather than silently
+resolved either way.
 
 The assembler NEVER edits the draft, the Decision Log or the charter.
 """
@@ -109,6 +112,47 @@ works without further axioms.
 Your standing veto language (Charter Sec. 3.4): "Ledger violation," "Strong-necessity
 failure," "Empty-admissibility risk," "Circularity detected," "D15 leakage." A veto
 returns the item to CANDIDATE and requires a point-by-point written response to lift.""",
+            # E and F are not in the Sec. 4 prompt list, which stops at D. They are not
+            # inventions either: Sec. 2 makes the long-context pass MANDATORY on every
+            # multi-candidate package and gives the Citation Integrity Officer a deliverable
+            # that is "distinct regardless of staffing", and Sec. 3.3 makes cross-model
+            # review a precondition of promotion eligibility. A session that ran A-D and
+            # stopped would be missing a required stage, so the prompts are written out
+            # here rather than left to whoever remembers.
+            "E-consistency": """\
+## Prompt E — Long-Context Consistency Review (Charter Sec. 2, mandatory)
+
+Ingest the master draft, the Decision Log, and every candidate text attached below in a
+single pass. Produce the consistency report required by Charter Sec. 5.
+
+Flag, with locations: internal inconsistencies between candidates; scope drift from the
+declared session goal; ledger violations (Def. 3.6) in any candidate; strong-necessity
+claims resting on mere coherence (Def. 3.8); and any conflict with a ratified decision.
+
+**Stale-reference sweep, required.** Check every definition number, decision id and
+status, section cross-reference and version tag appearing in the candidates against the
+attached draft. Report each mismatch individually. A candidate citing "Def. 3.7" for
+something the draft numbers otherwise is a defect even when the substance is right.
+
+You are not adjudicating which candidate is better — Prompt C does that. You are
+establishing whether each is internally and externally consistent with the ratified
+corpus.""",
+            "F-citation": """\
+## Prompt F — Citation Integrity Pass (Charter Sec. 2)
+
+Execute the primary-source protocol across every source cited in the attached candidates
+and in any draft section they touch.
+
+- Retrieve and verify the primary behind each citation. Where you cannot access a primary,
+  say so explicitly rather than passing a secondary through as one.
+- Enforce "as cited in" formatting wherever a primary is reached only through a secondary.
+- Never present a secondary characterization as a primary claim.
+- Where secondaries conflict, REPORT THE DIVERGENCE. Do not arbitrate it and do not smooth
+  it over.
+
+Deliverable: one citation-integrity line per source — primary verified / secondary flagged
+/ unverified — with the specific reason for anything short of verified. This deliverable is
+distinct from the consistency report even when the same reviewer produces both.""",
         },
     },
 }

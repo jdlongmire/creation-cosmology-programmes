@@ -1,10 +1,11 @@
 # FCD AI Research Team Charter
 
-**Version:** charter-v0.3.2 — 5 August 2026
-**Pinned to:** master draft v0.5.2 and Decision Log D1–D16 (13 approved, 3 open)
+**Version:** charter-v0.3.3 — 6 August 2026
+**Pinned to:** master draft v0.5.2 and Decision Log D1–D16 (12 approved, 4 open)
 **Versioning namespace:** charter documents are tagged charter-v0.x; the research paper is tagged draft-v0.x. The two series never share a tag.
+**Changelog (charter-v0.3.3):** corrects the open-item enumeration from three items to four — D5 was recorded PROPOSED in the ratified draft and omitted from the charter's list. Re-scopes Rule 8 and Appendix B item 2, which assumed an unpublished corpus, for the now-public ratified corpus. Both changes ratified by the human lead, 6 August 2026; neither touches the Decision Log itself.
 
-> **Repository note (not part of the charter text).** This file is the charter verbatim as ratified by the human lead. Known divergences between the charter's summary counts and the ratified draft's own Decision Log are recorded in [`charter-reconciliation.md`](charter-reconciliation.md) and checked mechanically by [`ops/charter_consistency_check.py`](ops/charter_consistency_check.py). Under Rule 0 the draft is authoritative where the two disagree; the charter is not edited to match without human ratification.
+> **Repository note (not part of the charter text).** This file is the charter as ratified by the human lead. Divergences between its summary statements and the ratified draft's own Decision Log are checked mechanically by [`ops/charter_consistency_check.py`](ops/charter_consistency_check.py) on every build, and recorded at [`charter-reconciliation.md`](charter-reconciliation.md) with their disposition. Under Rule 0 the draft is authoritative where the two disagree, and the charter is never edited to match without human ratification — the two corrections carried in charter-v0.3.3 were ratified on 6 August 2026. **As of charter-v0.3.3 there are no open divergences.**
 
 ## Purpose
 
@@ -14,7 +15,7 @@ Accelerate the formal development of Functional Cosmological Deployment while st
 
 - **Rule 0 — attached source of truth.** Every session package physically includes the current ratified master draft and the full Decision Log, verbatim. "Work from the latest ratified version" is unenforceable otherwise.
 - Single source of truth: the current ratified master draft plus Decision Log. As of this charter: draft-v0.5.2, D1–D16.
-- **Open items are enumerated, not implied.** Currently OPEN: D3 (sector boundary), D8 (biosignature scope, deferred until D3), D12 (chronometric concordance, narrowed). No model may treat any of these as settled.
+- **Open items are enumerated, not implied.** Currently OPEN: D3 (sector boundary), D5 (light-travel debt carried by forward reference; in tension with D16's self-containment claim), D8 (biosignature scope, deferred until D3), D12 (chronometric concordance, narrowed). No model may treat any of these as settled. **D5's inclusion is the charter-v0.3.3 correction**: the ratified draft records it as PROPOSED, and an enumeration that omits an unresolved decision briefs every model in the roster that it is settled — the exact failure this rule exists to prevent. Its closure is sequenced behind the constructive work that would discharge it, namely exhibiting a single deployment state carrying both the pre-recombination thermal state and the D14 potential structure while satisfying the constraints jointly.
 - **D15 leak prohibition.** The radiogenic-necessity argument licenses the thermal inventory only. No output may stretch it toward stable-daughter chronometric content by silent drift or implicit reclassification; attempted stretching is a reportable violation. **Front door:** an explicit, declared strong-necessity argument for extending D15's scope is admissible as a CANDIDATE proposal routed to human ratification; it must state the function, show it reaches the correlation structure (not merely elemental presence), and pass the screening criterion below.
 - **Epistemic functions are inadmissible in R.** Legibility, testability, record-keeping, or witness to observers may never be cited as functions grounding strong-necessity claims. Admitting them dissolves the strong-necessity/coherence distinction and collapses the anti-Omphalos differentia.
 - **Isotope-blindness screening criterion.** Heavy-element chemistry is isotope-blind; no chemical, biological, or geological function can fix an isotope ratio or a cross-mineral covariance in principle. Any proposed function reaching only elemental abundance fails the chronometric bar automatically and licenses at most bulk inventories.
@@ -48,14 +49,14 @@ Roles are defined by capability, not by model name. The current model roster is 
 5. **Veto adjudication.** A veto returns the item to CANDIDATE. Resubmission requires a written response addressing the veto point by point. The human Integration Controller adjudicates deadlocks; no model overrides a veto.
 6. Versioning follows the namespace rule in the header; every significant advance in either series is tagged with a short changelog line.
 7. **Disclosure.** The published artifact states its AI-assisted development method; the Decision Log is the auditable record of human ratification.
-8. **Data handling.** The corpus is unpublished intellectual property circulating across multiple providers. Sessions use accounts with training-opt-out / retention controls where available; the human lead owns this configuration and reviews it when the roster changes.
+8. **Data handling.** *(Re-scoped charter-v0.3.3.)* **The ratified corpus is public** — the master draft, the full Decision Log, the claim registry and the appraisal are published at `github.com/jdlongmire/functional-cosmological-deployment`. The Rule 0 package therefore carries no confidentiality burden, and provider data-policy filtering applied to it protects nothing while constraining the roster. **The protected material is unpublished CANDIDATE output and pre-ratification deliberation**: a candidate boundary definition or an adversarial finding circulating before ratification is exactly the unpublished intellectual property this rule was written to guard. Sessions carrying candidate-bearing traffic use accounts with training-opt-out / retention controls where available; the human lead owns this configuration and reviews it when the roster changes. Publication changes the confidentiality calculus only — it does not touch the integrity controls in Appendix B items 1, 3 and 4, which remain binding in full.
 
 ## 4. First Work Session — D3 Sector Boundary
 
 **Session goal.** Produce a decision-ready statement of the sector boundary that resolves the core trade-off (textual fixity vs observational generativity) and unblocks P5, P6, and D8.
 
 **Common preamble (attached to every model, with the Rule 0 package):**
-You are a member of the FCD formal research team. Work strictly from the attached draft-v0.5.2 and Decision Log D1–D16. D14 (relativistic time structure) and D15 (radiogenic necessity) are ratified. OPEN items are exactly D3, D8, and D12; treat none as closed. The D15 leak prohibition applies. Every claim must be ledger-classified (B / D / B+D) or explicitly marked definitional. The strong-necessity rule is Def. 3.8. Output only CANDIDATE text.
+You are a member of the FCD formal research team. Work strictly from the attached draft-v0.5.2 and Decision Log D1–D16. D14 (relativistic time structure) and D15 (radiogenic necessity) are ratified. OPEN items are exactly D3, D5, D8, and D12; treat none as closed. The D15 leak prohibition applies. Every claim must be ledger-classified (B / D / B+D) or explicitly marked definitional. The strong-necessity rule is Def. 3.8. Output only CANDIDATE text.
 
 **Prompt A — Functional Definition Track.**
 Draft a purely functional definition of the sector boundary that inherits the textual fixity of R. State precisely what counts as "inside" the mature earth-facing sector, what counts as "outside," the interaction with P5 and P6, and the impact on D8. Flag any loss of observational generativity.
@@ -103,13 +104,15 @@ This charter is ready for immediate use.
 
 ---
 
-## Appendix B — Execution Environment (charter-v0.3.1)
+## Appendix B — Execution Environment (charter-v0.3.3)
 
 **Gateway:** OpenRouter as the unified API surface for all roster models; one harness distributes the Rule 0 package and collects deliverables in the required format.
+
+> **Implementation.** This appendix is the normative statement. Its realization — the resolved model slugs, the pinning and data-policy configuration, the measured context headroom, the session-record layout, and the preflight that verifies all four requirements before a session convenes — is [`execution-environment.md`](execution-environment.md), backed by [`ops/roster.yaml`](ops/roster.yaml) and [`ops/environment_preflight.py`](ops/environment_preflight.py). Where the two disagree, this appendix governs and the implementation is wrong.
 
 **Configuration requirements, verified before each session convening:**
 
 1. **Provider pinning.** Explicit provider preference per role; fallback routing disabled for the Lead Formalizer and Adversarial Critic slots. A silent endpoint substitution or quantization downgrade in those roles corrupts a session invisibly.
-2. **Data-policy filter.** Exclude any routed provider that trains on or retains inputs; verify current provider terms at configuration time, not from memory. Escalation path: if corpus sensitivity rises, sensitive roles move to direct enterprise API keys with contractual data terms; the gateway remains for the rest. The human lead owns this configuration per Operating Rule 8.
+2. **Data-policy filter.** *(Re-scoped charter-v0.3.3, per Operating Rule 8.)* The filter applies to **candidate-bearing traffic**, not to the Rule 0 package, which is public. Where a request carries unpublished CANDIDATE output or pre-ratification deliberation — Prompts C and D by construction, since they operate on other models' candidates — exclude any routed provider that trains on or retains inputs, and verify current provider terms at configuration time rather than from memory. Where a request carries only the Rule 0 package and a fresh prompt (Prompts A and B on a first pass), the filter is not required and applying it needlessly narrows the roster. Escalation path unchanged: if sensitivity rises, sensitive roles move to direct enterprise API keys with contractual data terms and the gateway remains for the rest. **Note that this relaxation does not touch item 1** — provider pinning is an integrity control, not a confidentiality one, and a silent endpoint substitution corrupts a session whether or not the inputs were public.
 3. **Context ceiling.** Confirm the routed long-context reviewer endpoint accepts the full session package (master draft + Decision Log + all candidates) at native context length; if the gateway caps below native, that role goes direct.
 4. **Session record.** Gateway request/response logs are exported per session and archived as the CANDIDATE record backing the Decision Log's audit trail.
