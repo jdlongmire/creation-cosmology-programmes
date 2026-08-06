@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parents[2]
 def main() -> int:
     bad = []
     n = 0
-    for p in sorted((ROOT / "traceability/claims").glob("*.yaml")):
+    for p in sorted((ROOT / "traceability/claims").rglob("*.yaml")):
         c = yaml.safe_load(p.read_text())
         if c.get("role") != "accommodation":
             continue

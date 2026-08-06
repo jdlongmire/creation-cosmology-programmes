@@ -1,408 +1,831 @@
 {
   "nodes": [
-    "ACC-001",
-    "ACC-002",
-    "ACC-003",
-    "ACC-004",
-    "AXM-001",
-    "AXM-002",
-    "AXM-003",
-    "AXM-004",
-    "DEF-001",
-    "DEF-002",
-    "DEF-003",
-    "EXT-001",
-    "EXT-002",
-    "EXT-003",
-    "EXT-004",
-    "MTH-001",
-    "MTH-002",
-    "MTH-003",
-    "MTH-004",
-    "MTH-005",
-    "MTH-006",
-    "MTH-007",
-    "MTH-008",
-    "MTH-009",
-    "MTH-010",
-    "OPN-001",
-    "OPN-002",
-    "OPN-003",
-    "OPN-004",
-    "OPN-005",
-    "OPN-006",
-    "OPN-007",
-    "OPN-008",
-    "OPN-009",
-    "OPN-010",
-    "OPN-011",
-    "OPN-012",
-    "OPN-013",
-    "OPN-014",
-    "PHY-001",
-    "PHY-002",
-    "PHY-003",
-    "PHY-004",
-    "PHY-005",
-    "PRD-001",
-    "PRD-002",
-    "PRD-003"
+    "cac:ACC-001",
+    "cac:ACC-002",
+    "cac:ACC-003",
+    "cac:ACC-004",
+    "cac:ACC-005",
+    "cac:CRE-001",
+    "cac:CRE-002",
+    "cac:CRE-003",
+    "cac:CRE-004",
+    "cac:CRE-005",
+    "cac:CRE-006",
+    "cac:CRE-007",
+    "cac:CRE-008",
+    "cac:CRE-009",
+    "cac:EPI-001",
+    "cac:EPI-002",
+    "cac:EPI-003",
+    "cac:EXT-001",
+    "cac:EXT-002",
+    "cac:EXT-003",
+    "cac:EXT-004",
+    "cac:EXT-005",
+    "cac:HER-001",
+    "cac:HER-002",
+    "cac:HER-003",
+    "cac:OPN-001",
+    "cac:OPN-002",
+    "cac:OPN-003",
+    "cac:OPN-004",
+    "cac:OPN-005",
+    "cac:OPN-006",
+    "cac:OPN-007",
+    "cac:OPN-008",
+    "cac:OPN-009",
+    "cac:OPN-010",
+    "cac:OPN-011",
+    "cac:OPN-012",
+    "cac:PHY-001",
+    "cac:PHY-002",
+    "cac:PHY-003",
+    "cac:PHY-004",
+    "cac:PRD-001",
+    "cac:PRD-002",
+    "fcd:ACC-001",
+    "fcd:ACC-002",
+    "fcd:ACC-003",
+    "fcd:ACC-004",
+    "fcd:AXM-001",
+    "fcd:AXM-002",
+    "fcd:AXM-003",
+    "fcd:AXM-004",
+    "fcd:DEF-001",
+    "fcd:DEF-002",
+    "fcd:DEF-003",
+    "fcd:EXT-001",
+    "fcd:EXT-002",
+    "fcd:EXT-003",
+    "fcd:EXT-004",
+    "fcd:MTH-001",
+    "fcd:MTH-002",
+    "fcd:MTH-003",
+    "fcd:MTH-004",
+    "fcd:MTH-005",
+    "fcd:MTH-006",
+    "fcd:MTH-007",
+    "fcd:MTH-008",
+    "fcd:MTH-009",
+    "fcd:MTH-010",
+    "fcd:OPN-001",
+    "fcd:OPN-002",
+    "fcd:OPN-003",
+    "fcd:OPN-004",
+    "fcd:OPN-005",
+    "fcd:OPN-006",
+    "fcd:OPN-007",
+    "fcd:OPN-008",
+    "fcd:OPN-009",
+    "fcd:OPN-010",
+    "fcd:OPN-011",
+    "fcd:OPN-012",
+    "fcd:OPN-013",
+    "fcd:OPN-014",
+    "fcd:PHY-001",
+    "fcd:PHY-002",
+    "fcd:PHY-003",
+    "fcd:PHY-004",
+    "fcd:PHY-005",
+    "fcd:PRD-001",
+    "fcd:PRD-002",
+    "fcd:PRD-003"
   ],
   "edges": [
     {
-      "from": "ACC-001",
-      "to": "DEF-003",
+      "from": "fcd:ACC-001",
+      "to": "fcd:DEF-003",
       "type": "formal"
     },
     {
-      "from": "ACC-001",
-      "to": "EXT-001",
+      "from": "fcd:ACC-001",
+      "to": "fcd:EXT-001",
       "type": "empirical"
     },
     {
-      "from": "ACC-001",
-      "to": "MTH-004",
+      "from": "fcd:ACC-001",
+      "to": "fcd:MTH-004",
       "type": "logical"
     },
     {
-      "from": "ACC-002",
-      "to": "PHY-001",
+      "from": "fcd:ACC-002",
+      "to": "fcd:PHY-001",
       "type": "logical"
     },
     {
-      "from": "ACC-003",
-      "to": "PHY-001",
+      "from": "fcd:ACC-003",
+      "to": "fcd:PHY-001",
       "type": "logical"
     },
     {
-      "from": "ACC-003",
-      "to": "EXT-002",
+      "from": "fcd:ACC-003",
+      "to": "fcd:EXT-002",
       "type": "empirical"
     },
     {
-      "from": "ACC-004",
-      "to": "PHY-002",
+      "from": "fcd:ACC-004",
+      "to": "fcd:PHY-002",
       "type": "logical"
     },
     {
-      "from": "AXM-003",
-      "to": "AXM-002",
+      "from": "fcd:AXM-003",
+      "to": "fcd:AXM-002",
       "type": "exegetical"
     },
     {
-      "from": "AXM-003",
-      "to": "AXM-001",
+      "from": "fcd:AXM-003",
+      "to": "fcd:AXM-001",
       "type": "logical"
     },
     {
-      "from": "AXM-004",
-      "to": "AXM-001",
+      "from": "fcd:AXM-004",
+      "to": "fcd:AXM-001",
       "type": "logical"
     },
     {
-      "from": "DEF-001",
-      "to": "AXM-003",
+      "from": "fcd:DEF-001",
+      "to": "fcd:AXM-003",
       "type": "logical"
     },
     {
-      "from": "DEF-001",
-      "to": "AXM-004",
+      "from": "fcd:DEF-001",
+      "to": "fcd:AXM-004",
       "type": "logical"
     },
     {
-      "from": "DEF-002",
-      "to": "DEF-001",
+      "from": "fcd:DEF-002",
+      "to": "fcd:DEF-001",
       "type": "formal"
     },
     {
-      "from": "DEF-002",
-      "to": "MTH-002",
+      "from": "fcd:DEF-002",
+      "to": "fcd:MTH-002",
       "type": "logical"
     },
     {
-      "from": "DEF-003",
-      "to": "DEF-001",
+      "from": "fcd:DEF-003",
+      "to": "fcd:DEF-001",
       "type": "formal"
     },
     {
-      "from": "DEF-003",
-      "to": "MTH-004",
+      "from": "fcd:DEF-003",
+      "to": "fcd:MTH-004",
       "type": "logical"
     },
     {
-      "from": "DEF-003",
-      "to": "EXT-004",
+      "from": "fcd:DEF-003",
+      "to": "fcd:EXT-004",
       "type": "formal"
     },
     {
-      "from": "MTH-001",
-      "to": "AXM-001",
+      "from": "fcd:MTH-001",
+      "to": "fcd:AXM-001",
       "type": "logical"
     },
     {
-      "from": "MTH-002",
-      "to": "MTH-001",
+      "from": "fcd:MTH-002",
+      "to": "fcd:MTH-001",
       "type": "logical"
     },
     {
-      "from": "MTH-003",
-      "to": "MTH-002",
+      "from": "fcd:MTH-003",
+      "to": "fcd:MTH-002",
       "type": "logical"
     },
     {
-      "from": "MTH-004",
-      "to": "MTH-003",
+      "from": "fcd:MTH-004",
+      "to": "fcd:MTH-003",
       "type": "logical"
     },
     {
-      "from": "MTH-005",
-      "to": "MTH-002",
+      "from": "fcd:MTH-005",
+      "to": "fcd:MTH-002",
       "type": "logical"
     },
     {
-      "from": "MTH-005",
-      "to": "AXM-001",
+      "from": "fcd:MTH-005",
+      "to": "fcd:AXM-001",
       "type": "logical"
     },
     {
-      "from": "MTH-006",
-      "to": "MTH-005",
+      "from": "fcd:MTH-006",
+      "to": "fcd:MTH-005",
       "type": "logical"
     },
     {
-      "from": "MTH-006",
-      "to": "MTH-003",
+      "from": "fcd:MTH-006",
+      "to": "fcd:MTH-003",
       "type": "logical"
     },
     {
-      "from": "MTH-007",
-      "to": "MTH-003",
+      "from": "fcd:MTH-007",
+      "to": "fcd:MTH-003",
       "type": "logical"
     },
     {
-      "from": "MTH-007",
-      "to": "MTH-004",
+      "from": "fcd:MTH-007",
+      "to": "fcd:MTH-004",
       "type": "logical"
     },
     {
-      "from": "MTH-008",
-      "to": "MTH-004",
+      "from": "fcd:MTH-008",
+      "to": "fcd:MTH-004",
       "type": "logical"
     },
     {
-      "from": "MTH-009",
-      "to": "MTH-004",
+      "from": "fcd:MTH-009",
+      "to": "fcd:MTH-004",
       "type": "logical"
     },
     {
-      "from": "MTH-009",
-      "to": "MTH-008",
+      "from": "fcd:MTH-009",
+      "to": "fcd:MTH-008",
       "type": "logical"
     },
     {
-      "from": "MTH-010",
-      "to": "MTH-003",
+      "from": "fcd:MTH-010",
+      "to": "fcd:MTH-003",
       "type": "logical"
     },
     {
-      "from": "MTH-010",
-      "to": "MTH-002",
+      "from": "fcd:MTH-010",
+      "to": "fcd:MTH-002",
       "type": "logical"
     },
     {
-      "from": "OPN-001",
-      "to": "MTH-004",
+      "from": "fcd:OPN-001",
+      "to": "fcd:MTH-004",
       "type": "logical"
     },
     {
-      "from": "OPN-001",
-      "to": "AXM-003",
+      "from": "fcd:OPN-001",
+      "to": "fcd:AXM-003",
       "type": "logical"
     },
     {
-      "from": "OPN-002",
-      "to": "PHY-005",
+      "from": "fcd:OPN-002",
+      "to": "fcd:PHY-005",
       "type": "logical"
     },
     {
-      "from": "OPN-002",
-      "to": "MTH-004",
+      "from": "fcd:OPN-002",
+      "to": "fcd:MTH-004",
       "type": "logical"
     },
     {
-      "from": "OPN-002",
-      "to": "MTH-008",
+      "from": "fcd:OPN-002",
+      "to": "fcd:MTH-008",
       "type": "logical"
     },
     {
-      "from": "OPN-002",
-      "to": "MTH-009",
+      "from": "fcd:OPN-002",
+      "to": "fcd:MTH-009",
       "type": "logical"
     },
     {
-      "from": "OPN-002",
-      "to": "AXM-003",
+      "from": "fcd:OPN-002",
+      "to": "fcd:AXM-003",
       "type": "logical"
     },
     {
-      "from": "OPN-003",
-      "to": "PHY-003",
+      "from": "fcd:OPN-003",
+      "to": "fcd:PHY-003",
       "type": "logical"
     },
     {
-      "from": "OPN-003",
-      "to": "PHY-004",
+      "from": "fcd:OPN-003",
+      "to": "fcd:PHY-004",
       "type": "logical"
     },
     {
-      "from": "OPN-003",
-      "to": "MTH-003",
+      "from": "fcd:OPN-003",
+      "to": "fcd:MTH-003",
       "type": "logical"
     },
     {
-      "from": "OPN-004",
-      "to": "MTH-005",
+      "from": "fcd:OPN-004",
+      "to": "fcd:MTH-005",
       "type": "logical"
     },
     {
-      "from": "OPN-004",
-      "to": "MTH-006",
+      "from": "fcd:OPN-004",
+      "to": "fcd:MTH-006",
       "type": "logical"
     },
     {
-      "from": "OPN-005",
-      "to": "PHY-002",
+      "from": "fcd:OPN-005",
+      "to": "fcd:PHY-002",
       "type": "logical"
     },
     {
-      "from": "OPN-006",
-      "to": "DEF-002",
+      "from": "fcd:OPN-006",
+      "to": "fcd:DEF-002",
       "type": "formal"
     },
     {
-      "from": "OPN-007",
-      "to": "OPN-001",
+      "from": "fcd:OPN-007",
+      "to": "fcd:OPN-001",
       "type": "logical"
     },
     {
-      "from": "OPN-008",
-      "to": "PRD-002",
+      "from": "fcd:OPN-008",
+      "to": "fcd:PRD-002",
       "type": "logical"
     },
     {
-      "from": "OPN-009",
-      "to": "PHY-004",
+      "from": "fcd:OPN-009",
+      "to": "fcd:PHY-004",
       "type": "formal"
     },
     {
-      "from": "OPN-010",
-      "to": "AXM-002",
+      "from": "fcd:OPN-010",
+      "to": "fcd:AXM-002",
       "type": "logical"
     },
     {
-      "from": "OPN-010",
-      "to": "AXM-003",
+      "from": "fcd:OPN-010",
+      "to": "fcd:AXM-003",
       "type": "logical"
     },
     {
-      "from": "OPN-011",
-      "to": "MTH-006",
+      "from": "fcd:OPN-011",
+      "to": "fcd:MTH-006",
       "type": "logical"
     },
     {
-      "from": "OPN-012",
-      "to": "PHY-004",
+      "from": "fcd:OPN-012",
+      "to": "fcd:PHY-004",
       "type": "logical"
     },
     {
-      "from": "OPN-012",
-      "to": "OPN-003",
+      "from": "fcd:OPN-012",
+      "to": "fcd:OPN-003",
       "type": "logical"
     },
     {
-      "from": "OPN-013",
-      "to": "MTH-005",
+      "from": "fcd:OPN-013",
+      "to": "fcd:MTH-005",
       "type": "logical"
     },
     {
-      "from": "OPN-014",
-      "to": "MTH-003",
+      "from": "fcd:OPN-014",
+      "to": "fcd:MTH-003",
       "type": "logical"
     },
     {
-      "from": "OPN-014",
-      "to": "PHY-002",
+      "from": "fcd:OPN-014",
+      "to": "fcd:PHY-002",
       "type": "logical"
     },
     {
-      "from": "PHY-001",
-      "to": "DEF-001",
+      "from": "fcd:PHY-001",
+      "to": "fcd:DEF-001",
       "type": "formal"
     },
     {
-      "from": "PHY-002",
-      "to": "DEF-001",
+      "from": "fcd:PHY-002",
+      "to": "fcd:DEF-001",
       "type": "formal"
     },
     {
-      "from": "PHY-003",
-      "to": "DEF-001",
+      "from": "fcd:PHY-003",
+      "to": "fcd:DEF-001",
       "type": "formal"
     },
     {
-      "from": "PHY-003",
-      "to": "MTH-003",
+      "from": "fcd:PHY-003",
+      "to": "fcd:MTH-003",
       "type": "logical"
     },
     {
-      "from": "PHY-003",
-      "to": "EXT-003",
+      "from": "fcd:PHY-003",
+      "to": "fcd:EXT-003",
       "type": "empirical"
     },
     {
-      "from": "PHY-004",
-      "to": "DEF-001",
+      "from": "fcd:PHY-004",
+      "to": "fcd:DEF-001",
       "type": "formal"
     },
     {
-      "from": "PHY-004",
-      "to": "PHY-003",
+      "from": "fcd:PHY-004",
+      "to": "fcd:PHY-003",
       "type": "formal"
     },
     {
-      "from": "PHY-005",
-      "to": "MTH-004",
+      "from": "fcd:PHY-005",
+      "to": "fcd:MTH-004",
       "type": "logical"
     },
     {
-      "from": "PHY-005",
-      "to": "AXM-003",
+      "from": "fcd:PHY-005",
+      "to": "fcd:AXM-003",
       "type": "logical"
     },
     {
-      "from": "PRD-001",
-      "to": "PHY-001",
+      "from": "fcd:PRD-001",
+      "to": "fcd:PHY-001",
       "type": "logical"
     },
     {
-      "from": "PRD-002",
-      "to": "MTH-004",
+      "from": "fcd:PRD-002",
+      "to": "fcd:MTH-004",
       "type": "logical"
     },
     {
-      "from": "PRD-002",
-      "to": "AXM-003",
+      "from": "fcd:PRD-002",
+      "to": "fcd:AXM-003",
       "type": "logical"
     },
     {
-      "from": "PRD-003",
-      "to": "PHY-003",
+      "from": "fcd:PRD-003",
+      "to": "fcd:PHY-003",
       "type": "logical"
     },
     {
-      "from": "PRD-003",
-      "to": "EXT-003",
+      "from": "fcd:PRD-003",
+      "to": "fcd:EXT-003",
       "type": "empirical"
+    },
+    {
+      "from": "cac:ACC-001",
+      "to": "cac:CRE-002",
+      "type": "logical"
+    },
+    {
+      "from": "cac:ACC-001",
+      "to": "cac:EXT-001",
+      "type": "interpretive"
+    },
+    {
+      "from": "cac:ACC-002",
+      "to": "cac:PHY-002",
+      "type": "logical"
+    },
+    {
+      "from": "cac:ACC-003",
+      "to": "cac:CRE-002",
+      "type": "logical"
+    },
+    {
+      "from": "cac:ACC-003",
+      "to": "cac:PHY-002",
+      "type": "logical"
+    },
+    {
+      "from": "cac:ACC-004",
+      "to": "cac:CRE-006",
+      "type": "logical"
+    },
+    {
+      "from": "cac:ACC-005",
+      "to": "cac:CRE-002",
+      "type": "logical"
+    },
+    {
+      "from": "cac:ACC-005",
+      "to": "cac:PHY-003",
+      "type": "logical"
+    },
+    {
+      "from": "cac:CRE-002",
+      "to": "cac:CRE-001",
+      "type": "exegetical"
+    },
+    {
+      "from": "cac:CRE-003",
+      "to": "cac:CRE-001",
+      "type": "exegetical"
+    },
+    {
+      "from": "cac:CRE-004",
+      "to": "cac:CRE-001",
+      "type": "exegetical"
+    },
+    {
+      "from": "cac:CRE-004",
+      "to": "cac:CRE-002",
+      "type": "logical"
+    },
+    {
+      "from": "cac:CRE-006",
+      "to": "cac:CRE-003",
+      "type": "logical"
+    },
+    {
+      "from": "cac:CRE-006",
+      "to": "cac:CRE-004",
+      "type": "logical"
+    },
+    {
+      "from": "cac:CRE-007",
+      "to": "cac:CRE-003",
+      "type": "logical"
+    },
+    {
+      "from": "cac:CRE-007",
+      "to": "cac:CRE-006",
+      "type": "logical"
+    },
+    {
+      "from": "cac:CRE-008",
+      "to": "cac:CRE-001",
+      "type": "exegetical"
+    },
+    {
+      "from": "cac:CRE-008",
+      "to": "cac:CRE-003",
+      "type": "logical"
+    },
+    {
+      "from": "cac:EPI-001",
+      "to": "cac:CRE-001",
+      "type": "logical"
+    },
+    {
+      "from": "cac:EPI-001",
+      "to": "cac:CRE-003",
+      "type": "logical"
+    },
+    {
+      "from": "cac:EPI-001",
+      "to": "cac:CRE-008",
+      "type": "logical"
+    },
+    {
+      "from": "cac:EPI-002",
+      "to": "cac:CRE-005",
+      "type": "logical"
+    },
+    {
+      "from": "cac:EPI-003",
+      "to": "cac:EPI-001",
+      "type": "logical"
+    },
+    {
+      "from": "cac:EPI-003",
+      "to": "cac:EPI-002",
+      "type": "logical"
+    },
+    {
+      "from": "cac:EXT-003",
+      "to": "cac:EXT-001",
+      "type": "logical"
+    },
+    {
+      "from": "cac:EXT-004",
+      "to": "cac:EXT-001",
+      "type": "logical"
+    },
+    {
+      "from": "cac:EXT-005",
+      "to": "cac:EXT-003",
+      "type": "logical"
+    },
+    {
+      "from": "cac:EXT-005",
+      "to": "cac:CRE-003",
+      "type": "logical"
+    },
+    {
+      "from": "cac:HER-001",
+      "to": "cac:CRE-001",
+      "type": "exegetical"
+    },
+    {
+      "from": "cac:HER-001",
+      "to": "cac:CRE-004",
+      "type": "exegetical"
+    },
+    {
+      "from": "cac:HER-002",
+      "to": "cac:CRE-004",
+      "type": "exegetical"
+    },
+    {
+      "from": "cac:HER-002",
+      "to": "cac:HER-001",
+      "type": "exegetical"
+    },
+    {
+      "from": "cac:HER-003",
+      "to": "cac:CRE-001",
+      "type": "exegetical"
+    },
+    {
+      "from": "cac:OPN-001",
+      "to": "cac:PHY-001",
+      "type": "formal"
+    },
+    {
+      "from": "cac:OPN-001",
+      "to": "cac:CRE-002",
+      "type": "logical"
+    },
+    {
+      "from": "cac:OPN-002",
+      "to": "cac:PHY-001",
+      "type": "formal"
+    },
+    {
+      "from": "cac:OPN-002",
+      "to": "cac:OPN-001",
+      "type": "formal"
+    },
+    {
+      "from": "cac:OPN-003",
+      "to": "cac:PHY-003",
+      "type": "formal"
+    },
+    {
+      "from": "cac:OPN-003",
+      "to": "cac:OPN-001",
+      "type": "formal"
+    },
+    {
+      "from": "cac:OPN-004",
+      "to": "cac:PHY-002",
+      "type": "formal"
+    },
+    {
+      "from": "cac:OPN-004",
+      "to": "cac:OPN-002",
+      "type": "formal"
+    },
+    {
+      "from": "cac:OPN-005",
+      "to": "cac:PHY-004",
+      "type": "formal"
+    },
+    {
+      "from": "cac:OPN-005",
+      "to": "cac:OPN-001",
+      "type": "formal"
+    },
+    {
+      "from": "cac:OPN-006",
+      "to": "cac:PHY-003",
+      "type": "formal"
+    },
+    {
+      "from": "cac:OPN-006",
+      "to": "cac:CRE-006",
+      "type": "logical"
+    },
+    {
+      "from": "cac:OPN-007",
+      "to": "cac:OPN-004",
+      "type": "empirical"
+    },
+    {
+      "from": "cac:OPN-007",
+      "to": "cac:OPN-009",
+      "type": "empirical"
+    },
+    {
+      "from": "cac:OPN-007",
+      "to": "cac:OPN-010",
+      "type": "empirical"
+    },
+    {
+      "from": "cac:OPN-008",
+      "to": "cac:EXT-001",
+      "type": "interpretive"
+    },
+    {
+      "from": "cac:OPN-008",
+      "to": "cac:EXT-003",
+      "type": "logical"
+    },
+    {
+      "from": "cac:OPN-008",
+      "to": "cac:CRE-002",
+      "type": "logical"
+    },
+    {
+      "from": "cac:OPN-009",
+      "to": "cac:CRE-004",
+      "type": "logical"
+    },
+    {
+      "from": "cac:OPN-009",
+      "to": "cac:HER-001",
+      "type": "exegetical"
+    },
+    {
+      "from": "cac:OPN-009",
+      "to": "cac:PHY-001",
+      "type": "formal"
+    },
+    {
+      "from": "cac:OPN-010",
+      "to": "cac:CRE-007",
+      "type": "logical"
+    },
+    {
+      "from": "cac:OPN-010",
+      "to": "cac:OPN-009",
+      "type": "empirical"
+    },
+    {
+      "from": "cac:OPN-010",
+      "to": "cac:EXT-004",
+      "type": "interpretive"
+    },
+    {
+      "from": "cac:OPN-011",
+      "to": "cac:EPI-001",
+      "type": "logical"
+    },
+    {
+      "from": "cac:OPN-011",
+      "to": "cac:EPI-002",
+      "type": "logical"
+    },
+    {
+      "from": "cac:OPN-011",
+      "to": "cac:CRE-006",
+      "type": "logical"
+    },
+    {
+      "from": "cac:OPN-012",
+      "to": "cac:OPN-011",
+      "type": "logical"
+    },
+    {
+      "from": "cac:OPN-012",
+      "to": "cac:EXT-005",
+      "type": "logical"
+    },
+    {
+      "from": "cac:OPN-012",
+      "to": "cac:EXT-004",
+      "type": "logical"
+    },
+    {
+      "from": "cac:PHY-001",
+      "to": "cac:CRE-004",
+      "type": "logical"
+    },
+    {
+      "from": "cac:PHY-001",
+      "to": "cac:CRE-006",
+      "type": "logical"
+    },
+    {
+      "from": "cac:PHY-002",
+      "to": "cac:PHY-001",
+      "type": "logical"
+    },
+    {
+      "from": "cac:PHY-003",
+      "to": "cac:CRE-005",
+      "type": "logical"
+    },
+    {
+      "from": "cac:PHY-003",
+      "to": "cac:PHY-001",
+      "type": "logical"
+    },
+    {
+      "from": "cac:PHY-004",
+      "to": "cac:PHY-001",
+      "type": "logical"
+    },
+    {
+      "from": "cac:PHY-004",
+      "to": "cac:CRE-005",
+      "type": "logical"
+    },
+    {
+      "from": "cac:PRD-001",
+      "to": "cac:CRE-005",
+      "type": "logical"
+    },
+    {
+      "from": "cac:PRD-001",
+      "to": "cac:EPI-002",
+      "type": "logical"
+    },
+    {
+      "from": "cac:PRD-001",
+      "to": "cac:CRE-002",
+      "type": "logical"
+    },
+    {
+      "from": "cac:PRD-002",
+      "to": "cac:CRE-002",
+      "type": "logical"
+    },
+    {
+      "from": "cac:PRD-002",
+      "to": "cac:CRE-003",
+      "type": "logical"
+    },
+    {
+      "from": "cac:PRD-002",
+      "to": "cac:PRD-001",
+      "type": "logical"
     }
   ]
 }

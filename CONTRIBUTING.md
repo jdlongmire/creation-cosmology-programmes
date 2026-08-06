@@ -32,7 +32,7 @@ python3 0-program-methods/ops/research-wrap.py # full gate before committing
 
 Pick the prefix by what the claim *is*: `AXM` core, `MTH` apparatus, `DEF` formal definition, `PHY` belt physics, `OBS` promoted ledger row, `ACC` accommodation, `PRD` prediction, `OPN` open problem, `EXT` imported result.
 
-Then ask the question the [ROADMAP](0-program-methods/ROADMAP.md) makes standing: **what does this forbid?** If the answer is "nothing," it is coherence work, and it should be logged as such rather than dressed as advance.
+Then ask the question the [ROADMAP](0-program-methods/fcd/ROADMAP.md) makes standing: **what does this forbid?** If the answer is "nothing," it is coherence work, and it should be logged as such rather than dressed as advance.
 
 ## Provenance
 

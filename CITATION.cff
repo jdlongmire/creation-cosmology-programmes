@@ -1,15 +1,18 @@
 cff-version: 1.2.0
-message: "If you reference this research programme, please cite it as below."
-title: "Functional Cosmological Deployment: A Formal Research Formulation"
-subtitle: "Creation as a Scoped Initial-Data Problem"
+message: "If you reference this work, please cite the relevant programme's paper below."
+title: "Creation Cosmology Programmes"
+subtitle: "Functional Cosmological Deployment and Creation Actualization Cosmology"
 abstract: >-
-  A cosmological research programme treating the universe's initial state as
-  general-relativistic Cauchy data satisfying a declared set of functional
-  requirements, rather than as the simple starting point of an uninterrupted
-  developmental history. Defines an admissibility set over functionally specified
-  initial data, a six-gate evaluation hierarchy, and an observable ledger separating
-  boundary conditions from dynamical consequences, with falsification stated as an
-  empty-admissibility condition over a declared requirement set.
+  Two Lakatosian research programmes treating creation as the specification of a physical
+  state rather than the terminus of a developmental history. FCD defines an admissibility
+  set over functionally specified general-relativistic Cauchy data, a six-gate evaluation
+  hierarchy, and an observable ledger separating boundary conditions from dynamical
+  consequences, with falsification stated as an empty-admissibility condition over a
+  declared requirement set, and carries no chronology commitment. CAC specializes that
+  architecture with a Creation Week chronology and a Day Four actualization of the
+  observable heavens. CAC's hard core entails FCD's and not conversely, so the programmes
+  nest, and this repository derives each claim's programme membership from the dependency
+  graph rather than declaring it.
 type: software
 authors:
   - family-names: Longmire
@@ -17,7 +20,8 @@ authors:
     orcid: "https://orcid.org/0009-0009-1383-7698"
     email: jdlongmire@outlook.com
 version: "0.5.2"
-date-released: "2026-08-05"
+date-released: "2026-08-06"
+url: "https://github.com/jdlongmire/creation-cosmology-programmes"
 license: [Apache-2.0, CC-BY-4.0]
 keywords:
   - cosmology
@@ -27,3 +31,24 @@ keywords:
   - Lakatos
   - falsifiability
   - methodological designism
+# The repository carries Python traceability tooling, so top-level `type` is `software`
+# per CFF 1.2. The scholarly objects to cite are the two papers; there is no single
+# preferred citation for the repository, because the two programmes are distinct and
+# citing one is not citing the other.
+references:
+  - type: article
+    title: "Functional Cosmological Deployment: A Formal Research Formulation"
+    notes: "Working draft v0.5.2. See 1-hypothesis/fcd/paper/FCD-v0.5.2.md."
+    year: 2026
+    authors:
+      - family-names: Longmire
+        given-names: James D.
+        orcid: "https://orcid.org/0009-0009-1383-7698"
+  - type: article
+    title: "Creation Actualization Cosmology: A Position Paper for an Alternative Cosmological Research Programme"
+    notes: "Position paper / preprint, v0.1. See 1-hypothesis/cac/paper/CAC-v0.1.md."
+    year: 2026
+    authors:
+      - family-names: Longmire
+        given-names: James D.
+        orcid: "https://orcid.org/0009-0009-1383-7698"

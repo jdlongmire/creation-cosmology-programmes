@@ -22,7 +22,7 @@ The correct response to finding one is therefore neither to quietly correct the 
 
 **Detected:** 2026-08-05, at charter ingestion.
 **Closed:** 2026-08-06 — **route 2 ratified by the human lead**. Carried in charter-v0.3.3.
-**Owner:** [OPN-012](../traceability/claims/OPN-012.yaml), which remains open; the *divergence* is closed, the *decision* is not.
+**Owner:** [OPN-012](../traceability/claims/fcd/OPN-012.yaml), which remains open; the *divergence* is closed, the *decision* is not.
 
 ### The divergence, as detected
 
@@ -49,7 +49,7 @@ Marking D5 approved by arithmetic would have settled that tension by a counting 
 
 **Route 2 ratified:** the charter now enumerates four open items (D3, D5, D8, D12) and states the count as 12 approved / 4 open. The rejected alternative was ratifying D5 to APPROVED with the forward-reference disposition standing, which would have required qualifying D16's self-containment claim in the same pass.
 
-**D5's closure is sequenced behind the constructive work that would discharge it:** exhibiting a single deployment state carrying both the pre-recombination thermal state and PHY-004's potential structure, satisfying the constraints jointly. That demonstration discharges D5 and gate G2 together, and it is the same demonstration [OPN-006](../traceability/claims/OPN-006.yaml) needs. Until it exists, D5 is genuinely proposed rather than approved, and every session package says so.
+**D5's closure is sequenced behind the constructive work that would discharge it:** exhibiting a single deployment state carrying both the pre-recombination thermal state and PHY-004's potential structure, satisfying the constraints jointly. That demonstration discharges D5 and gate G2 together, and it is the same demonstration [OPN-006](../traceability/claims/fcd/OPN-006.yaml) needs. Until it exists, D5 is genuinely proposed rather than approved, and every session package says so.
 
 **Cost of this route: none to the argument.** The charter now tells the roster the truth about what is unsettled, which is what §1 asked for.
 
@@ -97,8 +97,8 @@ Recorded so a later reader does not re-derive them.
 | D3 load-bearing for the P5 falsifier | D3 row says exactly this | ✅ |
 | Draft version is v0.5.2 | `FCD-v0.5.2.md` | ✅ |
 | Decision Log spans D1–D16 | 16 rows parsed | ✅ |
-| Prompt B pre-declaration discipline | Matches paper §9 P6 and [OPN-007](../traceability/claims/OPN-007.yaml) verbatim in substance | ✅ |
-| D15 licenses thermal inventory only | Matches [PHY-005](../traceability/claims/PHY-005.yaml) and [OPN-002](../traceability/claims/OPN-002.yaml) | ✅ |
+| Prompt B pre-declaration discipline | Matches paper §9 P6 and [OPN-007](../traceability/claims/fcd/OPN-007.yaml) verbatim in substance | ✅ |
+| D15 licenses thermal inventory only | Matches [PHY-005](../traceability/claims/fcd/PHY-005.yaml) and [OPN-002](../traceability/claims/fcd/OPN-002.yaml) | ✅ |
 | Appendix A roster resolves to live endpoints | Verified 2026-08-06 against the OpenRouter catalog — see [`execution-environment.md`](execution-environment.md) | ✅ |
 
 ## Versioning namespace

@@ -1,22 +1,29 @@
-# 2-theory — the Protective Belt
+# 2-theory — The Protective Belt
 
-> **Tier 2.** The adjustable work. Modus tollens is aimed *here*, not at the [hard core](../1-hypothesis/hard-core.md).
+Everything adjustable. Refutation is aimed **here**, not at either hard core.
 
-Everything in this tier is revisable without touching the core, and several pieces are actively expected to be revised or refuted.
+**One belt, two programmes.** The directories below hold the belt content of both FCD and CAC. Which programme a given claim serves is **derived from its dependencies**, not from the directory it sits in — see [`core-map.yaml`](../traceability/core-map.yaml) and the generated [progressiveness report](../traceability/generated/progressiveness-report.md). The "Serves" column is therefore a summary of where the material currently sits, not a declaration that governs anything.
 
-| Area | Content | Status |
+| Directory | Holds | Serves |
 |---|---|---|
-| [00-method/](00-method/) | Methodological designism, the six gates, the ledger rule, scoped necessity, the Bayesian guards | Apparatus in place; G1–G5 mostly unpassed |
-| [01-initial-data/](01-initial-data/) | The deployment state, the admissibility set, constraint satisfaction, the toy-model programme | **G2 unpassed.** Constraints not yet written with the created component's stress-energy |
-| [02-dark-sector/](02-dark-sector/) | Created collisionless component; dark energy as scalar relaxation | Component carries `necessity: coherence`. Relaxation family **undeclared** |
-| [03-light-cone/](03-light-cone/) | Pre-recombination branch, the E-mode fork, the transient-signal problem | Expensive branch taken deliberately; transients are the second-hardest open problem |
-| [04-time-structure/](04-time-structure/) | Differential proper time from metric inhomogeneity | May be refuted by its own flux-loading constraint ([OPN-009](../traceability/claims/OPN-009.yaml)) |
-| [05-bayesian/](05-bayesian/) | Model specification, the three guards, the concession set, differential likelihoods | Framework specified; **no numbers computed** |
+| [method/](method/) | Methodological designism, the gate hierarchy, the ledger and necessity rules | FCD |
+| [exegesis/](exegesis/) | Readings of Genesis 1, held to the same standard as physical hypotheses | CAC |
+| [initial-data/](initial-data/) | The deployment state as Cauchy data; constraint satisfaction | FCD |
+| [actualization/](actualization/) | What discrete actualization is, mathematically | CAC |
+| [metric/](metric/) | Metric actualization, redshift, and light in transit | CAC |
+| [light-cone/](light-cone/) | Light-cone initial data, the E-mode fork, extra-sector transients | FCD |
+| [time-structure/](time-structure/) | Relativistic time structure and differential proper time | FCD |
+| [dark-sector/](dark-sector/) | Gravitational structure and dark-sector accounts, [one per programme](dark-sector/) | both |
+| [entropy/](entropy/) | Entropy accounting and the thermodynamic arrow | CAC |
+| [bayesian/](bayesian/) | Model comparison, the Occam-factor argument, compression | FCD |
+| [specification/](specification/) | Specification, actualization, operation | CAC |
 
-## The belt has casualties, and they are recorded
+Open problems are generated from the registry: [open-problems.md](../traceability/generated/open-problems.md). The per-programme narrative lists are [fcd-open-problems.md](fcd-open-problems.md) and [cac-open-problems.md](cac-open-problems.md).
 
-An earlier formulation treated the dark sector as residual dynamics in an initialization-constraint tensor $C_{\mu\nu}$. It died twice over: the contracted Bianchi identity forces any such term into effective stress-energy, and a static residual field fails the Bullet Cluster offset. It is recorded at [PHY-001](../traceability/claims/PHY-001.yaml) and in paper §5.2 rather than removed.
+## What is not yet done here
 
-A belt that shows no casualties is not a belt.
+The numeric directory prefixes were dropped in the merge because two belts sharing a tree made them meaningless — there is no single sequence for `00-method` and `00-exegesis` to both occupy.
 
-See [open-problems.md](open-problems.md) for the generated registry.
+**The dark-sector fusion is owed.** Both programmes have a dark-sector account and they currently sit side by side as [`fcd-created-component.md`](dark-sector/fcd-created-component.md) and [`cac-reinterpretation.md`](dark-sector/cac-reinterpretation.md). Reconciling them is a research decision about what the shared belt actually claims, not a refactor, so the merge filed them adjacently rather than fusing them silently. The same question applies more weakly to `initial-data/` against `actualization/`, and to `light-cone/`+`time-structure/` against `metric/`.
+
+**The belt is where the programmes are tested, so it is where they are honest or they are nowhere.** A belt hypothesis defended by appeal to a core's warrant has stopped being a belt hypothesis, and the appraisal logs ([FCD](../3-prediction/fcd/appraisal.md), [CAC](../3-prediction/cac/appraisal.md)) record the attempt.

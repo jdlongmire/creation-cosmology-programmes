@@ -1,5 +1,1226 @@
 {
-  "ACC-001": {
+  "cac:ACC-001": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "CRE-002",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "EXT-001",
+        "dependency_type": "interpretive"
+      }
+    ],
+    "epistemic_status": "argued",
+    "forbids": "none",
+    "id": "ACC-001",
+    "name": "Low initial entropy is expected rather than anomalous",
+    "notes": "NON-PROGRESSIVE by construction: the low-entropy past was known before the claim. It demonstrates coherence, not evidence. Promotion requires finding a QUANTITATIVE consequence of \"specified order\" that continuous-history cosmology does not permit.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "Nothing downstream. Accommodations carry no load in the ladder.",
+    "rival_account": "Standard cosmology treats the low-entropy boundary condition as a genuine open problem (Penrose's Weyl curvature hypothesis; Carroll-Chen; inflationary measure arguments). It is an acknowledged explanatory debt, not a solved point - which is why accommodating it is cheap and does not by itself distinguish the programmes.\n",
+    "role": "accommodation",
+    "source_documents": [
+      {
+        "doc": "CAC-v0.1",
+        "section": "5 (Low Initial Entropy); 7"
+      }
+    ],
+    "statement": "Intentional creation specifies order before entropy increases under ordinary physical law, so the universe's exceptionally low-entropy initial state is a design parameter rather than a statistical improbability requiring explanation.\n",
+    "tier": 2
+  },
+  "cac:ACC-002": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "PHY-002",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "conjectured",
+    "forbids": "none",
+    "id": "ACC-002",
+    "name": "Redshift as created geometry plus evolution",
+    "notes": "NON-PROGRESSIVE as stated. The (1+z) light-curve time dilation cross-check is the sharp point here and is registered as OPN-010; a created-geometry model that reproduces it quantitatively would be the programme's first real content.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "Nothing downstream.",
+    "rival_account": "Standard cosmology derives redshift from FLRW metric expansion, with the distance-redshift relation independently constrained by Type Ia supernovae, BAO, and the CMB, and cross-checked by the observed (1+z) time dilation of supernova light curves. The rival's account is quantitative and multiply constrained; CAC's is presently neither.\n",
+    "role": "accommodation",
+    "source_documents": [
+      {
+        "doc": "CAC-v0.1",
+        "section": "5 (Cosmological Redshift)"
+      }
+    ],
+    "statement": "Observed cosmological redshift is accommodated as the joint result of the metric structure established at Day Four and subsequent ordinary evolution, rather than as evidence for a continuous multi-Gyr expansion history.\n",
+    "tier": 2
+  },
+  "cac:ACC-003": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "CRE-002",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "PHY-002",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "conjectured",
+    "forbids": "none",
+    "id": "ACC-003",
+    "name": "The Hubble tension is conceptually unsurprising",
+    "notes": "NON-PROGRESSIVE, and the weakest of the five. \"Expect discrepancies\" is compatible with ANY observed discrepancy including none, and with any magnitude or sign. The paper's use of the word \"predicts\" here should be read as accommodation; per research-practices.md #1 the wording is a candidate correction for v0.2. Promotion requires deriving a magnitude or a sign for the early-late offset.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "Nothing downstream.",
+    "rival_account": "Standard cosmology treats the tension as either unresolved systematics or a signal of new physics (early dark energy, varying Neff, modified recombination), with active programmes on each. Note that the rival's versions PREDICT specific parameter shifts and are being tested; \"systematic discrepancies may appear\" predicts no value and no sign.\n",
+    "role": "accommodation",
+    "source_documents": [
+      {
+        "doc": "CAC-v0.1",
+        "section": "5 (Hubble Tension)"
+      }
+    ],
+    "statement": "If creation involved a discrete cosmological actualization, attempts to reconstruct cosmic history from present observations may produce systematic discrepancies. The disagreement between early- and late-universe determinations of H0 is therefore expected rather than anomalous.\n",
+    "tier": 2
+  },
+  "cac:ACC-004": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "CRE-006",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "conjectured",
+    "forbids": "none",
+    "id": "ACC-004",
+    "name": "High-redshift structural maturity is expected",
+    "notes": "NON-PROGRESSIVE. Also the most volatile: it rests on a live literature that has moved AGAINST the strong form of the anomaly since 2022-2023 (research-practices.md #5). Building weight on it is a standing risk. Promotion requires a stated maturity DISTRIBUTION versus redshift that differs from the LCDM expectation and is testable against a defined sample.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "Nothing downstream.",
+    "rival_account": "Early JWST claims of over-massive high-z galaxies have been substantially moderated by improved photometric calibration, spectroscopic follow-up, AGN contamination corrections, and revised IMF/dust assumptions. Within LCDM the surviving tension is modest. The paper itself concedes this moderation, which is correct and should be kept.\n",
+    "role": "accommodation",
+    "source_documents": [
+      {
+        "doc": "CAC-v0.1",
+        "section": "5 (JWST Early Structure)"
+      }
+    ],
+    "statement": "Apparent maturity at great cosmological distance need not correspond to billions of years of uninterrupted developmental history. Structural maturity is an expected consequence of creation in functional maturity.\n",
+    "tier": 2
+  },
+  "cac:ACC-005": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "CRE-002",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "PHY-003",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "open",
+    "forbids": "none",
+    "id": "ACC-005",
+    "name": "Some dark-sector inference may reflect creation boundary conditions",
+    "notes": "NON-PROGRESSIVE and the most exposed of the five. The paper correctly labels it \"a hypothesis requiring mathematical development.\" The rival_account above is the specific form that development must take; until then the claim should not be cited as support.\n",
+    "proof_status": "open",
+    "risk_if_false": "Nothing downstream.",
+    "rival_account": "Dark matter is constrained by independent lines that are not reconstructions of history: galactic rotation curves, cluster velocity dispersions, strong and weak lensing, the Bullet Cluster mass-light separation, and the CMB third-peak amplitude. A history-artifact account must address the non-historical lines, especially lensing and the Bullet Cluster, which are present-epoch observations.\n",
+    "role": "accommodation",
+    "source_documents": [
+      {
+        "doc": "CAC-v0.1",
+        "section": "5 (Dark Matter and Dark Energy)"
+      }
+    ],
+    "statement": "Some inferred dark-sector phenomena may represent artifacts of reconstructing a continuous history from a universe possessing divinely specified initial conditions. The gravitational observations themselves are not denied.\n",
+    "tier": 2
+  },
+  "cac:CRE-001": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
+    "epistemic_status": "argued",
+    "id": "CRE-001",
+    "name": "Genesis records genuine historical events",
+    "notes": "Immune by methodological DECISION, not by necessity (hard-core.md). The warrant is exegetical and theological and is argued on those grounds, not asserted as scientific.\n",
+    "proof_status": "axiomatized",
+    "risk_if_false": "The programme has no boundary condition to substitute for the standard model's continuous 13.8 Gyr history, and every downstream claim loses its ground. Total loss.\n",
+    "role": "primitive",
+    "source_documents": [
+      {
+        "doc": "CAC-v0.1",
+        "section": "2 (Axiom 1)"
+      }
+    ],
+    "statement": "The biblical creation narrative is a historically reliable account of what occurred, not myth, allegory, or a purely literary framework. Present observations therefore need not encode an uninterrupted natural history.\n",
+    "tier": 1
+  },
+  "cac:CRE-002": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "CRE-001",
+        "dependency_type": "exegetical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "id": "CRE-002",
+    "name": "Creation is divine actualization, not the culmination of prior natural process",
+    "proof_status": "axiomatized",
+    "risk_if_false": "Without discreteness the programme collapses into a theistic gloss on continuous-history cosmology, which is not an alternative research programme and forbids nothing LCDM permits.\n",
+    "role": "primitive",
+    "source_documents": [
+      {
+        "doc": "CAC-v0.1",
+        "section": "2 (Axiom 2)"
+      }
+    ],
+    "statement": "The created order is brought into being by a divine act rather than as the terminus of a preceding natural process. There is no natural history behind Creation Week.\n",
+    "tier": 1
+  },
+  "cac:CRE-003": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "CRE-001",
+        "dependency_type": "exegetical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "id": "CRE-003",
+    "name": "Functional maturity of the created order",
+    "proof_status": "axiomatized",
+    "risk_if_false": "Without maturity the discrete act (CRE-002) leaves an inoperable universe, and the bridge to cosmology (CRE-006) has nothing to extend.\n",
+    "role": "primitive",
+    "source_documents": [
+      {
+        "doc": "CAC-v0.1",
+        "section": "2 (Axiom 3); 3"
+      }
+    ],
+    "statement": "Creation possesses functional maturity: the created order existed in operational completeness rather than developmental infancy. Adam was created a mature man; fruit trees bore fruit.\n",
+    "tier": 1
+  },
+  "cac:CRE-004": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "CRE-001",
+        "dependency_type": "exegetical"
+      },
+      {
+        "claim_id": "CRE-002",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "id": "CRE-004",
+    "name": "Day Four actualizes the observable heavens into their operational state",
+    "notes": "The axiom fixes THAT the heavens were actualized; it does not fix the mechanism (open, OPN-001/OPN-002) nor the specific exegesis of the day (belt, HER-002).\n",
+    "proof_status": "axiomatized",
+    "risk_if_false": "The cosmological content of the programme is carried almost entirely by this axiom. If Day Four is not the actualization of the observable heavens, CAC has a doctrine of terrestrial creation and no cosmology.\n",
+    "role": "primitive",
+    "source_documents": [
+      {
+        "doc": "CAC-v0.1",
+        "section": "2 (Axiom 4); 4"
+      }
+    ],
+    "statement": "Day Four represents the actualization of the observable heavens into their operational state as reckoned from Earth's historical frame. Genesis establishes their covenantal functions rather than supplying an astrophysical chronology.\n",
+    "tier": 1
+  },
+  "cac:CRE-005": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
+    "epistemic_status": "argued",
+    "id": "CRE-005",
+    "name": "Stable intelligible physical law after Creation Week",
+    "proof_status": "axiomatized",
+    "risk_if_false": "Without it the programme cannot be tested at all: any observation could be attributed to ongoing miracle, which is the unfalsifiability charge in its strongest form. This is the axiom that makes CAC a candidate research programme rather than a position.\n",
+    "role": "primitive",
+    "source_documents": [
+      {
+        "doc": "CAC-v0.1",
+        "section": "2 (Axiom 5)"
+      }
+    ],
+    "statement": "Following Creation Week the universe operates under stable, intelligible physical laws. Miracle characterizes creation itself; science characterizes providence thereafter.\n",
+    "tier": 1
+  },
+  "cac:CRE-006": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "CRE-003",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "CRE-004",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "id": "CRE-006",
+    "name": "Functional maturity extends to cosmology",
+    "proof_status": "prose_only",
+    "risk_if_false": "This is the bridge that makes the core cosmological rather than merely theological. Without it CRE-003 is a claim about Eden and implies nothing about the observable universe.\n",
+    "role": "bridge",
+    "source_documents": [
+      {
+        "doc": "CAC-v0.1",
+        "section": "3"
+      }
+    ],
+    "statement": "The maturity principle is not restricted to biology. A universe created to support life requires cosmological maturity - stable stellar illumination, gravitational architecture, celestial navigation, seasonal cycles, dynamical stability - no less than biological maturity.\n",
+    "tier": 1
+  },
+  "cac:CRE-007": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "CRE-003",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "CRE-006",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "id": "CRE-007",
+    "name": "Operational completeness does not entail deception",
+    "notes": "UPGRADED 2026-08-03 from asserted to argued. The stand-up audit recorded that the paper asserted this without argument; JD's Origins Framework (point 2) supplies one by generalizing the maturity pattern beyond Creation Week - the wine at Cana, healings that skip the normal biological process. The Cana wine had chemical properties a chemist would date to years of fermentation and deceived no one, because deception requires an intent to induce false belief and a functional artifact produced for a stated function makes no claim about its own provenance. Combined with EPI-001 (the chronological inference is supplied by the observer's priors, not asserted by the artifact), the deception charge does not attach. RESIDUAL: the argument is strongest for CONFIGURATIONS (mature wine, mature tree). Distant records of PROCESSES with internal duration and cross-channel consistency (OPN-010) are a harder case, and the reply there runs through the functional purpose of the luminaries (HER-002) rather than through the Cana analogy directly.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "If the distinction from appearance-of-age cannot be sustained, the programme inherits the omphalos objection in full and its theological warrant is undercut by its own doctrine of God.\n",
+    "role": "bridge",
+    "source_documents": [
+      {
+        "doc": "CAC-v0.1",
+        "section": "3"
+      },
+      {
+        "doc": "origins-framework",
+        "section": "point 2"
+      }
+    ],
+    "statement": "CAC does not assert that God fabricated a fictitious history. It asserts that the created state was sufficient to accomplish its intended purposes immediately. This is functionality, not false testimony, and is distinct from nineteenth-century appearance-of-age arguments.\n",
+    "tier": 1
+  },
+  "cac:CRE-008": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "CRE-001",
+        "dependency_type": "exegetical"
+      },
+      {
+        "claim_id": "CRE-003",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "id": "CRE-008",
+    "name": "Deep time is not necessary",
+    "notes": "Hold this at its stated strength. \"Not necessary\" is defensible; \"false\" is a much stronger claim the programme has not argued and does not need. Over-reading it is the most likely way to turn a sound modal point into an unsupported one.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "If deep time were entailed by the corpus rather than inferred under auxiliary assumptions, CAC's boundary condition would be inconsistent with the data it accepts (EXT-002) rather than an alternative reading of it, and the programme would be refuted at the core rather than at the belt.\n",
+    "role": "bridge",
+    "source_documents": [
+      {
+        "doc": "origins-framework",
+        "section": "point 3"
+      }
+    ],
+    "statement": "Given that the biblical narrative is authoritative (CRE-001) and that God produces systems functionally mature (CRE-003), it is reasonable to reject the hypothesis of deep time as NECESSARY. The claim is modal: what is denied is the entailment from the observational corpus to a multi-Gyr history, not the consistency of that history with the corpus.\n",
+    "tier": 1
+  },
+  "cac:CRE-009": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
+    "epistemic_status": "argued",
+    "id": "CRE-009",
+    "name": "Contingency requires a non-contingent actualizing source",
+    "notes": "DELIBERATELY CARRIES NO DEPENDENCY EDGE TO EXT-001. The four attributes named here - non-contingent, logical, informational, actualizable - are recognisably TRT's primitives in theological register, and drawing a dependency edge would re-assert the \"naturally derives from TRT\" claim that OPN-008 withdrew. The convergence is real and worth stating in prose; it is not a derivation in either direction, and the registry must not imply one. WHAT IT DOES AND DOES NOT DELIVER. It grounds actualization as the required category. It does NOT deliver discreteness, functional maturity, or any timeline - those are CRE-002, CRE-003 and CRE-008, argued on separate grounds. A contingency argument establishes that there is a non-contingent source; it says nothing about the temporal profile of what that source does. Reading more out of it than that is the same over-reading CRE-008's notes warn against.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "If contingency did not require a non-contingent source, actualization would be one optional description of the origin among others, and CRE-002's \"actualization rather than culmination\" would be a preference rather than a requirement. The programme would still be statable but would lose the reason its central category is the right one.\n",
+    "role": "bridge",
+    "source_documents": [
+      {
+        "doc": "origins-framework",
+        "section": "point 5"
+      }
+    ],
+    "statement": "The universe is contingent and does not account for its own existence. It therefore requires a source that is non-contingent, logical, informational, and actualizable - the Logos. This is the metaphysical ground of the creative act CRE-002 asserts: actualization is not merely the category CAC prefers for the origin of the cosmos, it is the category a contingent order requires.\n",
+    "tier": 1
+  },
+  "cac:EPI-001": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "CRE-001",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "CRE-003",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "CRE-008",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "id": "EPI-001",
+    "name": "Apparent age is prior-dependent, not observed",
+    "notes": "CORRECT AS EPISTEMOLOGY, and it is the right reply to a large class of \"but it LOOKS old\" objections: the inference is theory-laden and the prior is doing the work. BUT IT IS DEFENSIVE ONLY, and the programme must describe it as such. Bayes has two factors and this claim addresses one. CAC has not specified P(E | H_CAC) - see OPN-011 - so the recommended prior shift cannot actually be COMPUTED, only asserted. Worse, absent a likelihood, ANY observation can be absorbed by \"your priors generated that inference\", which is the unfalsifiability charge in its strongest form and is precisely why the progressiveness ledger reads zero. Neutralizing an objection is not producing a claim.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "If age determinations were prior-independent - genuinely read off the data without auxiliary assumption - then CRE-008's modal claim collapses and the observational corpus would directly contradict the programme's interval.\n",
+    "role": "bridge",
+    "source_documents": [
+      {
+        "doc": "origins-framework",
+        "section": "point 4"
+      }
+    ],
+    "statement": "\"This system appears old\" is not an observation. It is a posterior, computed from data under a likelihood and a prior. Standard practice assigns effectively zero prior weight to discrete divine actualization, so the posterior concentrates on deep time largely independently of the data. Systems that appear old therefore reflect a set of naturalistic Bayesian priors that do not take CRE-001 and CRE-003 into account.\n",
+    "tier": 1
+  },
+  "cac:EPI-002": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "CRE-005",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "id": "EPI-002",
+    "name": "Methodological designism",
+    "notes": "Its DEFENSIVE use is obvious - it blocks the charge that CAC licenses arbitrary miracle-invocation. Its CONSTRUCTIVE use is more important and currently unexploited: if law is the norm, everything after Creation Week is ordinary physics acting on an actualized initial configuration, which is a substantive and falsifiable claim that does not require relitigating apparent age. This is where the discriminator hunt should concentrate (OPN-006, OPN-007). It also imposes a COST DISCIPLINE the programme must self-enforce: if intervention is the exception, invoking it is expensive. Every appeal to actualization to explain what ordinary law could have produced is a withdrawal from falsifiable content - and under EPI-002 that is a violation of CAC's own commitments, not merely a strategic error.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "Without it the programme cannot be tested at all: any observation could be attributed to ongoing intervention. This is the claim that makes CAC a candidate research programme rather than a position.\n",
+    "role": "bridge",
+    "source_documents": [
+      {
+        "doc": "origins-framework",
+        "section": "point 5"
+      }
+    ],
+    "statement": "Divine intervention is by definition the exception and not the rule. Methodological designism - conduct inquiry expecting stable law, while holding the metaphysics open - is therefore a reasonable normative operational model. This is the methodological face of CRE-005.\n",
+    "tier": 1
+  },
+  "cac:EPI-003": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "EPI-001",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "EPI-002",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "external_citations": [
+      "Bacon, F. (1620) Novum Organum - separation of final from efficient causes",
+      "Descartes, R. (1644) Principia Philosophiae - final causes barred from physics",
+      "Hutton, J. (1788) Theory of the Earth; Lyell, C. (1830-33) Principles of Geology - present causes as the key to the past",
+      "de Vries, P. (1986) 'Naturalism in the Natural Sciences', Christian Scholar's Review 15(1), 388-396 - coinage of 'methodological naturalism' (conference paper 1983); Brightman used the term earlier and independently. VERIFIED 2026-08-04",
+      "Buckland, W. (1836) Bridgewater Treatise VI - abandons the geological-deluge / biblical-Flood correlation; accepts Agassiz's glacial account by 1840. VERIFIED 2026-08-04"
+    ],
+    "id": "EPI-003",
+    "name": "The contested branch point is uniformitarian historical inference, not the exit of final causes",
+    "notes": "THE LABEL IS RETROSPECTIVE. \"Methodological naturalism\" is a 20th-century coinage (de Vries 1983/1986; Brightman earlier), so no 17th- or 19th-century practitioner described himself that way. Citing period figures as adherents of a named doctrine they never held would be an anachronism a reviewer will catch immediately; the claim is about what their METHOD assumed, not about a label they used. THE RIVAL ACCOUNT, AT ITS STRONGEST, AND IT IS STRONG. The branch was not a philosophical coup imposed on a working science. It was earned by explanatory success, and the decisive evidence is that diluvial geology was abandoned BY ITS OWN LEADING PRACTITIONER on the evidence: William Buckland, the most prominent scientific diluvialist in Britain, dropped the geological-deluge / biblical-Flood correlation in his own 1836 Bridgewater Treatise and accepted Agassiz's glacial explanation by 1840. A programme proposing to reopen the branch point owes an account of why that abandonment was wrong ON THE EVIDENCE THEN AVAILABLE, not merely a diagnosis of the priors that followed it. CAC has not supplied one, and this claim does not supply one. IT CANNOT CORROBORATE PRD-001 OR PRD-002, and reading it that way would be the exact error the programme's ledger exists to prevent. The trajectory from 1830 to the present is an ALREADY-KNOWN fact; treating it as confirmation of a trajectory prediction is accommodation wearing a prediction's clothes. Both PRD claims are scored forward over future data releases for precisely this reason. What this claim supplies is scope and motivation: it names WHERE the disagreement is, so the predictions are not read as attacks on operational method. WHAT IT SHARPENS. Lyellian uniformitarianism is the historical-boundary-condition assumption whose consequences PRD-001 and PRD-002 test. Inflation is a modern instance of the same move at the cosmological scale - deriving the observed state from generic initial data rather than specifying it - which is why PRD-002 names it as the rival.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "If the two transitions were really one, CAC's objection would land against the exclusion of final causes from operational physics - which EPI-002 explicitly accepts - and the programme would be internally inconsistent at the point where it claims to be most disciplined.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "origins-framework",
+        "section": "point 6 - the branch point"
+      }
+    ],
+    "statement": "The transition of the natural sciences from design-assuming natural philosophy to what is now called methodological naturalism was TWO transitions, and CAC contests only the second. (1) FINAL CAUSES EXIT PROXIMATE EXPLANATION - Bacon's Novum Organum (1620) separating final from efficient causes, Descartes' Principia Philosophiae (1644) barring final causes from physics. Method thereafter excludes teleological explanation from the account of how a system operates. CAC DOES NOT CONTEST THIS. EPI-002's methodological designism is compatible with it by construction: conduct inquiry expecting stable law while holding the metaphysics open. (2) UNIFORMITARIAN HISTORICAL INFERENCE - Hutton's Theory of the Earth (1788), Lyell's Principles of Geology (1830-33): explain the past by causes now in operation, at rates now observed. THIS is the commitment CAC contests, because it is a claim about HISTORICAL BOUNDARY CONDITIONS rather than about operational method, and it is the direct ancestor of the prior EPI-001 identifies as driving standard age determinations. The distinction matters because a programme that appears to contest (1) is contesting the exclusion of teleology from physics, which CAC does not do and which would make it the \"God of the gaps\" position it disclaims.\n",
+    "tier": 2
+  },
+  "cac:EXT-001": {
+    "applies_to": [
+      "cac"
+    ],
+    "epistemic_status": "conjectured",
+    "external_citations": [
+      "Longmire, J.D. (2026). Triadic Reality Theory, v0.9. github.com/jdlongmire/triadic-reality-theory"
+    ],
+    "id": "EXT-001",
+    "name": "TRT ontology - reality as constrained information in action",
+    "notes": "The import is at the level of ONTOLOGY only. TRT's belt-level cosmology (ADCE) is NOT imported. Their relation was dispositioned 2026-08-03 as COMMON ONTOLOGY, DIVERGENT BELTS - see OPN-008, EXT-003, and 1-hypothesis/relation-to-trt.md. The import supplies a formal home for actualization-as-primitive-act; it does NOT supply an argument for discreteness, since the core underdetermines the temporal profile of A in both directions (EXT-003).\n",
+    "proof_status": "imported",
+    "risk_if_false": "CAC loses its ontological setting for \"actualization\" as a primitive act. The programme could be restated without TRT, but \"discrete divine actualization\" would then be a theological description with no formal home.\n",
+    "role": "imported",
+    "source_documents": [
+      {
+        "doc": "CAC-v0.1",
+        "section": "7"
+      }
+    ],
+    "statement": "Imported from Triadic Reality Theory: actual reality is constrained information in action, chi = A(I | L), where logic constrains information and actualization produces physical reality. Creation is accordingly the intentional actualization of coherent informational structure rather than the emergence of order from disorder.\n",
+    "tier": 2
+  },
+  "cac:EXT-002": {
+    "applies_to": [
+      "cac"
+    ],
+    "epistemic_status": "established",
+    "id": "EXT-002",
+    "name": "The observational corpus is accepted as data",
+    "notes": "This claim is a standing constraint on the belt: no belt hypothesis may proceed by denying a measurement. Specific references are verified per references/verification-status.md before any claim is built on them.\n",
+    "proof_status": "imported",
+    "risk_if_false": "If the programme were to dispute the measurements rather than their historical interpretation it would be a different and far weaker programme, and would forfeit the position paper's own framing (\"The observations remain the same\").\n",
+    "role": "imported",
+    "source_documents": [
+      {
+        "doc": "CAC-v0.1",
+        "section": "Abstract; 5; 6"
+      }
+    ],
+    "statement": "The observational corpus of modern cosmology - CMB anisotropy measurements, the distance-redshift relation, BAO, lensing, abundance and structure surveys - is accepted as data. CAC disputes the historical reconstruction placed on it, not the measurements.\n",
+    "tier": 2
+  },
+  "cac:EXT-003": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "EXT-001",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "external_citations": [
+      "Longmire, J.D. (2026). ADCE v3.2, section 8, in triadic-reality-theory. Central geometric hypothesis reformulated after falsification criterion 3 fired.",
+      "triadic-reality-theory traceability OPN-008: 'The TRT hard core is untouched either way; this is a belt-level physics-facing conjecture.'"
+    ],
+    "id": "EXT-003",
+    "name": "TRT's core underdetermines the temporal profile of actualization",
+    "notes": "Cuts both ways and CAC pays for it. Underdetermination means the core does not entail continuity, but equally does not entail discreteness - so the position paper's \"CAC naturally derives from TRT\" is unavailable and is corrected in v0.2. A finding owed back upstream: TRT does not record this parameter as an open choice on its own side.\n",
+    "proof_status": "imported",
+    "risk_if_false": "If TRT's core DID fix a temporal profile, one of CAC and ADCE would be inconsistent with the shared ontology rather than a legitimate belt alternative to it, and the OPN-008 disposition would have to be reopened.\n",
+    "role": "imported",
+    "source_documents": [
+      {
+        "doc": "CAC-v0.1",
+        "section": "7 (programme note); relation-to-trt.md"
+      }
+    ],
+    "statement": "TRT's hard core characterizes actualizing action A as a mapping from admissible to actual structure (ACT-001) and fixes no temporal profile for it. Whether A operates at a rate or in an act, continuously or discretely, is not settled by the core. Established by TRT's own registered refutation: ADCE's v2 hypothesis that continued actualization necessarily changes geometry was refuted by red-team and is recorded in ADCE section 8 as false by the paper's own equations - \"the capacity bound plus continued actualization therefore constrain a(t) not at all\". ADCE's reformulated rate structure is an additional belt-level posit which, in its own words, nothing forces.\n",
+    "tier": 2
+  },
+  "cac:EXT-004": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "EXT-001",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "external_citations": [
+      "triadic-reality-theory traceability ONT-003 (four-tier engine), ACT-001 (actualization preserves admissibility; Lean-verified)"
+    ],
+    "id": "EXT-004",
+    "name": "The four-tier engine imposes a disambiguation obligation on in-transit accounts",
+    "notes": "This is where the inheritance earns its keep. It converts \"CAC should say something about light in transit\" into \"CAC must assign a tier and declare a status\", which is the difference between a gesture and a position. Each declaration carries a bill: actual process => owes a history in which it occurred within the programme's interval (OPN-009/OPN-010 at their hardest); non-actual process => owes the argument that an actual record of a non-actual process is not the deception CRE-007 disclaims.\n",
+    "proof_status": "imported",
+    "risk_if_false": "If the tiers imposed no such obligation, the TRT import would be decorative - it would supply vocabulary for \"actualization\" and constrain nothing downstream.\n",
+    "role": "imported",
+    "source_documents": [
+      {
+        "doc": "CAC-v0.1",
+        "section": "relation-to-trt.md"
+      }
+    ],
+    "statement": "TRT stratifies informational structure as representable, admissible, actual, and outcome-actual (ONT-003), with every actual structure L3-admissible (ACT-001, Lean-verified). A distant record is a physical structure and is therefore actual. The PROCESS the record records must be separately assigned: in chi, or not. TRT does not forbid an actual record of a non-actual process; it forbids leaving the question undeclared. Any CAC account of light in transit must state, per class of distant record, whether the recorded process is actual.\n",
+    "tier": 2
+  },
+  "cac:EXT-005": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "EXT-003",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "CRE-003",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "external_citations": [
+      "triadic-reality-theory 2-theory/04-cosmology/adce.md v3.2.1, sections 9.4 (bridge law carries the dynamical load) and 10 (candidate phenomenological growth laws)"
+    ],
+    "id": "EXT-005",
+    "name": "ADCE's rate laws are scale-free in the initial stock, so act and rate compose",
+    "notes": "Established by reading ADCE's own stated laws, NOT by re-running its bridge-law grid scan. That is the limit of the claim's warrant and the reason it is prose_only. This SHARPENS OPN-008's disposition. \"Common ontology, divergent belts\" was correct that the temporal profile is a free parameter (EXT-003) but overstated the consequence: on the rate-shaped laws the two belts are not rivals at all, since a mature stock plus a growth law is a coherent joint position neither belt stated. The divergence that survives is narrower and lives at OPN-012, where the quantity is the stock rather than its rate.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "If a surviving ADCE branch turned out to depend on the absolute stock rather than on its growth structure, composition would fail for that branch and OPN-008's original divergence framing would be correct for it. One such branch is already known and is registered separately at OPN-012: everpresent Lambda, ADCE's declared rival, scales as V_4^(-1/2) and is a stock-dependent law.\n",
+    "role": "imported",
+    "source_documents": [
+      {
+        "doc": "CAC-v0.1",
+        "section": "relation-to-trt.md"
+      }
+    ],
+    "statement": "ADCE v3.2 places all dynamical load on the bridge law (its section 9.4), and its candidate laws are rate-shaped rather than stock-shaped. Proportional growth (Nddot = lambda Ndot) yields Ndot proportional to exp(lambda t) and the attractor H* = lambda/3 independently of any initial stock N_0; horizon-coupled growth ties the rate to horizon area, a geometric quantity likewise independent of the absolute count. A functionally mature initial actualized stock is therefore invisible to these laws. CAC's act and ADCE's rate answer different questions - the initial condition and the growth law - and COMPOSE rather than compete.\n",
+    "tier": 2
+  },
+  "cac:HER-001": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "CRE-001",
+        "dependency_type": "exegetical"
+      },
+      {
+        "claim_id": "CRE-004",
+        "dependency_type": "exegetical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "id": "HER-001",
+    "name": "Genesis narrates creation from an Earth-local frame",
+    "notes": "Needs development: an observational frame in narrative is not the same as a preferred reference frame in relativistic cosmology, and the slide between the two senses is the first thing a competent critic will press.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "Without the Earth-local frame the Day Four reading must supply a global simultaneity convention, which general relativity does not supply freely. The frame claim is doing more physical work than its exegetical form suggests.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "CAC-v0.1",
+        "section": "4"
+      }
+    ],
+    "statement": "Genesis consistently narrates creation from Earth's perspective and never adopts an external cosmological viewpoint. Day Four is therefore described relative to Earth's historical frame.\n",
+    "tier": 2
+  },
+  "cac:HER-002": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "CRE-004",
+        "dependency_type": "exegetical"
+      },
+      {
+        "claim_id": "HER-001",
+        "dependency_type": "exegetical"
+      }
+    ],
+    "epistemic_status": "conjectured",
+    "id": "HER-002",
+    "name": "Day Four establishes covenantal function, not astrophysical chronology",
+    "notes": "Competing readings must be stated and priced (research-practices.md #4): framework, analogical-day, and functional-ontology (Walton) readings each handle the same data. Note that the functional reading is ALSO used by interpreters who reject CRE-001 - borrowing its machinery while rejecting its usual conclusion needs explicit argument.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "A functional-appointment reading is what allows Day Four to carry cosmological actualization without committing to a formation narrative. If the text will not bear it, CRE-004 needs a different exegetical support.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "CAC-v0.1",
+        "section": "2 (Axiom 4)"
+      }
+    ],
+    "statement": "The Day Four account states the appointment of the luminaries to their functions (signs, seasons, days, years) rather than describing their physical formation history.\n",
+    "tier": 2
+  },
+  "cac:HER-003": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "CRE-001",
+        "dependency_type": "exegetical"
+      }
+    ],
+    "epistemic_status": "conjectured",
+    "id": "HER-003",
+    "name": "Creation Week is a sequential historical interval",
+    "notes": "Held in the belt deliberately. CRE-001 (Genesis is history) does not by itself settle WHICH historical reading is correct; treating this claim as though it inherited the core's immunity is the belt-promotion failure METHODOLOGY.md names.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "Without a sequential interval, \"discrete actualization during Creation Week\" loses its temporal definiteness and CRE-002 becomes hard to distinguish from an atemporal dependence claim.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "CAC-v0.1",
+        "section": "1; 2"
+      }
+    ],
+    "statement": "The days of Genesis 1 denote a sequential historical interval within which the discrete actualization occurred, rather than a literary arrangement of topically grouped material.\n",
+    "tier": 2
+  },
+  "cac:OPN-001": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "PHY-001",
+        "dependency_type": "formal"
+      },
+      {
+        "claim_id": "CRE-002",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "open",
+    "id": "OPN-001",
+    "name": "Mathematical postulates for discrete cosmological actualization",
+    "notes": "ROADMAP item 1. Gating, but NOT critical path - see OPN-007.\n",
+    "proof_status": "open",
+    "risk_if_false": "Without postulates the programme cannot compute, and every belt claim below remains prose. This gates ROADMAP items 2, 3 and 4.\n",
+    "role": "open",
+    "statement": "No postulate set has been given for what discrete actualization IS mathematically - what is specified at the boundary, over what manifold, and how the specification connects to the subsequent evolution governed by CRE-005.\n",
+    "tier": 2
+  },
+  "cac:OPN-002": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "PHY-001",
+        "dependency_type": "formal"
+      },
+      {
+        "claim_id": "OPN-001",
+        "dependency_type": "formal"
+      }
+    ],
+    "epistemic_status": "open",
+    "id": "OPN-002",
+    "name": "Model of rapid metric actualization during Day Four",
+    "notes": "ROADMAP item 3. Any candidate must be consistent with CRE-005 holding immediately afterward.\n",
+    "proof_status": "open",
+    "risk_if_false": "PHY-001 is the load-bearing physical hypothesis of the programme; without a model it remains an assertion that something happened.\n",
+    "role": "open",
+    "statement": "Whether the Day Four event is representable as rapid metric expansion, as an alternative mechanism, or as a process presently unknown, is left open by the position paper (section 4).\n",
+    "tier": 2
+  },
+  "cac:OPN-003": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "PHY-003",
+        "dependency_type": "formal"
+      },
+      {
+        "claim_id": "OPN-001",
+        "dependency_type": "formal"
+      }
+    ],
+    "epistemic_status": "open",
+    "id": "OPN-003",
+    "name": "Field equations compatible with general relativity",
+    "notes": "ROADMAP item 2.\n",
+    "proof_status": "open",
+    "risk_if_false": "Without this the programme cannot connect the actualized initial configuration to any present-epoch observation quantitatively.\n",
+    "role": "open",
+    "statement": "What formulation of gravitational dynamics holds across the actualization boundary, and in what sense general relativity is retained, suspended, or recovered as a limit.\n",
+    "tier": 2
+  },
+  "cac:OPN-004": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "PHY-002",
+        "dependency_type": "formal"
+      },
+      {
+        "claim_id": "OPN-002",
+        "dependency_type": "formal"
+      }
+    ],
+    "epistemic_status": "open",
+    "id": "OPN-004",
+    "name": "Quantitative model of cosmological redshift",
+    "notes": "ROADMAP item 4. Must also address the (1+z) light-curve time dilation of OPN-010.\n",
+    "proof_status": "open",
+    "risk_if_false": "Redshift is the primary observable through which cosmic history is read. ACC-002 and ACC-003 have no mechanism until this exists.\n",
+    "role": "open",
+    "statement": "A quantitative account of the distance-redshift relation under created geometry plus subsequent evolution, reproducing the observed relation across the measured range.\n",
+    "tier": 2
+  },
+  "cac:OPN-005": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "PHY-004",
+        "dependency_type": "formal"
+      },
+      {
+        "claim_id": "OPN-001",
+        "dependency_type": "formal"
+      }
+    ],
+    "epistemic_status": "open",
+    "id": "OPN-005",
+    "name": "CMB implications and the acoustic peak structure",
+    "notes": "ROADMAP item 5 area. The peaks encode a PROCESS rather than a configuration, which couples this problem tightly to OPN-010 and to CRE-007.\n",
+    "proof_status": "open",
+    "risk_if_false": "The peaks are the rival's strongest quantitative ground. Silence here is the single largest gap between CAC and a competitive cosmological model.\n",
+    "role": "open",
+    "statement": "Whether the blackbody spectrum, isotropy, and acoustic peak structure of the CMB admit an account under actualized initial conditions plus subsequent ordinary law.\n",
+    "tier": 2
+  },
+  "cac:OPN-006": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "PHY-003",
+        "dependency_type": "formal"
+      },
+      {
+        "claim_id": "CRE-006",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "open",
+    "id": "OPN-006",
+    "name": "Large-scale structure formation",
+    "notes": "This is the degeneration watch-point named in the appraisal log.\n",
+    "proof_status": "open",
+    "risk_if_false": "If structure must be specified rather than grown, the maturity principle absorbs an increasing share of the explanatory work and the programme's content declines toward 'it was made that way', which forbids nothing.\n",
+    "role": "open",
+    "statement": "Whether observed large-scale structure - the filamentary web, the correlation function, cluster abundance evolution - follows from an actualized initial configuration under ordinary gravitational law.\n",
+    "tier": 2
+  },
+  "cac:OPN-007": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "OPN-004",
+        "dependency_type": "empirical"
+      },
+      {
+        "claim_id": "OPN-009",
+        "dependency_type": "empirical"
+      },
+      {
+        "claim_id": "OPN-010",
+        "dependency_type": "empirical"
+      }
+    ],
+    "epistemic_status": "open",
+    "id": "OPN-007",
+    "name": "Observational discriminators distinguishing CAC from LCDM",
+    "notes": "ROADMAP item 6, THE CRITICAL PATH. Everything else can succeed and leave the programme exactly where it is.\n",
+    "proof_status": "open",
+    "risk_if_false": "This is the whole question. Until one exists the programme is unappraisable in Lakatos's sense and the appraisal verdict cannot move off UNAPPRAISED, however much belt machinery accumulates.\n",
+    "role": "open",
+    "statement": "At least one observation that CAC forbids and LCDM permits, or that CAC permits and LCDM forbids, stated with its evaluation protocol in advance.\n",
+    "tier": 2
+  },
+  "cac:OPN-008": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "EXT-001",
+        "dependency_type": "interpretive"
+      },
+      {
+        "claim_id": "EXT-003",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "CRE-002",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "id": "OPN-008",
+    "name": "Consistency with TRT's belt-level cosmology (ADCE) - RESOLVED",
+    "notes": "Opened at stand-up by reading ADCE directly rather than the position paper's section 7 summary. Closed the same day on TRT's own registered refutation rather than on a compromise between the programmes. COST CARRIED, not dropped: underdetermination means the core does not entail discreteness either, so section 7's \"naturally derives from\" is wrong and becomes \"adopts the ontology of\" in v0.2. Produced two results: EXT-003 (the free parameter) and EXT-004 (the disambiguation obligation, which constrains OPN-010). SHARPENED 2026-08-04 on JD's observation that ADCE's structure could itself have originated functionally mature. \"Divergent belts\" was too strong: it was right about the free parameter and wrong about the consequence. Act and rate answer different questions - initial condition versus growth law - and on ADCE's rate-shaped laws they compose into a joint position neither belt stated (EXT-005). The divergence that survives is narrower and stock-shaped, at OPN-012. WHAT THE SHARPENING DOES NOT CHANGE: compatibility is PERMISSION, NOT DERIVATION. The underdetermination argument that establishes it is the same one that killed section 7's \"naturally derives from\", and keeping only the favourable half would be the conventionalist twist in CAC's own favour. Nor are the cores equally warranted - TRT claims immunity by necessity (the denial of L3 is self-refuting), CAC by methodological decision, and CAC cannot inherit TRT's warrant by adopting its ontology.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "If TRT's core did fix a temporal profile for A, the disposition reopens and one of the two belts is inconsistent with the shared ontology rather than an alternative development of it. EXT-003 is the load-bearing premise; it rests on a refutation TRT registered against its own hypothesis, which is strong evidence but is a single source.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "CAC-v0.1",
+        "section": "7 (programme note)"
+      }
+    ],
+    "statement": "RESOLVED 2026-08-03 (PI-1 O2a), SHARPENED 2026-08-04. Disposition: COMPATIBLE CORES, COMPOSABLE BELTS. The two hard cores share no proposition on which they could disagree - TRT's constrains the form and status of the actual (the central identity, the three primitives, the four-tier engine) and fixes no content, occasion or duration for any particular actualization; CAC's makes historical and content claims about one actualization event. Every CAC commitment is one TRT's core leaves open, and no TRT commitment is one CAC denies. The belts differ on the temporal profile of actualizing action, a parameter TRT's core genuinely leaves free (EXT-003), and TRT's own registry says so: \"The TRT hard core is untouched either way.\" The 2026-08-04 sharpening: on ADCE's rate-shaped bridge laws the belts do not merely coexist, they COMPOSE - a mature initial stock is invisible to a scale-free growth law (EXT-005). Neither belt is positioned to supersede the other - ADCE's severe test failed across the natural bridge-law grid in every cell, and CAC has zero predictions.\n",
+    "tier": 2
+  },
+  "cac:OPN-009": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "CRE-004",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "HER-001",
+        "dependency_type": "exegetical"
+      },
+      {
+        "claim_id": "PHY-001",
+        "dependency_type": "formal"
+      }
+    ],
+    "epistemic_status": "open",
+    "id": "OPN-009",
+    "name": "Light travel time from cosmological distances",
+    "notes": "NOT named in the position paper; added at stand-up. VSOK objective O1, KR1.1. Existing young-cosmos treatments (relativistic time-dilation cosmologies, alternative synchrony conventions, in-transit creation) should be surveyed and priced rather than reinvented.\n",
+    "proof_status": "open",
+    "risk_if_false": "This is the first objection any competent reader raises. A programme that cannot state its position is not yet in the conversation.\n",
+    "role": "open",
+    "statement": "Under CRE-004, what accounts for light presently arriving from sources at cosmological distance. Axiom 4's Earth-frame reading and section 4's rapid actualization gesture at an answer; neither supplies one.\n",
+    "tier": 2
+  },
+  "cac:OPN-010": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "CRE-007",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "OPN-009",
+        "dependency_type": "empirical"
+      },
+      {
+        "claim_id": "EXT-004",
+        "dependency_type": "interpretive"
+      }
+    ],
+    "epistemic_status": "open",
+    "id": "OPN-010",
+    "name": "Processes observed in transit",
+    "notes": "NOT named in the position paper; added at stand-up. Flagged in the ROADMAP as the most promising place to look for OPN-007, on the reasoning that maximum exposure and maximum discriminating power are the same property. Since the OPN-008 disposition (2026-08-03) the option space is narrower and better defined: EXT-004 forbids leaving the recorded process's status undeclared, and each of the two available declarations carries a stated bill.\n",
+    "proof_status": "open",
+    "risk_if_false": "This is the sharpest form of the omphalos objection and bears directly on CRE-007's claim that operational completeness does not entail deception. If unanswerable, CRE-007 fails and the theological warrant is undercut by the programme's own doctrine of God.\n",
+    "role": "open",
+    "statement": "Distant observations record not merely arrived light but PROCESSES WITH INTERNAL DURATION: Type Ia supernova light curves time-dilated as (1+z), the SN 1987A ring light-echo geometry, quasar variability, binary pulsar spin-down. A created-in-transit account must explain the observed internal consistency of processes apparently unfolding at distance, not only the arrival of the light. Per EXT-004 the account must additionally DECLARE, per class of record, whether the recorded process is actual in TRT's sense.\n",
+    "tier": 2
+  },
+  "cac:OPN-011": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "EPI-001",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "EPI-002",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "CRE-006",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "open",
+    "id": "OPN-011",
+    "name": "CAC has no likelihood function",
+    "notes": "Registered 2026-08-03 when JD's Origins Framework stated the apparent-age argument in explicitly Bayesian terms. Holding the argument to its own standard is what surfaced the gap - the framework names the factor standard practice gets wrong and, in doing so, names exactly the factor CAC has not supplied. This now SUPERSEDES OPN-010 as the sharpest open problem. OPN-010 asked the programme to state a position on processes in transit; the Origins Framework states one (see OPN-010's own notes). What remains is not a position but a FUNCTION, and it is the same function OPN-007 needs. Where to start: EPI-002's constructive limb, since ordinary law acting on a specified initial state has computable consequences and is the one place the likelihood is not hostage to the creation act itself. TWO CANDIDATE ROUTES REGISTERED 2026-08-04, both from the Origins Framework v0.2 pass. (1) OPN-012 - the 4-volume stock dependence of everpresent Lambda, the first thing the programme has produced that is shaped like a likelihood rather than like a reply to an objection. Confidence LOW and the literature check is not done. (2) THE DIRECTIONAL-RESIDUAL REFORMULATION of Origins Framework point 7. The anomaly list as stated is an argument from the existence of surprises, which does not run without the likelihood this claim says is missing - and which any progressing programme would survive, since open problems are what a live research programme feeds on. The form that could run is the claim that the residuals are DIRECTIONALLY BIASED: that observed systems are systematically MORE mature, ordered or intact than gradualist expectation, never systematically less. That version forbids something and is the reason point 7 is stated in the framework but deliberately NOT registered as ten accommodations - see origins-framework.md. PRD-001 DOES NOT ANSWER THIS CLAIM, and the distinction matters more than the count. The predictive thesis forbids a pattern in how a rival's models evolve; a likelihood function states what a discretely actualized cosmos should look like. The ledger now reads one prediction and zero novel-fact predictions, and OPN-011 is what stands between those two numbers.\n",
+    "proof_status": "open",
+    "risk_if_false": "Without a likelihood the programme forbids nothing: any observation is absorbable by \"your priors generated that inference.\" That is unfalsifiability in its strongest form and is the direct cause of the progressiveness ledger reading zero. OPN-007 (a discriminator) is unreachable until this is supplied.\n",
+    "role": "open",
+    "statement": "The programme has not specified P(E | H_CAC): what a discretely actualized cosmos should be expected to look like, in what respects, with what distribution. EPI-001 correctly identifies that the prior is doing the work in standard age determinations, but a prior shift cannot be computed without a likelihood on the other side. Supplying one is the precondition of every observational claim the programme might make.\n",
+    "tier": 2
+  },
+  "cac:OPN-012": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "OPN-011",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "EXT-005",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "EXT-004",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "conjectured",
+    "external_citations": [
+      "Sorkin, R.D. (1997) - Lambda conjugate to 4-volume, Poisson fluctuation delta-N ~ sqrt(N)",
+      "Ahmed, Dodelson, Greene and Sorkin (2004) - everpresent Lambda phenomenology",
+      "Zwane, Afshordi and Sorkin (2018) - cosmological fits; Das, Nasiri and Yazdi (2023) - implementation-dependence and typicality concerns",
+      "triadic-reality-theory 2-theory/04-cosmology/adce.md v3.2.1 section 11 (the mean-growth versus fluctuation rivalry)"
+    ],
+    "id": "OPN-012",
+    "name": "The 4-volume stock dependence of everpresent Lambda - first computable discriminator lead",
+    "notes": "CONFIDENCE LOW, and the literature check has NOT been done. Registering it as a lead rather than a result. Before any development: read whether the causal-set literature already treats a non-accumulated stock, since the fluctuation phenomenology may presuppose the birth process in a way that settles limb (b) immediately. WHY IT MATTERS DESPITE THE LOW CONFIDENCE. This is the first thing the programme has produced that is shaped like P(E | H_CAC) rather than like a reply to an objection. Limb (a) is CAC eliminating one of its own belt options on a calculation, which is internal progress but forbids no observation. Limb (b) would forbid an observation if it survives, and is therefore the live one. Arose 2026-08-03 from JD's observation that ADCE's structure could itself have originated functionally mature. That move is correct on the rate-shaped laws (EXT-005); this claim registers the one place it is not free.\n",
+    "proof_status": "open",
+    "risk_if_false": "Limb (a) is arithmetic and is unlikely to be wrong in direction, though the exponent depends on how V_4 is defined for a non-traversed history - which is precisely the question CAC has not answered. Limb (b) may already be closed in the causal-set literature, in which case the lead dies and OPN-011 loses its only computable route found so far.\n",
+    "role": "open",
+    "statement": "Causal-set kinematics supplies one quantity that depends on the actualized STOCK rather than on its growth rate: the fluctuation-driven cosmological constant Lambda ~ +/- hbar / sqrt(V_4) (Sorkin 1997; Ahmed, Dodelson, Greene and Sorkin 2004), which ADCE registers as its declared rival. Two questions follow for CAC, and both are computable rather than hermeneutic. (a) MAGNITUDE. With V_4 ~ (ct)^4, Lambda scales as t^(-2). Substituting a realized 4-volume of order 10^4 yr for one of order 10^10 yr raises Lambda by roughly thirteen orders of magnitude against the observed value. If CAC adopts causal-set kinematics at all, it must actualize V_4 itself mature, not merely its contents - EXT-004 branch two in its most committing form. (b) SPECTRUM. The fluctuation delta-N ~ sqrt(N) is a statistic OF A BIRTH PROCESS. A stock produced in a single act does not obviously carry the same fluctuation spectrum as one grown over 10^10 yr. If that difference survives being made precise, act-versus-accumulation has an observational signature in Lambda-fluctuation phenomenology.\n",
+    "tier": 2
+  },
+  "cac:PHY-001": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "CRE-004",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "CRE-006",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "conjectured",
+    "id": "PHY-001",
+    "name": "Rapid actualization of cosmic spacetime into functionally mature extent",
+    "notes": "Mechanism is OPN-001 and OPN-002. Stated here as a hypothesis, not a result.",
+    "proof_status": "prose_only",
+    "risk_if_false": "This is the load-bearing physical hypothesis of the whole programme. If no mechanism can be given that is consistent with CRE-005 (stable law thereafter), the programme has a boundary condition and no physics.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "CAC-v0.1",
+        "section": "4"
+      }
+    ],
+    "statement": "The Day Four event involved a rapid actualization of cosmic spacetime into functionally mature extent. Whether this occurred through rapid metric expansion, another mechanism, or a process presently unknown is not fixed by the claim.\n",
+    "tier": 2
+  },
+  "cac:PHY-002": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "PHY-001",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "conjectured",
+    "id": "PHY-002",
+    "name": "Observed redshift reflects created geometry plus subsequent evolution",
+    "notes": "Quantitative form is OPN-004. Any such model must reproduce the observed distance-redshift relation across the full measured range, not merely permit a nonstandard interpretation of it.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "Redshift is the primary observable through which cosmic history is reconstructed. If the created-geometry component cannot be given a quantitative form, ACC-002 and ACC-003 have no mechanism behind them.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "CAC-v0.1",
+        "section": "5 (Cosmological Redshift)"
+      }
+    ],
+    "statement": "Much of the observable metric structure may have been established during Day Four actualization, so present redshift reflects the created geometry of spacetime together with subsequent cosmic evolution rather than expansion history alone.\n",
+    "tier": 2
+  },
+  "cac:PHY-003": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "CRE-005",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "PHY-001",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "open",
+    "id": "PHY-003",
+    "name": "Gravitational dynamics following discrete actualization",
+    "notes": "Realized by OPN-003.",
+    "proof_status": "open",
+    "risk_if_false": "If no GR-compatible formulation exists across the actualization boundary, CRE-005 does not connect the created state to present observation and the programme cannot compute anything.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "CAC-v0.1",
+        "section": "Future Research Agenda (2)"
+      }
+    ],
+    "statement": "Gravitational structure evolves under ordinary law from the actualized initial configuration, with field equations compatible with general relativity where applicable.\n",
+    "tier": 2
+  },
+  "cac:PHY-004": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "PHY-001",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "CRE-005",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "open",
+    "id": "PHY-004",
+    "name": "Cosmic microwave background under discrete actualization",
+    "notes": "Realized by OPN-005. This is where \"created geometry\" is most expensive: the peaks encode a process, not a configuration, which links it tightly to OPN-010.\n",
+    "proof_status": "open",
+    "risk_if_false": "The acoustic peak structure is a quantitative fit to a specific pre-recombination plasma history with several independent parameters. An account that cannot recover it is not competitive with the rival on the rival's strongest ground.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "CAC-v0.1",
+        "section": "9"
+      }
+    ],
+    "statement": "The CMB - its blackbody spectrum, its dipole-subtracted isotropy, and its acoustic peak structure - admits an account under actualized initial conditions plus subsequent law.\n",
+    "tier": 2
+  },
+  "cac:PRD-001": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "CRE-005",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "EPI-002",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "CRE-002",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "conjectured",
+    "falsifies": "Evaluated over three successive major data releases of Planck / DESI / Euclid class against a baseline recorded before evaluation begins: PRD-001 is REFUTED if at least three of the four HEBI components move in the simplification direction (H1, H2, H3 decreasing; H4 converging) while O1 improves over the same interval. It is CORROBORATED if at least three of four move in the burden-increasing direction while O1 improves. The test is VOID - explicitly not confirmed - if O1 fails to improve, since the claim is about a divergence and a stalled operational limb removes the contrast; this clause exists so that stagnation in the rival programme can never be counted as CAC's success. Any other outcome is indeterminate for that interval, and intervals accumulate rather than resetting.\n",
+    "id": "PRD-001",
+    "name": "Historical complexity asymmetry",
+    "notes": "THE VECTOR IS NOT AGGREGATED, DELIBERATELY. A composite index with four inputs and no weights is LESS falsifiable than a single scalar, because any mixed outcome reads as confirmation to whoever already holds the thesis. Parameter count alone was rejected for the opposite reason (Goodhart: a framework can grow more elaborate without adding free parameters, or shed one while its architecture thickens). The resolution is a vector with per-component directions fixed in advance and a majority decision rule. ONE COMPONENT CURRENTLY POINTS AGAINST THE THESIS, recorded here rather than discovered later: H4 has arguably moved the wrong way for CAC across Planck 2013 -> 2015 -> 2018, since central values for age, H0 and Omega_m tightened substantially. The Hubble tension is a discrepancy BETWEEN METHODS, which is not the same measurement as drift in a single reconstruction across releases. If H4 keeps converging the claim loses one of four components immediately. BASELINE OWED. No trajectory is measurable without a t_0. Fixing the counting conventions for H1-H3 and recording current values is the first task under this claim; until then PRD-001 is a stated prediction with an unexecuted protocol. WHAT KIND OF PREDICTION THIS IS. A programme-level appraisal claim about the trajectory of a rival's model development - a legitimate Lakatosian object, falsifiable under the rule above. It is NOT a novel-fact prediction about nature: it forbids a pattern in how models evolve, not an observation of the world. OPN-011 remains open and this claim does not answer it. The ledger now reads one prediction; it should not be read as one novel-fact prediction. METHODOLOGICAL RECIPROCITY. CAC is evaluated by the same standard. Should it require an indefinitely expanding body of auxiliary hypotheses without corresponding predictive success, it is degenerative in the same sense. Mechanized advisory at 0-program-methods/ops/reciprocity_check.py rather than left as prose.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "Refutation would remove the programme's only prediction and return the ledger to zero novel content, with the additional cost that the refuting pattern - historical models simplifying and converging as precision improves - is positive evidence FOR continuous natural history rather than merely absence of evidence for CAC.\n",
+    "role": "prediction",
+    "source_documents": [
+      {
+        "doc": "predictive-thesis",
+        "section": "whole document"
+      }
+    ],
+    "statement": "As observational precision increases, OPERATIONAL models of the present universe will continue to converge toward greater predictive accuracy, while HISTORICAL models that assume uninterrupted natural development will exhibit increasing historical explanatory burden. The prediction is the ASYMMETRY between the two limbs, not complexity growth as such: mature programmes generically accumulate structure under increasing precision (the Standard Model carries ~19 free parameters and has no historical boundary conditions to be wrong about), so complexity alone discriminates nothing. On the generic account both limbs complexify together; on CAC they separate. Burden is measured by the Historical Explanatory Burden Index (HEBI), a VECTOR of four independently reported components - H1 inferred cosmological components, H2 adjustable parameters in leading historical models, H3 competing extensions surviving to a subsequent data release, H4 stability of age and expansion-history reconstructions across releases - against operational control O1 (measurement precision, predictive residuals, reproducibility, independent agreement).\n",
+    "tier": 3
+  },
+  "cac:PRD-002": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "CRE-002",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "CRE-003",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "PRD-001",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "conjectured",
+    "falsifies": "REFUTED if, across three successive major data releases, the state-side parameter count falls or is absorbed into dynamics while the model's fit is maintained or improved - concretely, if the inflationary programme (or a successor) succeeds in deriving the observed primordial conditions from generic initial data, including a resolution of the measure problem and an account of the low-entropy past, such that the primordial spectrum ceases to be an independently specified input. CORROBORATED if the state side grows: additional primordial-spectrum structure (running, running-of-running, features), isocurvature components, or non-Gaussianity parameters entering the headline analyses as required rather than constrained away, while the dynamical sector does not absorb them. VOID, not confirmed, for any interval in which observational precision on the primordial sector does not improve - the claim is about where information sits under IMPROVING measurement, and a stalled measurement yields no verdict.\n",
+    "id": "PRD-002",
+    "name": "Initial-condition burden",
+    "notes": "DEMOTED FROM ITS ORIGINAL FORM. Drafted as \"the specification prediction\" - that origins research would require progressively greater intelligent specification supplied by investigators. That version is confirmed by construction (every model begins with investigator specification), has no contrast class (specification grows in every maturing experimental field, plausibly fastest in the operational limb), and its falsifier was unsatisfiable. The rationale is kept at 2-theory/05-specification/specification-and-actualization.md as BELT material; only this structural claim is registered. ONE CLAIM, NOT TWO. A further \"information localization prediction\" was proposed - the proportion of explanatory information found in boundary conditions rather than evolution equations. That is this claim in information-theoretic register, not a separate one, and registering both would put the ledger at 3 predictions against 2 claims of content. The information-theoretic formulation is adopted HERE as the metric. THE TREND MAY CURRENTLY POINT AGAINST THIS CLAIM, recorded now rather than discovered later, on the same discipline as PRD-001's H4. Planck constrained the running of the spectral index and primordial non-Gaussianity to values consistent with the simplest single-field inflationary initial conditions. That is the state side NOT growing, and it is what corroboration for the rival looks like. The claim is registered anyway, because a prediction that could not already be losing would not be worth registering. WHAT MAKES IT DIFFERENT FROM PRD-001. PRD-001 is a programme-level appraisal claim about how a rival's models evolve. This one is about where information sits inside the models, which is a structural property of the theory rather than of the community building it - closer to a claim about nature, though still not a direct observational prediction. The programme still owes one of those; OPN-011 remains open. BASELINE OWED, as with PRD-001: the state-side and law-side parameter inventories must be fixed by convention and recorded before any interval can be scored.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "Refutation would be a direct positive result for the rival: it is exactly the outcome the inflationary programme was constructed to produce, and it would show explanatory information migrating out of the state and into the laws, which is the opposite of what a specified-then-actualized cosmos should look like. Unlike PRD-001, whose refutation merely returns the ledger to zero, refutation here is evidence AGAINST the hard core's account of where information originates.\n",
+    "role": "prediction",
+    "source_documents": [
+      {
+        "doc": "specification-and-actualization",
+        "section": "What survives as a prediction"
+      }
+    ],
+    "statement": "As cosmological models increase in observational precision, explanatory burden for historical origins will NOT migrate entirely into dynamical evolution. Successful models will continue to depend on increasingly specific initial conditions and boundary assumptions. The rival prediction is explicit and opposite: the inflationary programme holds that increasingly complete dynamical models should REDUCE dependence on finely specified initial conditions, deriving flatness and homogeneity from generic initial data. Stated information-theoretically, which is how it is measured: of the total information required to specify the observed universe, the proportion residing in the STATE (primordial spectrum shape, isocurvature content, primordial non-Gaussianity, boundary assumptions) will not decline relative to the proportion residing in the LAWS (dynamical content, evolution equations, the parameters of the matter-energy sector). Standard cosmology's programmatic hope is that information migrates into the laws. CAC expects it to remain, or grow, in the state.\n",
+    "tier": 3
+  },
+  "fcd:ACC-001": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "decisions": [
       "D10"
     ],
@@ -37,7 +1258,11 @@
     "statement": "The thermodynamically special initial state of the universe is asserted directly as a boundary datum: Sigma_C satisfies the creation-boundary Weyl condition (DEF-003), fixed by R rather than produced dynamically. What the rival must explain as an exponentially improbable dynamical accident, FCD specifies as a feature of the admissible initial data. This is the programme's WORKED INSTANCE of the relocation pattern.\n",
     "tier": 2
   },
-  "ACC-002": {
+  "fcd:ACC-002": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "depends_on": [
       {
         "claim_id": "PHY-001",
@@ -64,7 +1289,11 @@
     "statement": "Flat galactic rotation curves are accounted for by the gravitational effect of the created collisionless component present in B_C, with subsequent orbital dynamics evolving under ordinary law.\n",
     "tier": 2
   },
-  "ACC-003": {
+  "fcd:ACC-003": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "depends_on": [
       {
         "claim_id": "PHY-001",
@@ -95,7 +1324,11 @@
     "statement": "In merging cluster systems the lensing-mass centroid leads the shocked X-ray gas because the created component is collisionless and passes through while the baryonic gas shocks and lags. The offset is decomposed as B (the collisionless component in the initial data) plus D (the merger dynamics, which are ordinary post-deployment physics).\n",
     "tier": 2
   },
-  "ACC-004": {
+  "fcd:ACC-004": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "depends_on": [
       {
         "claim_id": "PHY-002",
@@ -122,7 +1355,11 @@
     "statement": "The observed accelerating expansion is accounted for by a scalar field relaxing from creation-fixed initial conditions, which removes the need to tune a bare cosmological constant to ~120 orders of magnitude below its natural scale: the present effective Lambda is where the relaxation has got to, not a fundamental parameter.\n",
     "tier": 2
   },
-  "AXM-001": {
+  "fcd:AXM-001": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "decisions": [
       "D7"
     ],
@@ -142,7 +1379,11 @@
     "statement": "The physical universe is contingent and grounded in a non-contingent source that is necessarily and ontologically logical, informational and actionable \u2014 the triadic co-primitives. Assumed here; argued in the LRT and TRT development lines, with the negative case against the naturalist alternative in NAAN.\n",
     "tier": 1
   },
-  "AXM-002": {
+  "fcd:AXM-002": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "epistemic_status": "argued",
     "id": "AXM-002",
     "name": "Historicity of the creation narrative",
@@ -159,7 +1400,11 @@
     "statement": "Genesis records genuine historical events. \"Stretching out the heavens\" (Isa 40:22; 42:5; 44:24; 45:12; Zech 12:1, ESV) denotes an actual creative act described theologically rather than technically.\n",
     "tier": 1
   },
-  "AXM-003": {
+  "fcd:AXM-003": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "depends_on": [
       {
         "claim_id": "AXM-002",
@@ -187,7 +1432,11 @@
     "statement": "Divine creative action characteristically produces immediately operational systems. Maturity claims are SCOPED: the earth-facing sector is initialized mature; the deep cosmos receives seed initialization with genuine subsequent dynamics. The scope is set by A2's revealed function, not by explanatory convenience.\n",
     "tier": 1
   },
-  "AXM-004": {
+  "fcd:AXM-004": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "decisions": [
       "D15"
     ],
@@ -213,7 +1462,11 @@
     "statement": "Post-deployment, creation behaves lawfully. Operational science accurately describes repeatable present processes; no post-deployment suspension, alteration or tuning of physical law is invoked.\n",
     "tier": 1
   },
-  "DEF-001": {
+  "fcd:DEF-001": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "depends_on": [
       {
         "claim_id": "AXM-003",
@@ -240,7 +1493,11 @@
     "statement": "The deployment state is the Cauchy data B_C = (Sigma_C, h_ij, K_ij, Psi, Pi_Psi) on a spacelike creation hypersurface Sigma_C, where h_ij is the induced 3-metric, K_ij the extrinsic curvature, and (Psi, Pi_Psi) the matter fields and their conjugate momenta, SUBJECT TO the Hamiltonian and momentum constraints of general relativity. Sigma_C replaces, rather than evolves from, the classical singularity and the quantum-cosmology boundary; there is no pre-Sigma_C physics within the model.\n",
     "tier": 2
   },
-  "DEF-002": {
+  "fcd:DEF-002": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "depends_on": [
       {
         "claim_id": "DEF-001",
@@ -267,7 +1524,11 @@
     "statement": "The admissibility set A_C(R) is the set of deployment states jointly satisfying (i) the functional requirements R, (ii) the gravitational constraint equations, (iii) constitutive compatibility with known microphysics or explicitly declared new degrees of freedom, and (iv) observational coherence with the present data set O. FCD IS FALSIFIED, for a declared R, if A_C(R) is empty.\n",
     "tier": 2
   },
-  "DEF-003": {
+  "fcd:DEF-003": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "decisions": [
       "D10"
     ],
@@ -302,7 +1563,10 @@
     "statement": "Sigma_C satisfies C_abcd ~ 0: Weyl curvature small relative to the Ricci curvature sourced by the created matter content. Gravitational entropy S_grav is defined MODEL-INTERNALLY by a declared functional drawn from the candidate class in the literature (Clifton-Ellis-Tavakol type proposals). Under any member of the class that vanishes with Weyl curvature, the deployment state is a low-gravitational-entropy state.\n",
     "tier": 2
   },
-  "EXT-001": {
+  "fcd:EXT-001": {
+    "applies_to": [
+      "fcd"
+    ],
     "decisions": [
       "D10"
     ],
@@ -327,7 +1591,10 @@
     "statement": "Penrose estimates the phase-space volume of an initial state compatible with our universe's thermodynamic history at one part in 10^(10^123), computed against the Liouville measure with the Bekenstein-Hawking entropy bounding the accessible volume. Penrose treats the condition as a boundary hypothesis REQUIRING EXPLANATION (the Weyl curvature hypothesis) and proposes conformal cyclic cosmology to supply it.\n",
     "tier": 2
   },
-  "EXT-002": {
+  "fcd:EXT-002": {
+    "applies_to": [
+      "fcd"
+    ],
     "epistemic_status": "established",
     "external_citations": [
       "Clowe, D. et al. (2006) 'A direct empirical proof of the existence of dark matter'. UNVERIFIED - retrieve primary"
@@ -347,7 +1614,10 @@
     "statement": "In merging cluster systems of the 1E 0657-558 class, the weak-lensing mass centroid is offset from the X-ray-emitting baryonic gas, which is shocked and lags behind. The observation is standardly read as direct evidence for a collisionless massive component distinct from the baryons.\n",
     "tier": 2
   },
-  "EXT-003": {
+  "fcd:EXT-003": {
+    "applies_to": [
+      "fcd"
+    ],
     "decisions": [
       "D13"
     ],
@@ -370,7 +1640,10 @@
     "statement": "The observed acoustic peak structure and E-mode polarization of the microwave background are generated by photon-baryon plasma dynamics through the epoch of last scattering, with the polarization pattern phase-correlated with the temperature anisotropies in a manner characteristic of causal evolution rather than of an imposed pattern.\n",
     "tier": 2
   },
-  "EXT-004": {
+  "fcd:EXT-004": {
+    "applies_to": [
+      "fcd"
+    ],
     "decisions": [
       "D10"
     ],
@@ -393,7 +1666,11 @@
     "statement": "A class of proposals in the literature defines a gravitational entropy functional built from the Weyl and Ricci curvature invariants, constructed so that the functional vanishes in conformally flat (Weyl-zero) configurations and grows with Weyl dominance. Clifton-Ellis-Tavakol type proposals are representative of the class.\n",
     "tier": 2
   },
-  "MTH-001": {
+  "fcd:MTH-001": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "decisions": [
       "D6",
       "D7"
@@ -420,7 +1697,11 @@
     "statement": "The investigative posture under which natural systems may be examined as engineered systems: deployment-architecture hypotheses are admissible, and are evaluated by the same gates, ledger and falsification conditions as any rival. MD is DERIVED from AXM-001 rather than stipulated \u2014 the logical member of the triad grounds intelligibility, the informational member grounds specification, the actionable member grounds actualization by intent as an admissible causal category. Methodological naturalism accepts the first two in practice and excludes the third by convention.\n",
     "tier": 0
   },
-  "MTH-002": {
+  "fcd:MTH-002": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "depends_on": [
       {
         "claim_id": "MTH-001",
@@ -443,7 +1724,11 @@
     "statement": "Evaluation proceeds through an ordered hierarchy, and failure at any gate halts advancement. G1 logical compatibility (R internally consistent); G2 constraint admissibility (some B_C satisfying R satisfies the GR constraints); G3 constitutive compatibility (matter content consistent with known microphysics or declared new degrees of freedom from a covariant action); G4 observational coherence (evolution from B_C reproduces the classified observables); G5 dynamical stability over the claimed operational history; G6 generative compression, K(R) << K(O).\n",
     "tier": 0
   },
-  "MTH-003": {
+  "fcd:MTH-003": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "depends_on": [
       {
         "claim_id": "MTH-002",
@@ -466,7 +1751,11 @@
     "statement": "Every target observable is classified IN ADVANCE as exactly one of (B) a boundary datum encoded in B_C, (D) a dynamical consequence of evolution from B_C, or an explicit decomposition into both with the decomposition stated. A measurement-operator column records how the observable is accessed empirically. UNCLASSIFIED OBSERVABLES MAY NOT BE CLAIMED AS SUPPORT, and no observable may migrate to the boundary column after the fact.\n",
     "tier": 0
   },
-  "MTH-004": {
+  "fcd:MTH-004": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "depends_on": [
       {
         "claim_id": "MTH-003",
@@ -489,7 +1778,11 @@
     "statement": "Distinguish STRONG NECESSITY (property p must exist at initialization for some requirement r_i in R to hold) from CONFIGURATIONAL COHERENCE (p is consistent with, and jointly compressible under, R). Only strong necessity licenses a maturity claim; coherence licenses admissibility only.\n",
     "tier": 0
   },
-  "MTH-005": {
+  "fcd:MTH-005": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "decisions": [
       "D11"
     ],
@@ -519,7 +1812,11 @@
     "statement": "The design-relevant claim is K(R) << K(O): the declared requirement set is radically shorter in description length than the observation set it organizes, where K is Kolmogorov complexity approximated in practice by minimum description length. Gates G1-G5 establish POSSIBILITY; G6 establishes NON-ARBITRARINESS, and G6 is therefore the load-bearing element of the design claim.\n",
     "tier": 2
   },
-  "MTH-006": {
+  "fcd:MTH-006": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "decisions": [
       "D9",
       "D10"
@@ -550,7 +1847,11 @@
     "statement": "The Occam-factor comparison between the naturalist package and R-motivated concentrated priors is bound by three guards. GUARD 1, symmetric accounting: the comparison runs at the same descriptive level on both sides, K(R + laws) against K(naturalist generative package + laws + tuned parameters), with neither side permitted to hide complexity in unexamined foundations. GUARD 2, prior independence: the concentrated prior is legitimate only because R is fixed by AXM-002 independently of the observation set, and no element of R may be reverse-engineered from an observable it is later credited with predicting. GUARD 3, measure problem: claims of \"small successful measure\" over THEORY space are radically underdetermined and must be stated conditionally or translated into description-length terms, while the phase-space Liouville measure within a fixed theory is comparatively well defined and admits conditional quantitative premises.\n",
     "tier": 0
   },
-  "MTH-007": {
+  "fcd:MTH-007": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "depends_on": [
       {
         "claim_id": "MTH-003",
@@ -578,7 +1879,11 @@
     "statement": "Early-massive-galaxy observations from JWST are frequently offered as support for mature creation. The ledger DECLINES the claim. \"Unexpectedly mature\" is defined relative to the rival's structure-formation timeline, and scoped functional necessity does not assign the deep cosmos strong-necessity maturity \u2014 the deep cosmos is seed-initialized under AXM-003. The example is retained precisely because the classification rules bind against the programme's own apparent interests.\n",
     "tier": 0
   },
-  "MTH-008": {
+  "fcd:MTH-008": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "depends_on": [
       {
         "claim_id": "MTH-004",
@@ -601,7 +1906,11 @@
     "statement": "Legibility, testability, record-keeping, and witness to observers may never be cited as functions grounding a strong-necessity claim. A property is not licensed as boundary data on the ground that it makes the created order intelligible, datable, auditable, or informative to an inquirer. Only functions the deployed SYSTEM performs \u2014 thermal, chemical, biological, gravitational, illuminative \u2014 may enter R.\n",
     "tier": 0
   },
-  "MTH-009": {
+  "fcd:MTH-009": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "decisions": [
       "D12",
       "D15"
@@ -632,7 +1941,11 @@
     "statement": "Heavy-element chemistry is isotope-blind. Chemical bonding, biological uptake, and geological differentiation are governed by electronic structure and are insensitive to neutron number at the mass-dependent-fractionation level and below the fractionation scale relevant here. It follows that NO chemical, biological, or geological function can fix an isotope RATIO or a cross-mineral COVARIANCE in principle. Any proposed function reaching only elemental abundance therefore fails the chronometric bar automatically and licenses at most a bulk inventory.\n",
     "tier": 2
   },
-  "MTH-010": {
+  "fcd:MTH-010": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "depends_on": [
       {
         "claim_id": "MTH-003",
@@ -659,7 +1972,11 @@
     "statement": "Formal development proceeds under a chartered multi-model protocol with four binding features. RULE 0: every session package physically includes the current ratified master draft and the full Decision Log, verbatim; \"work from the latest ratified version\" is unenforceable otherwise. CANDIDATE STATUS: every session output is labelled CANDIDATE and is not part of the programme until promoted. HUMAN RATIFICATION: every Decision Log change requires it, and no model holds ratification authority. PERMANENT ADVERSARIAL PRESSURE: a standing red-team role with veto language that returns an item to CANDIDATE and requires a point-by-point written response to lift.\n",
     "tier": 0
   },
-  "OPN-001": {
+  "fcd:OPN-001": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "decisions": [
       "D3"
     ],
@@ -689,7 +2006,11 @@
     "statement": "Where and how the mature earth-facing sector transitions to the seed-initialized deep cosmos has not been formally stated, nor has it been decided whether the boundary is an axiom, a scoped restriction, or an open problem in its own right (D3). The partition is invoked throughout the programme and defined nowhere.\n",
     "tier": 2
   },
-  "OPN-002": {
+  "fcd:OPN-002": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "decisions": [
       "D12",
       "D15"
@@ -733,7 +2054,11 @@
     "statement": "Radiometric chronometric structure inside the mature sector \u2014 accumulated STABLE daughters (Pb-206, Pb-207, Ar-40), isochron slopes across co-genetic minerals, and cross-system concordance among independent decay constants \u2014 is excess specification with no strong-necessity argument covering it. Stable daughters contribute nothing to the thermal function that licenses the parent inventory (PHY-005), and isochron methods are insensitive to initial daughter composition BY CONSTRUCTION, so reproducing an observed slope requires correlated ratios arranged across minerals with no functional role whatever.\n",
     "tier": 2
   },
-  "OPN-003": {
+  "fcd:OPN-003": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "decisions": [
       "D13",
       "D14"
@@ -769,7 +2094,11 @@
     "statement": "Transient signals from beyond the mature sector encode SPECIFIC EVENTS with internal duration and cross-channel consistency: SN 1987A arrived as a light curve plus a coincident neutrino burst from ~168,000 ly; gravitational-wave chirps encode long inspiral histories; multimessenger events of the GW170817 class encode the same history consistently across independent channels. Boundary-encoding such signals asserts events that never occurred, which is prohibited apparent history under MTH-003 and MTH-004, and no functional-observation requirement plausibly demands witnessing a particular stellar death. Every observed extra-sector transient is therefore EITHER a genuine post-deployment event, reinstating the light-travel problem at full strength for that signal, OR a counterexample to the in-transit sub-branch.\n",
     "tier": 2
   },
-  "OPN-004": {
+  "fcd:OPN-004": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "decisions": [
       "D4",
       "D9",
@@ -801,7 +2130,11 @@
     "statement": "G6 asserts K(R) << K(O) and no estimate of either side exists. The MDL worked estimate (paper \u00a78.5) is unwritten, so the programme's load-bearing design claim carries no number, and every \u00a78.1 parsimony argument is conditional on a quantity nobody has computed.\n",
     "tier": 2
   },
-  "OPN-005": {
+  "fcd:OPN-005": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "depends_on": [
       {
         "claim_id": "PHY-002",
@@ -825,7 +2158,11 @@
     "statement": "Paper \u00a79's P2 states that dark-energy evolution will be consistent with scalar relaxation from fixed initial conditions, and the specific w(z) family is TBD in \u00a75.3. Until the family is declared, P2 excludes nothing \u2014 any observed w(z) is consistent with SOME scalar field \u2014 and it cannot be registered as a prediction, since the schema requires a Popperian `falsifies` condition and none can be written.\n",
     "tier": 2
   },
-  "OPN-006": {
+  "fcd:OPN-006": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "depends_on": [
       {
         "claim_id": "DEF-002",
@@ -848,7 +2185,11 @@
     "statement": "Paper \u00a79's P4 asserts that A_C(R) is non-empty, to be demonstrated constructively for the declared toy models. Neither half is in place: no toy model has been constructed (\u00a710 T1 and T2 are stubs with no numerical approach or constraint-solver choice), and R ITSELF HAS NEVER BEEN WRITTEN DOWN as an enumerated set \u2014 Def. 3.3 requires it in advance of evaluation and the paper supplies one example plus no roster. Gate G2 is therefore unpassed, and G1 is unchecked.\n",
     "tier": 2
   },
-  "OPN-007": {
+  "fcd:OPN-007": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "decisions": [
       "D3"
     ],
@@ -875,7 +2216,11 @@
     "statement": "Paper \u00a79's P6 holds that a formalized sector boundary either predicts specific low-amplitude signatures \u2014 a preferred direction, particular multipole structure \u2014 or predicts their ABSENCE above a declared threshold. Neither branch has been derived, because the boundary formalism it must be derived from does not exist (OPN-001).\n",
     "tier": 2
   },
-  "OPN-008": {
+  "fcd:OPN-008": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "decisions": [
       "D8"
     ],
@@ -902,7 +2247,11 @@
     "statement": "D8 adopted P5 for INTELLIGENT life and left undeclared whether FCD also predicts the absence of NON-INTELLIGENT life \u2014 biosignatures \u2014 outside the mature sector. The two answers carry very different exposure, and the programme has stated neither.\n",
     "tier": 2
   },
-  "OPN-009": {
+  "fcd:OPN-009": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "decisions": [
       "D14"
     ],
@@ -929,7 +2278,11 @@
     "statement": "PHY-004 requires a mature-sector-to-deep-cosmos proper-time ratio of order 10^5 to 10^6, which requires near-critical potentials with Phi/c^2 approaching unity. Incoming deep-cosmos radiation during the high-dilation epoch then arrives TIME-COMPRESSED AND BLUESHIFTED, so flux and thermal loading on the mature sector constrain admissible dilation histories, and the observed 2.725 K sky constrains the integrated redshift history. Whether ANY dilation history satisfies both the magnitude requirement and the loading constraint has not been evaluated.\n",
     "tier": 2
   },
-  "OPN-010": {
+  "fcd:OPN-010": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "depends_on": [
       {
         "claim_id": "AXM-002",
@@ -956,7 +2309,11 @@
     "statement": "Creation Actualization Cosmology (CAC) is a separately standing research programme with an overlapping hard core, a shared ontological ground, and an explicit statement that its central open problem is the absence of a likelihood function. FCD's Section 8 is a likelihood-shaped object. The formal relation between the two programmes \u2014 core nesting, belt ownership, and which repository is the record for shared content \u2014 has been stated in prose (relation-to-cac.md) and not discharged in machinery.\n",
     "tier": 2
   },
-  "OPN-011": {
+  "fcd:OPN-011": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "decisions": [
       "D4",
       "D9"
@@ -983,7 +2340,11 @@
     "statement": "Section 8 specifies a comparison structure and no quantities. The prior families for theta_F are not fixed (\u00a78.1 TODO); the worked cumulative Bayes factor over the direct-detection null sequence is not computed (\u00a78.3, D4); the MDL route for theory-space measure claims is not written (\u00a78.1 Guard 3 TODO). The framework is currently an argument about how a comparison SHOULD be run, with the comparison unrun.\n",
     "tier": 2
   },
-  "OPN-012": {
+  "fcd:OPN-012": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "decisions": [
       "D5",
       "D14"
@@ -1014,7 +2375,11 @@
     "statement": "D5 resolved the light-travel-time debt to a FORWARD REFERENCE ONLY: the synchrony and dilation machinery is carried by an external framework rather than developed here. D14 partially internalizes this via PHY-004's differential proper time, but the residual \u2014 the actual construction of a dilation history meshing with the initial radiation data per \u00a75.6d \u2014 remains external and undischarged.\n",
     "tier": 2
   },
-  "OPN-013": {
+  "fcd:OPN-013": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "decisions": [
       "D11"
     ],
@@ -1040,7 +2405,11 @@
     "statement": "D11 decided that dimensionless constants are partitioned by the Def. 3.8 test \u2014 anthropic-sensitive constants entering R and the concentrated prior, the remainder standing as open parameters of the deployed lawset claimed neither as necessary nor as designed. The decision is approved; the partition has not been carried out. No constant has actually been assigned to either side.\n",
     "tier": 2
   },
-  "OPN-014": {
+  "fcd:OPN-014": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "depends_on": [
       {
         "claim_id": "MTH-003",
@@ -1068,7 +2437,11 @@
     "statement": "The discrepancy between distance-ladder and CMB-inferred determinations of H_0 has no ledger classification. The paper's \u00a77 row records it as a candidate for classification with the instruction \"do not claim until classified\", and no classification has been made: it is not decided whether the tension is a boundary datum, a dynamical consequence, a decomposition, or an observation the programme should decline.\n",
     "tier": 2
   },
-  "PHY-001": {
+  "fcd:PHY-001": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "decisions": [
       "D1"
     ],
@@ -1096,7 +2469,11 @@
     "statement": "Dark matter is modeled as a created collisionless component of the deployment state: a matter field with GRAVITATIONAL COUPLING ONLY, present in the initial data rather than produced by a thermal freeze-out history. There is no non-gravitational coupling to the standard model, and therefore no cross section to measure.\n",
     "tier": 2
   },
-  "PHY-002": {
+  "fcd:PHY-002": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "depends_on": [
       {
         "claim_id": "DEF-001",
@@ -1121,7 +2498,11 @@
     "statement": "Dark energy is modeled as a scalar field relaxing from creation-fixed initial conditions under a covariant action, yielding an effective Lambda(t) \u2014 or Lambda(t,x) \u2014 rather than a bare cosmological constant.\n",
     "tier": 2
   },
-  "PHY-003": {
+  "fcd:PHY-003": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "decisions": [
       "D13",
       "D5"
@@ -1158,7 +2539,11 @@
     "statement": "The radiation field and metric configuration on Sigma_C are specified so that observers in the mature sector receive a coherent, functionally adequate sky, with the arrangement attributed to R rather than to a deep evolutionary timeline. The E-mode fork is resolved to the PRE-RECOMBINATION branch: B_C carries the pre-recombination thermal and perturbation state, and last scattering is a genuine dynamical event. Boundary encoding of an already free-streaming, polarization-bearing radiation field (Branch A) is REJECTED as inadmissible under the ledger rule. In-transit light is restricted to steady illumination at most.\n",
     "tier": 2
   },
-  "PHY-004": {
+  "fcd:PHY-004": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "decisions": [
       "D14",
       "D5"
@@ -1191,7 +2576,11 @@
     "statement": "Metric inhomogeneity in B_C produces differential proper time along worldlines, so that gravitational dilation permits a short proper-time history in the mature sector to coexist with long proper-time histories in the deep cosmos, preserving the dynamical status of the microwave background and satisfying the constraint equations throughout. This partially internalizes the external chronology dependency: the synchrony and dilation machinery becomes a realization of a general-relativistic resource rather than an external patch.\n",
     "tier": 2
   },
-  "PHY-005": {
+  "fcd:PHY-005": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "decisions": [
       "D15",
       "D12"
@@ -1224,7 +2613,11 @@
     "statement": "Fine-tuned radiogenic heat is a NECESSARY CONDITION for a sui generis life-permitting earth: mantle convection, plate tectonics with its carbonate-silicate regulation, and the geodynamo all depend on it. A specific parent inventory (U, Th, K) at the functionally required abundances, with decay chains populated to secular equilibrium for immediate steady heat output, therefore passes the Def. 3.8 strong-necessity test and is licensed boundary data. The thermal engine is in R.\n",
     "tier": 2
   },
-  "PRD-001": {
+  "fcd:PRD-001": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "depends_on": [
       {
         "claim_id": "PHY-001",
@@ -1250,7 +2643,11 @@
     "statement": "Direct-detection experiments will yield permanent null results. Because the created collisionless component couples gravitationally only, NO COUPLING CONSTANT EXISTS TO BE MEASURED, and the exclusion-limit progression terminates at zero rather than converging on a discovery. This is a claim about nature, not about the rival's model development.\n",
     "tier": 3
   },
-  "PRD-002": {
+  "fcd:PRD-002": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "decisions": [
       "D8",
       "D3"
@@ -1284,7 +2681,11 @@
     "statement": "Intelligent life exists only within the declared mature sector. Under scoped functional necessity, intelligence exists where R declares it; the seed-initialized deep cosmos carries no such requirement, and nothing in the deployment architecture places intelligence outside the sector.\n",
     "tier": 3
   },
-  "PRD-003": {
+  "fcd:PRD-003": {
+    "applies_to": [
+      "cac",
+      "fcd"
+    ],
     "decisions": [
       "D13"
     ],

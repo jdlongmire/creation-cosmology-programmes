@@ -35,7 +35,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-PAPER_DIR = ROOT / "1-hypothesis" / "paper"
+PAPER_DIR = ROOT / "1-hypothesis" / "fcd" / "paper"
 
 LEGAL_SIMPLE = {"B", "D", "B+D", "*declined*"}
 OPEN_RE = re.compile(r"^\[OPEN(?:[,\s]\s*(?P<owner>[^\]]+))?\]$")
@@ -76,7 +76,7 @@ def extract_ledger(text: str) -> list[list[str]]:
 def main() -> int:
     paper = latest_paper()
     if paper is None:
-        print("::error::no FCD-v*.md paper found in 1-hypothesis/paper/", file=sys.stderr)
+        print("::error::no FCD-v*.md paper found in 1-hypothesis/fcd/paper/", file=sys.stderr)
         return 1
 
     rows = extract_ledger(paper.read_text())

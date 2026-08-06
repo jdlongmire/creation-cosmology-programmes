@@ -62,7 +62,7 @@ def sha16(text: str) -> str:
 
 
 def draft_digest() -> tuple[str, str]:
-    papers = sorted((ROOT / "1-hypothesis" / "paper").glob("FCD-v*.md"))
+    papers = sorted((ROOT / "1-hypothesis" / "fcd" / "paper").glob("FCD-v*.md"))
     if not papers:
         sys.exit("::error::no ratified draft found")
     return papers[-1].name, hashlib.sha256(papers[-1].read_bytes()).hexdigest()[:16]

@@ -18,4 +18,4 @@
 
 ## The standing test
 
-Would this classification have been made the same way if it produced an inconvenient result? [MTH-007](../../traceability/claims/MTH-007.yaml) (JWST declined) and [OPN-002](../../traceability/claims/OPN-002.yaml) (chronometric structure refused) are the two places the answer has been demonstrably yes. They are the benchmark.
+Would this classification have been made the same way if it produced an inconvenient result? [MTH-007](../../traceability/claims/fcd/MTH-007.yaml) (JWST declined) and [OPN-002](../../traceability/claims/fcd/OPN-002.yaml) (chronometric structure refused) are the two places the answer has been demonstrably yes. They are the benchmark.

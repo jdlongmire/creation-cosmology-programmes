@@ -112,7 +112,7 @@ def main():
 
     # --- Open problems ---
     hdr("[Open problems]")
-    opn = sorted((ROOT / "traceability/claims").glob("OPN-*.yaml"))
+    opn = sorted((ROOT / "traceability/claims").rglob("OPN-*.yaml"))
     print(f"  registry: {len(opn)} OPN-* claims "
           "(see traceability/generated/open-problems.md)")
     print("  hardest: OPN-002 (chronometric concordance, no strong-necessity cover)")
@@ -136,7 +136,7 @@ def main():
 
     # --- Appraisal ---
     hdr("[Appraisal]")
-    appraisal = ROOT / "3-prediction/appraisal.md"
+    appraisal = ROOT / "3-prediction/fcd/appraisal.md"
     if appraisal.exists():
         for ln in appraisal.read_text().splitlines():
             if ln.strip().startswith("**") and any(k in ln for k in

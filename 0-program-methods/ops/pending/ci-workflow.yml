@@ -6,7 +6,7 @@
 #
 # To install:  cp 0-program-methods/ops/pending/ci-workflow.yml .github/workflows/ci.yml
 #
-# Eight jobs. The last four are FCD-specific and do not exist in the sibling CAC
+# Nine jobs. The last four are FCD-specific and do not exist in the sibling CAC
 # programme: ledger hygiene, decision-log coupling, charter consistency, and the
 # execution-environment config check.
 #
@@ -104,6 +104,17 @@ jobs:
       - run: pip install pyyaml
       - name: Every dispatched prompt has an assembler and every role a pin
         run: python3 0-program-methods/ops/environment_preflight.py --session D3 --config-only
+
+  link-integrity:
+    name: Every relative link resolves
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: No dead relative links
+        run: python3 0-program-methods/ops/link_check.py
 
   accommodation-hygiene:
     name: Every accommodation prices its rival

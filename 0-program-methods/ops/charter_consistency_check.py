@@ -37,7 +37,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-PAPER_DIR = ROOT / "1-hypothesis" / "paper"
+PAPER_DIR = ROOT / "1-hypothesis" / "fcd" / "paper"
 CHARTER = ROOT / "0-program-methods" / "charter.md"
 RECONCILIATION = ROOT / "0-program-methods" / "charter-reconciliation.md"
 
@@ -101,7 +101,7 @@ def declared_text(text: str) -> str:
 def main() -> int:
     paper = latest_paper()
     if paper is None:
-        print("::error::no FCD-v*.md draft found in 1-hypothesis/paper/", file=sys.stderr)
+        print("::error::no FCD-v*.md draft found in 1-hypothesis/fcd/paper/", file=sys.stderr)
         return 1
     if not CHARTER.exists():
         print("::error::0-program-methods/charter.md missing — Rule 0 has no charter to "

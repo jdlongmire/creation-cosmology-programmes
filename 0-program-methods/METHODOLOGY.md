@@ -53,7 +53,7 @@ The paper carries a Decision Log of sixteen entries marked APPROVED, PROPOSED or
 
 Inherited from CAC: [`reciprocity_check.py`](ops/reciprocity_check.py) reports FCD's own burden on every build, because an argument that weighs a rival's explanatory burden while exempting its author is a rhetorical device and a reviewer will say so.
 
-The FCD-specific addition is the **caveat**. FCD shares belt content with CAC, and an instrument that measures *one* repository is gameable by *two*: auxiliary structure relocated to a sibling reduces the measured burden of both while increasing the actual burden of the joint position, and neither check would notice. Until [OPN-010](../traceability/claims/OPN-010.yaml) declares an owner for each piece of shared content, the reported number is a **lower bound** and the script says so.
+The FCD-specific addition is the **caveat**. FCD shares belt content with CAC, and an instrument that measures *one* repository is gameable by *two*: auxiliary structure relocated to a sibling reduces the measured burden of both while increasing the actual burden of the joint position, and neither check would notice. Until [OPN-010](../traceability/claims/fcd/OPN-010.yaml) declares an owner for each piece of shared content, the reported number is a **lower bound** and the script says so.
 
 ## The circularity discipline
 
@@ -65,4 +65,4 @@ Guard 2 of the Bayesian framework is the same discipline pointed at parameters: 
 
 ## What the gates are, and what they are not
 
-The six gates are an *evaluation hierarchy*, not a claim of achievement. Their existence in the paper invites the assumption that they have been passed. [The appraisal](../3-prediction/appraisal.md) records the actual status — roughly one of six arguably clear — and `research-start.py` prints it at the top of every session briefing for the same reason.
+The six gates are an *evaluation hierarchy*, not a claim of achievement. Their existence in the paper invites the assumption that they have been passed. [The appraisal](../3-prediction/fcd/appraisal.md) records the actual status — roughly one of six arguably clear — and `research-start.py` prints it at the top of every session briefing for the same reason.

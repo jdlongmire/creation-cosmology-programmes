@@ -45,7 +45,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-PAPER_DIR = ROOT / "1-hypothesis" / "paper"
+PAPER_DIR = ROOT / "1-hypothesis" / "fcd" / "paper"
 CHARTER = ROOT / "0-program-methods" / "charter.md"
 RECONCILIATION = ROOT / "0-program-methods" / "charter-reconciliation.md"
 
@@ -161,7 +161,7 @@ distinct from the consistency report even when the same reviewer produces both."
 def latest_paper() -> Path:
     papers = sorted(PAPER_DIR.glob("FCD-v*.md"))
     if not papers:
-        sys.exit("no FCD-v*.md draft found in 1-hypothesis/paper/")
+        sys.exit("no FCD-v*.md draft found in 1-hypothesis/fcd/paper/")
     return papers[-1]
 
 

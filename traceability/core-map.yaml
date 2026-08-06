@@ -1,0 +1,69 @@
+# Core correspondence map — which CAC core commitments are FCD's, and which are CAC's own.
+#
+# THIS FILE IS A RESEARCH JUDGMENT, NOT A MECHANICAL FACT. It is kept in one small
+# reviewable file, rather than scattered across claim files or buried in build.py,
+# precisely because it is the kind of thing that should be argued with rather than
+# inherited. Correct it here and every derived applicability figure moves with it.
+#
+# The judgment it encodes is stated and defended in 1-hypothesis/nesting.md:
+# CAC's hard core ENTAILS FCD's and not conversely, so FCD is the more general
+# programme and CAC is a specialization of it.
+#
+# Two consequences the build enforces:
+#
+#   1. APPLICABILITY IS DERIVED, NOT DECLARED. A claim's programme membership is
+#      computed by walking its dependency chain to the core. A claim resting only on
+#      commitments CAC also holds serves BOTH programmes; a claim resting on anything
+#      in `cac_only` serves CAC alone.
+#
+#   2. THE GENERAL PROGRAMME MAY NOT LEAN ON THE SPECIFIC ONE. An fcd-namespace claim
+#      depending on a cac-namespace claim is a build FAILURE. This is the check neither
+#      repository had while they were separate, and it is what makes one tree safe:
+#      chronology cannot leak into FCD by an unnoticed edit.
+
+nesting: cac_entails_fcd
+
+# CAC core commitments that correspond to an FCD axiom. A claim resting on one of these
+# is not thereby CAC-specific.
+correspondence:
+  cac:CRE-001: fcd:AXM-002    # Genesis is history <-> historicity
+  cac:CRE-009: fcd:AXM-001    # contingency requires a non-contingent source <-> triadic ground
+  cac:CRE-005: fcd:AXM-004    # stable post-creation law <-> operational fidelity
+  cac:CRE-003: fcd:AXM-003    # functional maturity <-> functional maturity
+                              # CAVEAT: FCD's A3 SCOPES maturity to the earth-facing
+                              # sector and seed-initializes the deep cosmos. CAC's does
+                              # not scope it. The correspondence is real but CAC's is
+                              # the stronger claim, which is why CRE-006 below is listed
+                              # as CAC-only rather than mapped alongside it.
+
+# CAC core commitments with no FCD counterpart. Anything resting on one of these is
+# CAC-only, and an FCD claim reaching one is a contamination failure.
+cac_only:
+  - cac:CRE-002    # creation is actualization, not culmination — no natural history behind Creation Week
+  - cac:CRE-004    # Day Four is the actualization of the observable heavens
+  - cac:CRE-006    # maturity extends to cosmology UNSCOPED — conflicts with FCD's A3 sector scoping
+  - cac:CRE-007    # operational completeness is not deception (FCD argues this in the belt, not the core)
+  - cac:CRE-008    # deep time is not necessary — the chronology commitment FCD deliberately lacks
+  - cac:EPI-001    # apparent age is prior-dependent, not observed
+  - cac:EPI-002    # methodological designism as a core commitment (FCD carries it as method, Sec. 2)
+
+# Claims OUTSIDE the core that are nonetheless CAC-specific by subject matter.
+#
+# Needed because dependency-chain derivation answers "what does this rest on", not "what
+# is this about", and for exegetical claims the two come apart. The merge surfaced exactly
+# one case on its first run: HER-003 ("Creation Week is a sequential historical interval")
+# depends only on CRE-001, which corresponds to FCD's A2, so it derived as serving both
+# programmes. Substantively it cannot: it is a chronology reading, and FCD's A2 asserts
+# Genesis historicity while deliberately carrying no chronology.
+#
+# Each entry here is a judgment that a claim's CONTENT is programme-specific even though
+# its dependencies do not prove it. Keep the list short. A long one means the dependency
+# edges are wrong and should be fixed instead.
+cac_only_claims:
+  - cac:HER-003    # Creation Week as a sequential interval — chronology, which FCD lacks
+
+# Deliberately conservative. Where a correspondence is arguable, the commitment is listed
+# as CAC-only. Erring that way makes the contamination gate STRICTER and understates how
+# much CAC belt content is general, which is the safe direction: an understated shared
+# belt is a missed opportunity, an overstated one is a chronology commitment smuggled
+# into the programme whose whole differentia is not having one.

@@ -78,24 +78,25 @@ def main():
 
     # 4. Honest-status check — the ledger vs what the appraisal claims
     claims_json = ROOT / "traceability/generated/claims.json"
-    appraisal = ROOT / "3-prediction/appraisal.md"
+    appraisal = ROOT / "3-prediction/fcd/appraisal.md"
     if claims_json.exists() and appraisal.exists():
+        # Per programme. Counting across the joint registry would report each
+        # programme as holding the other's predictions, which is the exact error the
+        # ledger exists to catch.
         claims = json.loads(claims_json.read_text())
-        n_pred = sum(1 for c in claims.values()
-                     if c.get("role") == "prediction"
-                     and c.get("discriminating") is not False)
-        n_forbid = sum(1 for c in claims.values()
-                       if c.get("role") == "accommodation"
-                       and str(c.get("forbids") or "").strip().lower() not in FORBIDS_NOTHING)
-        # Delegate to the canonical implementation rather than re-deriving the rule.
-        # This block previously carried its own copy, and the copies had already drifted
-        # (this one tested "Unappraised" capitalized; the script tested "nappraised").
+        per = []
+        for ns in ("fcd", "cac"):
+            own = {q: c for q, c in claims.items() if q.startswith(f"{ns}:")}
+            np_ = sum(1 for c in own.values() if c.get("role") == "prediction"
+                      and c.get("discriminating") is not False)
+            nf = sum(1 for c in own.values() if c.get("role") == "accommodation"
+                     and str(c.get("forbids") or "").strip().lower() not in FORBIDS_NOTHING)
+            per.append(f"{ns} {np_} prediction(s)/{nf} forbidding")
         rc_hs, out_hs, err_hs = run(["python3",
                                      "0-program-methods/ops/honest_status_check.py"])
         if rc_hs == 0:
             add("PASS", "honest status",
-                f"appraisal consistent with the ledger ({n_pred} prediction(s), "
-                f"{n_forbid} forbidding accommodation(s))")
+                "each appraisal consistent with its own ledger — " + "; ".join(per))
         else:
             add("FAIL", "honest status", (err_hs or out_hs).strip().splitlines()[-1]
                 if (err_hs or out_hs).strip() else "honest_status_check.py failed")
@@ -106,10 +107,14 @@ def main():
     if claims_json.exists():
         _, rec_out, rec_err = run(["python3",
                                    "0-program-methods/ops/reciprocity_check.py"])
-        ratio_line = next((l.strip() for l in (rec_out or "").splitlines()
-                           if "burden ratio" in l), "")
-        add("INFO", "reciprocity",
-            ratio_line or "CAC's own burden trajectory reported (advisory)")
+        # Both programmes now, not one: the merged tree measures each by its own
+        # instrument and the whole point is that neither number moved when they merged.
+        ratios = [l.strip() for l in (rec_out or "").splitlines() if "burden ratio" in l]
+        names = [l.strip() for l in (rec_out or "").splitlines() if "own instrument" in l]
+        for name, ratio in zip(names, ratios):
+            add("INFO", "reciprocity", f"{name.split(' measured')[0]} — {ratio}")
+        if not ratios:
+            add("INFO", "reciprocity", "burden trajectories reported (advisory)")
 
     # 5. Accommodation hygiene — every ACC must price its rival
     if claims_json.exists():
@@ -171,6 +176,18 @@ def main():
         add("FAIL", "execution environment",
             (err_ep or out_ep).strip().splitlines()[0] if (err_ep or out_ep).strip()
             else "roster.yaml and the package assembler disagree")
+
+    # 5f. Link integrity. Added after the FCD/CAC merge broke 535 relative links in a
+    #     single commit with nothing noticing — they rot silently on any reorganization,
+    #     and they rot in the documents a reader arrives through.
+    rc_lk, out_lk, err_lk = run(["python3", "0-program-methods/ops/link_check.py"])
+    if rc_lk == 0:
+        add("PASS", "link integrity",
+            (out_lk or "").strip().splitlines()[0] if out_lk.strip() else "")
+    else:
+        add("FAIL", "link integrity",
+            (err_lk or out_lk).strip().splitlines()[0] if (err_lk or out_lk).strip()
+            else "dead relative link(s)")
 
     # 6. GitHub-safe LaTeX (math-lint)
     rc, hits, _ = run(r"grep -rn '\operatorname' --include='*.md' . | grep -v '`' || true",

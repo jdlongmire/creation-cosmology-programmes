@@ -12,7 +12,7 @@ The charter header says "D1–D16 (13 approved, 3 open)" and §1 and §4 both en
 
 Under Rule 0 the draft is authoritative, so the charter's count is off by one.
 
-**This is not bookkeeping.** D5 resolved the light-travel debt to a forward reference; D16, which *is* approved, declares the paper self-contained and the sole public artifact. Those are in tension at the most-scrutinized point in the argument, and [OPN-012](../../traceability/claims/OPN-012.yaml) already carries it. Marking D5 approved by arithmetic would settle a real tension by a counting convention.
+**This is not bookkeeping.** D5 resolved the light-travel debt to a forward reference; D16, which *is* approved, declares the paper self-contained and the sole public artifact. Those are in tension at the most-scrutinized point in the argument, and [OPN-012](../../traceability/claims/fcd/OPN-012.yaml) already carries it. Marking D5 approved by arithmetic would settle a real tension by a counting convention.
 
 Recorded at [`charter-reconciliation.md`](../charter-reconciliation.md), unratified. Neither document was edited to match the other — §1 reserves both to human ratification.
 
@@ -22,9 +22,9 @@ Recorded at [`charter-reconciliation.md`](../charter-reconciliation.md), unratif
 
 ## What the charter changed substantively
 
-**[MTH-009](../../traceability/claims/MTH-009.yaml), isotope blindness, is the important one.** Before it, [OPN-002](../../traceability/claims/OPN-002.yaml) rested on *no strong-necessity argument has been found* — an absence a critic could reasonably expect a cleverer argument to fill. The criterion converts that into a **structural bar**: functions select on chemistry, chemistry selects on electronic structure, and the chronometric signal lives in neutron number and cross-mineral correlation. The gap is not unfilled; it is unfillable by the class of argument the programme is permitted to use.
+**[MTH-009](../../traceability/claims/fcd/MTH-009.yaml), isotope blindness, is the important one.** Before it, [OPN-002](../../traceability/claims/fcd/OPN-002.yaml) rested on *no strong-necessity argument has been found* — an absence a critic could reasonably expect a cleverer argument to fill. The criterion converts that into a **structural bar**: functions select on chemistry, chemistry selects on electronic structure, and the chronometric signal lives in neutron number and cross-mineral correlation. The gap is not unfilled; it is unfillable by the class of argument the programme is permitted to use.
 
-**[MTH-008](../../traceability/claims/MTH-008.yaml)** closes the remaining escape by ruling epistemic functions — legibility, record-keeping, witness — inadmissible in R. That is self-denying: it costs the programme its cheapest exit from D12 and buys nothing back. Without it, "the structure exists so the creation is investigable" would close the hardest problem in a sentence and collapse the anti-Omphalos differentia.
+**[MTH-008](../../traceability/claims/fcd/MTH-008.yaml)** closes the remaining escape by ruling epistemic functions — legibility, record-keeping, witness — inadmissible in R. That is self-denying: it costs the programme its cheapest exit from D12 and buys nothing back. Without it, "the structure exists so the creation is investigable" would close the hardest problem in a sentence and collapse the anti-Omphalos differentia.
 
 **Consequence: OPN-002's agenda is now two-way** — rework A3's temporal scoping to admit real elapsed local time, or declare a standing anomaly. The appraisal was rewritten so branch two can be stated as a legitimate scientific position rather than read as a process failure. Three tested-and-failed functional-role candidates (resource provision, atmospheric argon, epistemic function) are registered so they are not re-derived.
 
