@@ -1,0 +1,56 @@
+id: OPN-008
+name: Consistency with TRT's belt-level cosmology (ADCE) - RESOLVED
+statement: >
+  RESOLVED 2026-08-03 (PI-1 O2a), SHARPENED 2026-08-04. Disposition: COMPATIBLE CORES,
+  COMPOSABLE BELTS. The two hard cores share no proposition on which they could
+  disagree - TRT's constrains the form and status of the actual (the central identity,
+  the three primitives, the four-tier engine) and fixes no content, occasion or
+  duration for any particular actualization; CAC's makes historical and content claims
+  about one actualization event. Every CAC commitment is one TRT's core leaves open,
+  and no TRT commitment is one CAC denies. The belts differ on the temporal profile of
+  actualizing action, a parameter TRT's core genuinely leaves free (EXT-003), and TRT's
+  own registry says so: "The TRT hard core is untouched either way." The 2026-08-04
+  sharpening: on ADCE's rate-shaped bridge laws the belts do not merely coexist, they
+  COMPOSE - a mature initial stock is invisible to a scale-free growth law (EXT-005).
+  Neither belt is positioned to supersede the other - ADCE's severe test failed across
+  the natural bridge-law grid in every cell, and CAC has zero predictions.
+tier: 2
+role: derived
+proof_status: prose_only
+epistemic_status: argued
+depends_on:
+  - claim_id: EXT-001
+    dependency_type: interpretive
+  - claim_id: EXT-003
+    dependency_type: logical
+  - claim_id: CRE-002
+    dependency_type: logical
+source_documents:
+  - doc: CAC-v0.1
+    section: "7 (programme note)"
+risk_if_false: >
+  If TRT's core did fix a temporal profile for A, the disposition reopens and one of
+  the two belts is inconsistent with the shared ontology rather than an alternative
+  development of it. EXT-003 is the load-bearing premise; it rests on a refutation
+  TRT registered against its own hypothesis, which is strong evidence but is a single
+  source.
+notes: >
+  Opened at stand-up by reading ADCE directly rather than the position paper's section
+  7 summary. Closed the same day on TRT's own registered refutation rather than on a
+  compromise between the programmes. COST CARRIED, not dropped: underdetermination
+  means the core does not entail discreteness either, so section 7's "naturally
+  derives from" is wrong and becomes "adopts the ontology of" in v0.2. Produced two
+  results: EXT-003 (the free parameter) and EXT-004 (the disambiguation obligation,
+  which constrains OPN-010).
+  SHARPENED 2026-08-04 on JD's observation that ADCE's structure could itself have
+  originated functionally mature. "Divergent belts" was too strong: it was right about
+  the free parameter and wrong about the consequence. Act and rate answer different
+  questions - initial condition versus growth law - and on ADCE's rate-shaped laws they
+  compose into a joint position neither belt stated (EXT-005). The divergence that
+  survives is narrower and stock-shaped, at OPN-012.
+  WHAT THE SHARPENING DOES NOT CHANGE: compatibility is PERMISSION, NOT DERIVATION. The
+  underdetermination argument that establishes it is the same one that killed section
+  7's "naturally derives from", and keeping only the favourable half would be the
+  conventionalist twist in CAC's own favour. Nor are the cores equally warranted - TRT
+  claims immunity by necessity (the denial of L3 is self-refuting), CAC by methodological
+  decision, and CAC cannot inherit TRT's warrant by adopting its ontology.
