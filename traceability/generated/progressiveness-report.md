@@ -27,8 +27,8 @@ Each programme is measured over the claims that **serve** it: its own, plus ever
 
 | Category | Count |
 |---|---|
-| Claims this programme **asserts** (ledger basis) | 46 |
-| Claims *available* to it (own + derived-shared, not counted) | 89 |
+| Claims this programme **asserts** (ledger basis) | 47 |
+| Claims *available* to it (own + derived-shared, not counted) | 90 |
 | Predictions (`role: prediction`, carry `falsifies`) | 2 |
 | — of which **differential** (rival does not predict the same) | **2** |
 | — of which non-discriminating (Sec. 8.2 concession set) | 0 |
@@ -36,7 +36,7 @@ Each programme is measured over the claims that **serve** it: its own, plus ever
 | — of which forbid something | 0 |
 | — of which forbid nothing (non-progressive) | 5 |
 | **Novel-content claims** | **2** |
-| **Burden ratio** (claims per novel-content claim) | **23.0** |
+| **Burden ratio** (claims per novel-content claim) | **23.5** |
 
 **2 differential prediction(s) stated.** Progressive status still requires that a *novel* fact be predicted and corroborated — see the appraisal log for which, if any, have been.
 

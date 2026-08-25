@@ -1,0 +1,60 @@
+id: OPN-014
+name: The white-hole hybrid is redundant as stated and unpriced against the flux constraint
+statement: >
+  A Day Four proposal pairs global actualization with Humphreys-class white-hole
+  dynamics. As stated the pairing is REDUNDANT: differential aging exists to buy real
+  traversal so that in-transit light need not be created, and the proposal then
+  initializes the far-field radiation anyway, including photons whose reconstructible
+  trajectories predate Sigma_4. Bounded by DEF-001 the redundancy resolves - Phi_4
+  licenses arriving radiation only in the terrestrial neighbourhood (r4.2, r4.4), so
+  initialization carries light at Earth and Phase WH carries transit and every record of
+  a completed process it contains. What that resolution does NOT establish is
+  admissibility. A mature-sector-to-deep-cosmos proper-time ratio of order 10^5 to 10^6
+  requires near-critical potentials, incoming deep-cosmos radiation during the
+  high-dilation epoch arrives time-compressed and blueshifted, and whether any dilation
+  history satisfies both the magnitude requirement and the resulting flux and thermal
+  loading bound has not been evaluated. On CAC the bound is not a habitability
+  abstraction: r4.8 grades thermal and radiative habitability `strong` over a biosphere
+  commissioned on Day Three.
+tier: 2
+role: open
+proof_status: open
+epistemic_status: open
+depends_on:
+  - claim_id: OPN-009
+    dependency_type: formal
+  - claim_id: DEF-001
+    dependency_type: formal
+  - claim_id: fcd:OPN-009
+    dependency_type: formal
+source_documents:
+  - doc: white-hole-hybrid
+    section: "The redundancy; The gate"
+risk_if_false: >
+  If the flux and thermal loading calculation comes out fatal, the hybrid is not
+  available to CAC and OPN-009 loses its most developed candidate answer, leaving the
+  light-travel problem where the position paper left it. If instead the hybrid is
+  developed before the calculation runs, every belt claim built on it inherits an
+  unevaluated admissibility condition, which is the accumulation of dependents that
+  fcd:OPN-009 explicitly warns against.
+notes: >
+  THE OPERATIVE CONTENT IS A GATE, NOT A HYPOTHESIS. The hybrid is deliberately NOT
+  registered as a belt claim: it may not be developed, cited as CAC's answer to OPN-009,
+  or depended on by any further belt claim until the flux calculation returns a number.
+  It is well-posed, immediately attemptable, needs no new concept, and may well come out
+  fatal - which is the reason to run it first rather than last.
+  FIRST CROSS-NAMESPACE DEPENDENCY IN THE TREE. cac -> fcd is permitted (the
+  contamination gate blocks only fcd -> cac) and the edge is real rather than
+  decorative: fcd:OPN-009 IS the gating calculation, stated in FCD's vocabulary but
+  constraining any near-critical dilation cosmology whatever. Flagged for review rather
+  than introduced quietly.
+  PRIOR ART IS OWED AND UNVERIFIED ON BOTH SIDES OF THE TREE. Humphreys' primaries and
+  the critical literature are recorded as owed at references/cac-verification-status.md
+  and at references/verification-status.md. Confidence that a substantial critical
+  literature exists is UNCERTAIN - recollection, not a verified result, and not
+  available as support until the pass is run.
+  THE MATCHING CONDITIONS ARE WORTH KEEPING INDEPENDENTLY. Junction continuity, the
+  admitted Israel surface term, C(S_4*) = 0, terrestrial proper time continuous through
+  Sigma_4, and actualization as a boundary condition rather than a propagating cause are
+  the first statement in this programme of actualization as constraint-satisfying Cauchy
+  data. They are not what this claim gates.
