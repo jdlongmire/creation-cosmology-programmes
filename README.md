@@ -19,7 +19,7 @@ That entailment is not a remark. It is what makes one repository coherent, and t
 
 **The general programme may not lean on the specific one.** An FCD claim depending on a CAC claim is a **build failure**. FCD's differentia is that it carries no chronology commitment; in a shared tree that is an invariant something has to enforce rather than a thing to remember. Neither repository had this check while they were separate.
 
-**The ledger counts what a programme asserts, not what is available to it.** Availability and assertion come apart, and conflating them let CAC inherit FCD's predictions without its paper ever making them. More basically: *a repository reorganization must not move a scientific appraisal number.* Both burden ratios were unchanged by the merge — FCD 23.5, CAC 21.5 at that point. CAC's has since moved to 23.0 on belt additions, which is the instrument working rather than the reorganization moving it.
+**The ledger counts what a programme asserts, not what is available to it.** Availability and assertion come apart, and conflating them let CAC inherit FCD's predictions without its paper ever making them. More basically: *a repository reorganization must not move a scientific appraisal number.* Both burden ratios were unchanged by the merge — FCD 23.5, CAC 21.5 at that point. CAC's has since moved to 23.5 on belt additions, which is the instrument working rather than the reorganization moving it.
 
 **The two-repository blind spot is closed.** An instrument that measures one repository is gameable by two: auxiliary structure relocated to a sibling lowers both measured burdens while raising the joint one, and neither check notices. Membership is now derived from dependencies rather than from which directory a file sits in, so moving a file changes nothing.
 
@@ -49,11 +49,11 @@ What must earn scientific standing is the belt and, above all, the predictions.
 
 | | FCD | CAC |
 |---|---|---|
-| Claims asserted | 47 | 46 |
+| Claims asserted | 47 | 47 |
 | Differential predictions | 2 | 2 |
 | Accommodations forbidding something | 0 of 4 | 0 of 5 |
-| Open problems | 14 | 12 |
-| Burden ratio (claims per forbidding claim) | 23.5 | 23.0 |
+| Open problems | 14 | 13 |
+| Burden ratio (claims per forbidding claim) | 23.5 | 23.5 |
 
 Both sit above the advisory watch line of 20, which the reciprocity check reports on every build in the same place each programme asks a rival's burden to be reported. Neither programme's predictions have been tested. FCD's `PRD-001` corroboration is deliberately zero: direct-detection nulls through 2026 were already known when it was registered, so the existing exclusion history is accommodation rather than corroboration.
 

@@ -24,6 +24,11 @@ Each must be verified against the primary before use.
 | Bullet Cluster mass-light separation; CMB third-peak amplitude | [ACC-005](../traceability/claims/cac/ACC-005.yaml) rival account | unverified |
 | Low-entropy past: Penrose Weyl curvature hypothesis | [ACC-001](../traceability/claims/cac/ACC-001.yaml) rival account | unverified |
 | Popper (1959, 1963); Lakatos (1970) | [METHODOLOGY](../0-program-methods/METHODOLOGY.md) | unverified |
+| Humphreys' white-hole cosmology, primary texts **and** its critical literature | [OPN-014](../traceability/claims/cac/OPN-014.yaml) | unverified — **owed before any development**, mirrored on the FCD side at [`verification-status.md`](verification-status.md) |
+
+## Standing warning — prior art on the hybrid
+
+[OPN-014](../traceability/claims/cac/OPN-014.yaml) records that a substantial critical literature on Humphreys-class white-hole cosmologies is believed to exist, including rival young-cosmos proposals advanced because that route was judged to fail. **That belief is UNCERTAIN: recollection, not a verified result.** It is a lead to run, not a citation to use, and nothing may be built on it before the pass. Reaching a verdict on the hybrid by appeal to unverified refutations would be the same failure as adopting it by appeal to unverified support.
 
 ## Standing warning
 

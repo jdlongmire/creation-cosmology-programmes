@@ -15,6 +15,8 @@ position paper. Existing young-cosmos treatments should be **surveyed and priced
 reinvented — the literature has already refuted several of them, and rediscovering a
 refuted option is the cheapest available mistake.
 
+**One candidate is on the table and it is gated.** The Humphreys-class white-hole hybrid is priced at [`white-hole-hybrid.md`](white-hole-hybrid.md) and registered at [OPN-014](../../traceability/claims/cac/OPN-014.yaml). As stated it is redundant — differential aging buys real traversal, and the proposal initializes the far-field radiation anyway — and $\Phi_4$ resolves the redundancy by licensing initialized radiation only in the terrestrial neighbourhood. What remains unevaluated is admissibility: the flux and thermal loading constraint at [fcd:OPN-009](../../traceability/claims/fcd/OPN-009.yaml), which on CAC bounds against $\Phi_4$'s r₄.8 over a biosphere commissioned on Day Three. **The hybrid may not be developed or depended on until that calculation returns a number.**
+
 **2. Processes observed in transit**
 ([OPN-010](../../traceability/claims/cac/OPN-010.yaml)). Sharper, less often addressed, and
 where the programme is most exposed. Distant observations record processes with internal
