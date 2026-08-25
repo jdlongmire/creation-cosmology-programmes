@@ -1,0 +1,41 @@
+id: OPN-013
+name: The licensing status of most S_4* content under Phi_4 is unsettled, and the unlicensed remainder is an undischarged debt
+statement: >
+  Applying DEF-001 to the candidate contents of S_4* grades a small terrestrial set
+  `strong` and leaves the greater part of the observable heavens at `coherence` or
+  declined: distant stellar interiors, the microwave background, large-scale structure,
+  primordial light-element abundances, dark-sector components, global relational
+  correlations, and the distance-redshift relation. Under CRE-005 that remainder must be
+  produced by lawful post-Sigma_4 dynamics, which on a Creation Week chronology they are
+  not. Two consequences are unsettled: whether each grading survives a proper necessity
+  argument, and how the remainder is discharged. Two existing claims are directly
+  affected and are proposed for re-grading rather than re-graded - PHY-004 (microwave
+  background) and ACC-004 (high-redshift structural maturity), the latter being the
+  observable FCD declines at fcd:MTH-007 and CAC currently banks.
+tier: 2
+role: open
+proof_status: open
+epistemic_status: open
+depends_on:
+  - claim_id: DEF-001
+    dependency_type: formal
+  - claim_id: MTH-001
+    dependency_type: formal
+  - claim_id: OPN-006
+    dependency_type: formal
+risk_if_false: >
+  If the remainder cannot be discharged and the gradings hold, CAC's cosmological content
+  is smaller than the position paper's section 5 reinterpretations assume, and several of
+  those reinterpretations are not available to it. If instead the gradings are relaxed to
+  keep them, DEF-001 has been abandoned in practice and CRE-006 is unscoped again.
+notes: >
+  This problem is the intended output of DEF-001, not a defect in it. An instrument whose
+  first result is a bill against the programme that adopted it is working; one that
+  licensed whatever the programme already wanted would not be.
+  It sits directly on the degeneration watch-point recorded at OPN-006: each time maturity
+  is invoked to explain a structure, ask whether ordinary law from the actualized
+  configuration could have produced it instead. Phi_4 turns that question from a habit
+  into a gradeable field.
+  The necessity arguments behind the `strong` gradings are sketched rather than made, and
+  the lunar obliquity-stabilization limb of r4.5/r4.7 rests on recollection of the
+  dynamical literature and is owed a primary-source pass.

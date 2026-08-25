@@ -14,6 +14,7 @@
     "cac:CRE-007",
     "cac:CRE-008",
     "cac:CRE-009",
+    "cac:DEF-001",
     "cac:EPI-001",
     "cac:EPI-002",
     "cac:EPI-003",
@@ -25,6 +26,7 @@
     "cac:HER-001",
     "cac:HER-002",
     "cac:HER-003",
+    "cac:MTH-001",
     "cac:OPN-001",
     "cac:OPN-002",
     "cac:OPN-003",
@@ -37,6 +39,7 @@
     "cac:OPN-010",
     "cac:OPN-011",
     "cac:OPN-012",
+    "cac:OPN-013",
     "cac:PHY-001",
     "cac:PHY-002",
     "cac:PHY-003",
@@ -538,6 +541,21 @@
       "type": "logical"
     },
     {
+      "from": "cac:DEF-001",
+      "to": "cac:CRE-004",
+      "type": "logical"
+    },
+    {
+      "from": "cac:DEF-001",
+      "to": "cac:CRE-006",
+      "type": "logical"
+    },
+    {
+      "from": "cac:DEF-001",
+      "to": "cac:HER-002",
+      "type": "exegetical"
+    },
+    {
       "from": "cac:EPI-001",
       "to": "cac:CRE-001",
       "type": "logical"
@@ -611,6 +629,16 @@
       "from": "cac:HER-003",
       "to": "cac:CRE-001",
       "type": "exegetical"
+    },
+    {
+      "from": "cac:MTH-001",
+      "to": "cac:DEF-001",
+      "type": "formal"
+    },
+    {
+      "from": "cac:MTH-001",
+      "to": "cac:EPI-001",
+      "type": "logical"
     },
     {
       "from": "cac:OPN-001",
@@ -761,6 +789,21 @@
       "from": "cac:OPN-012",
       "to": "cac:EXT-004",
       "type": "logical"
+    },
+    {
+      "from": "cac:OPN-013",
+      "to": "cac:DEF-001",
+      "type": "formal"
+    },
+    {
+      "from": "cac:OPN-013",
+      "to": "cac:MTH-001",
+      "type": "formal"
+    },
+    {
+      "from": "cac:OPN-013",
+      "to": "cac:OPN-006",
+      "type": "formal"
     },
     {
       "from": "cac:PHY-001",

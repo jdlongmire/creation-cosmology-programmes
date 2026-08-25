@@ -17,6 +17,7 @@ These claims are the **canonical registry** of open problems across both program
 | cac:OPN-010 | cac | 2 | open | Processes observed in transit | cac:CRE-007, cac:OPN-009, cac:EXT-004 |
 | cac:OPN-011 | cac | 2 | open | CAC has no likelihood function | cac:EPI-001, cac:EPI-002, cac:CRE-006 |
 | cac:OPN-012 | cac | 2 | conjectured | The 4-volume stock dependence of everpresent Lambda - first computable discriminator lead | cac:OPN-011, cac:EXT-005, cac:EXT-004 |
+| cac:OPN-013 | cac | 2 | open | The licensing status of most S_4* content under Phi_4 is unsettled, and the unlicensed remainder is an undischarged debt | cac:DEF-001, cac:MTH-001, cac:OPN-006 |
 | fcd:OPN-001 | cac, fcd | 2 | open | The sector boundary has no formal statement | fcd:MTH-004, fcd:AXM-003 |
 | fcd:OPN-002 | cac, fcd | 2 | open | Chronometric concordance without strong-necessity cover | fcd:PHY-005, fcd:MTH-004, fcd:MTH-008, fcd:MTH-009, fcd:AXM-003 |
 | fcd:OPN-003 | cac, fcd | 2 | open | Extra-sector transients encode events that did not occur | fcd:PHY-003, fcd:PHY-004, fcd:MTH-003 |
@@ -99,6 +100,12 @@ The programme has not specified P(E \| H_CAC): what a discretely actualized cosm
 Causal-set kinematics supplies one quantity that depends on the actualized STOCK rather than on its growth rate: the fluctuation-driven cosmological constant Lambda ~ +/- hbar / sqrt(V_4) (Sorkin 1997; Ahmed, Dodelson, Greene and Sorkin 2004), which ADCE registers as its declared rival. Two questions follow for CAC, and both are computable rather than hermeneutic. (a) MAGNITUDE. With V_4 ~ (ct)^4, Lambda scales as t^(-2). Substituting a realized 4-volume of order 10^4 yr for one of order 10^10 yr raises Lambda by roughly thirteen orders of magnitude against the observed value. If CAC adopts causal-set kinematics at all, it must actualize V_4 itself mature, not merely its contents - EXT-004 branch two in its most committing form. (b) SPECTRUM. The fluctuation delta-N ~ sqrt(N) is a statistic OF A BIRTH PROCESS. A stock produced in a single act does not obviously carry the same fluctuation spectrum as one grown over 10^10 yr. If that difference survives being made precise, act-versus-accumulation has an observational signature in Lambda-fluctuation phenomenology.
 
 *Risk if false:* Limb (a) is arithmetic and is unlikely to be wrong in direction, though the exponent depends on how V_4 is defined for a non-traversed history - which is precisely the question CAC has not answered. Limb (b) may already be closed in the causal-set literature, in which case the lead dies and OPN-011 loses its only computable route found so far.
+
+### cac:OPN-013 — The licensing status of most S_4* content under Phi_4 is unsettled, and the unlicensed remainder is an undischarged debt
+
+Applying DEF-001 to the candidate contents of S_4* grades a small terrestrial set `strong` and leaves the greater part of the observable heavens at `coherence` or declined: distant stellar interiors, the microwave background, large-scale structure, primordial light-element abundances, dark-sector components, global relational correlations, and the distance-redshift relation. Under CRE-005 that remainder must be produced by lawful post-Sigma_4 dynamics, which on a Creation Week chronology they are not. Two consequences are unsettled: whether each grading survives a proper necessity argument, and how the remainder is discharged. Two existing claims are directly affected and are proposed for re-grading rather than re-graded - PHY-004 (microwave background) and ACC-004 (high-redshift structural maturity), the latter being the observable FCD declines at fcd:MTH-007 and CAC currently banks.
+
+*Risk if false:* If the remainder cannot be discharged and the gradings hold, CAC's cosmological content is smaller than the position paper's section 5 reinterpretations assume, and several of those reinterpretations are not available to it. If instead the gradings are relaxed to keep them, DEF-001 has been abandoned in practice and CRE-006 is unscoped again.
 
 ### fcd:OPN-001 — The sector boundary has no formal statement
 

@@ -1,0 +1,41 @@
+id: DEF-001
+name: Phi_4 - the Day Four functional requirement set and the entailment criterion
+statement: >
+  Let Phi_4 be the set of functions commissioned on Day Four and M_min(Phi_4) the minimum
+  maturity profile those functions entail. The Day Four state satisfies
+  M_{S_4*} >= M_min(Phi_4), and a feature is licensed in S_4* ONLY insofar as it is
+  required, or strongly entailed, by a member of Phi_4. Every other feature of the
+  observable heavens must be derivable from lawful post-Sigma_4 dynamics under CRE-005,
+  or the programme owes an account of it, or the programme stands falsified in that
+  respect. Phi_4 is declared as eight requirements r4.1-r4.8, each warranted by the
+  commissioning text of Genesis 1:14-19 or by a systems minimum for continued operation
+  of the Day Three system, and each terrestrial in scope because the commissioning
+  language is.
+tier: 2
+role: derived
+proof_status: prose_only
+epistemic_status: conjectured
+depends_on:
+  - claim_id: CRE-004
+    dependency_type: logical
+  - claim_id: CRE-006
+    dependency_type: logical
+  - claim_id: HER-002
+    dependency_type: exegetical
+source_documents:
+  - doc: phi-day4
+    section: "The criterion; The requirement set"
+risk_if_false: >
+  CRE-006 reverts to unscoped functional maturity, under which any observation whatever
+  can be absorbed by declaring it part of S_4*. That is the Omphalos position and it
+  forbids nothing, so the programme's belt would lose the only instrument that bounds
+  what initialization may be cited to explain. CRE-007's reply to the deception
+  objection also loses its architectural basis and reverts to assertion.
+notes: >
+  This is the CAC counterpart of FCD's Def. 3.3 requirement set R (fcd:OPN-006) and the
+  precondition for applying Def. 3.8 necessity grading to CAC claims, of which none
+  currently carries a grade. The criterion is content-RESTRICTING: it forbids three
+  internal moves and no observation, so it is coherence work by the ROADMAP's standing
+  test and is logged as such. Its first output is a bill against the programme that
+  adopted it - the licensed set is far smaller than the observable heavens, and the
+  remainder becomes a named debt against CRE-005 rather than a licensing opportunity.

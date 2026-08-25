@@ -16,7 +16,7 @@ Everything adjustable. Refutation is aimed **here**, not at either hard core.
 | [dark-sector/](dark-sector/) | Gravitational structure and dark-sector accounts, [one per programme](dark-sector/) | both |
 | [entropy/](entropy/) | Entropy accounting and the thermodynamic arrow | CAC |
 | [bayesian/](bayesian/) | Model comparison, the Occam-factor argument, compression | FCD |
-| [specification/](specification/) | Specification, actualization, operation | CAC |
+| [specification/](specification/) | Specification, actualization, operation; [Φ₄](specification/phi-day4.md) and the entailment criterion | CAC |
 
 Open problems are generated from the registry: [open-problems.md](../traceability/generated/open-problems.md). The per-programme narrative lists are [fcd-open-problems.md](fcd-open-problems.md) and [cac-open-problems.md](cac-open-problems.md).
 

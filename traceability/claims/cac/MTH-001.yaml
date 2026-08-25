@@ -1,0 +1,33 @@
+id: MTH-001
+name: Phi_4 must be specified independently of the astronomical record
+statement: >
+  The content of Phi_4 derives from exactly two sources: the textual specification of
+  commissioned operability in Genesis 1:14-19, and systems minimums for continued
+  operation. Phi_4 may NOT take its content from inspection of the astronomical record,
+  with observed features then declared retrospectively to have been required. That
+  procedure presupposes the conclusion the entailment criterion exists to test, and any
+  application of DEF-001 that commits it VOIDS the criterion for that application.
+tier: 2
+role: derived
+proof_status: prose_only
+epistemic_status: argued
+depends_on:
+  - claim_id: DEF-001
+    dependency_type: formal
+  - claim_id: EPI-001
+    dependency_type: logical
+source_documents:
+  - doc: phi-day4
+    section: "The construction rule (anti-circularity)"
+risk_if_false: >
+  DEF-001 becomes decorative. A requirement set free to acquire members by inspection
+  licenses whatever the record contains, which is the unscoped position wearing a
+  criterion's clothes, and the resulting maturity claims would be unfalsifiable while
+  appearing disciplined.
+notes: >
+  The practical test: would this requirement have been written down by someone who had
+  read Genesis 1 and knew general systems constraints, but had never looked through a
+  telescope? If not, it is an observation being laundered into a requirement.
+  This is the definitional-plus-logical validation circularity the circularity discipline
+  in research-practices.md exists to catch, applied to the programme's own licensing rule
+  rather than to a rival's.
