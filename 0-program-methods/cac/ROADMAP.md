@@ -26,14 +26,15 @@ This has an ordering consequence that is easy to get wrong. The natural instinct
 
 So the standing instruction to the programme is: at every belt step, ask what the step *forbids*. If the answer is "nothing," the step is coherence work, and it is logged as such.
 
-## Two problems the position paper does not name
+## Three problems the position paper does not name
 
-Both were added at stand-up. They are registered because a young-cosmos programme that does not confront them is not being read seriously by anyone competent, and because leaving them out of the registry would make the registry a poor guide to where the real risk sits.
+The first two were added at stand-up; the third on 2026-08-25. They are registered because a young-cosmos programme that does not confront them is not being read seriously by anyone competent, and because leaving them out of the registry would make the registry a poor guide to where the real risk sits.
 
 | Claim | Problem | Why it is load-bearing |
 |---|---|---|
 | [OPN-009](../../traceability/claims/cac/OPN-009.yaml) | **Light travel time.** Under CRE-004, what accounts for light presently arriving from sources at cosmological distance? | This is the first objection any reader raises. Axiom 4's Earth-frame reading and §4's "rapid actualization of cosmic spacetime" gesture at an answer; neither supplies one. |
 | [OPN-010](../../traceability/claims/cac/OPN-010.yaml) | **Processes observed in transit.** Distant observations record *processes with internal duration* — supernova light-curve time dilation scaling as $(1+z)$, the SN 1987A ring light-echo geometry, quasar variability, binary pulsar spin-down. | Sharper than OPN-009 and less often addressed. A created-in-transit account must explain not merely arrival but the observed *internal consistency* of processes unfolding at distance. This is where CAC is most exposed, and therefore where a real discriminator is most likely to be found. |
+| [OPN-013](../../traceability/claims/cac/OPN-013.yaml) | **Nothing bounds what $S_4^*$ may contain.** [CRE-006](../../traceability/claims/cac/CRE-006.yaml) is unscoped and no CAC claim carries a Def. 3.8 necessity grade, so functional maturity can absorb any observation whatever. | Unscoped maturity is the Omphalos position and forbids nothing. [Φ₄](../../2-theory/specification/phi-day4.md) and [DEF-001](../../traceability/claims/cac/DEF-001.yaml) supply the bound; OPN-013 carries the debt it exposes, which falls due first at [OPN-006](../../traceability/claims/cac/OPN-006.yaml). |
 
 **Both answered 2026-08-03** by the [Origins Framework](../../1-hypothesis/cac/origins-framework.md) (record actual, process not; defended by HER-002 + EPI-001), and [CRE-007](../../traceability/claims/cac/CRE-007.yaml) upgraded to *argued*. The stand-up framing of OPN-010 was partly wrong: it treated a time-dilated light curve as though it *were* an age, when the age is a posterior under auxiliary assumptions. What survives is the narrower residual — cross-channel internal consistency in records of processes — and that residual is now a question for the likelihood (OPN-011), not for the position.
 

@@ -387,6 +387,40 @@
     "statement": "The universe is contingent and does not account for its own existence. It therefore requires a source that is non-contingent, logical, informational, and actualizable - the Logos. This is the metaphysical ground of the creative act CRE-002 asserts: actualization is not merely the category CAC prefers for the origin of the cosmos, it is the category a contingent order requires.\n",
     "tier": 1
   },
+  "cac:DEF-001": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "CRE-004",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "CRE-006",
+        "dependency_type": "logical"
+      },
+      {
+        "claim_id": "HER-002",
+        "dependency_type": "exegetical"
+      }
+    ],
+    "epistemic_status": "conjectured",
+    "id": "DEF-001",
+    "name": "Phi_4 - the Day Four functional requirement set and the entailment criterion",
+    "notes": "This is the CAC counterpart of FCD's Def. 3.3 requirement set R (fcd:OPN-006) and the precondition for applying Def. 3.8 necessity grading to CAC claims, of which none currently carries a grade. The criterion is content-RESTRICTING: it forbids three internal moves and no observation, so it is coherence work by the ROADMAP's standing test and is logged as such. Its first output is a bill against the programme that adopted it - the licensed set is far smaller than the observable heavens, and the remainder becomes a named debt against CRE-005 rather than a licensing opportunity.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "CRE-006 reverts to unscoped functional maturity, under which any observation whatever can be absorbed by declaring it part of S_4*. That is the Omphalos position and it forbids nothing, so the programme's belt would lose the only instrument that bounds what initialization may be cited to explain. CRE-007's reply to the deception objection also loses its architectural basis and reverts to assertion.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "phi-day4",
+        "section": "The criterion; The requirement set"
+      }
+    ],
+    "statement": "Let Phi_4 be the set of functions commissioned on Day Four and M_min(Phi_4) the minimum maturity profile those functions entail. The Day Four state satisfies M_{S_4*} >= M_min(Phi_4), and a feature is licensed in S_4* ONLY insofar as it is required, or strongly entailed, by a member of Phi_4. Every other feature of the observable heavens must be derivable from lawful post-Sigma_4 dynamics under CRE-005, or the programme owes an account of it, or the programme stands falsified in that respect. Phi_4 is declared as eight requirements r4.1-r4.8, each warranted by the commissioning text of Genesis 1:14-19 or by a systems minimum for continued operation of the Day Three system, and each terrestrial in scope because the commissioning language is.\n",
+    "tier": 2
+  },
   "cac:EPI-001": {
     "applies_to": [
       "cac"
@@ -704,6 +738,36 @@
       }
     ],
     "statement": "The days of Genesis 1 denote a sequential historical interval within which the discrete actualization occurred, rather than a literary arrangement of topically grouped material.\n",
+    "tier": 2
+  },
+  "cac:MTH-001": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "DEF-001",
+        "dependency_type": "formal"
+      },
+      {
+        "claim_id": "EPI-001",
+        "dependency_type": "logical"
+      }
+    ],
+    "epistemic_status": "argued",
+    "id": "MTH-001",
+    "name": "Phi_4 must be specified independently of the astronomical record",
+    "notes": "The practical test: would this requirement have been written down by someone who had read Genesis 1 and knew general systems constraints, but had never looked through a telescope? If not, it is an observation being laundered into a requirement. This is the definitional-plus-logical validation circularity the circularity discipline in research-practices.md exists to catch, applied to the programme's own licensing rule rather than to a rival's.\n",
+    "proof_status": "prose_only",
+    "risk_if_false": "DEF-001 becomes decorative. A requirement set free to acquire members by inspection licenses whatever the record contains, which is the unscoped position wearing a criterion's clothes, and the resulting maturity claims would be unfalsifiable while appearing disciplined.\n",
+    "role": "derived",
+    "source_documents": [
+      {
+        "doc": "phi-day4",
+        "section": "The construction rule (anti-circularity)"
+      }
+    ],
+    "statement": "The content of Phi_4 derives from exactly two sources: the textual specification of commissioned operability in Genesis 1:14-19, and systems minimums for continued operation. Phi_4 may NOT take its content from inspection of the astronomical record, with observed features then declared retrospectively to have been required. That procedure presupposes the conclusion the entailment criterion exists to test, and any application of DEF-001 that commits it VOIDS the criterion for that application.\n",
     "tier": 2
   },
   "cac:OPN-001": {
@@ -1028,6 +1092,34 @@
     "risk_if_false": "Limb (a) is arithmetic and is unlikely to be wrong in direction, though the exponent depends on how V_4 is defined for a non-traversed history - which is precisely the question CAC has not answered. Limb (b) may already be closed in the causal-set literature, in which case the lead dies and OPN-011 loses its only computable route found so far.\n",
     "role": "open",
     "statement": "Causal-set kinematics supplies one quantity that depends on the actualized STOCK rather than on its growth rate: the fluctuation-driven cosmological constant Lambda ~ +/- hbar / sqrt(V_4) (Sorkin 1997; Ahmed, Dodelson, Greene and Sorkin 2004), which ADCE registers as its declared rival. Two questions follow for CAC, and both are computable rather than hermeneutic. (a) MAGNITUDE. With V_4 ~ (ct)^4, Lambda scales as t^(-2). Substituting a realized 4-volume of order 10^4 yr for one of order 10^10 yr raises Lambda by roughly thirteen orders of magnitude against the observed value. If CAC adopts causal-set kinematics at all, it must actualize V_4 itself mature, not merely its contents - EXT-004 branch two in its most committing form. (b) SPECTRUM. The fluctuation delta-N ~ sqrt(N) is a statistic OF A BIRTH PROCESS. A stock produced in a single act does not obviously carry the same fluctuation spectrum as one grown over 10^10 yr. If that difference survives being made precise, act-versus-accumulation has an observational signature in Lambda-fluctuation phenomenology.\n",
+    "tier": 2
+  },
+  "cac:OPN-013": {
+    "applies_to": [
+      "cac"
+    ],
+    "depends_on": [
+      {
+        "claim_id": "DEF-001",
+        "dependency_type": "formal"
+      },
+      {
+        "claim_id": "MTH-001",
+        "dependency_type": "formal"
+      },
+      {
+        "claim_id": "OPN-006",
+        "dependency_type": "formal"
+      }
+    ],
+    "epistemic_status": "open",
+    "id": "OPN-013",
+    "name": "The licensing status of most S_4* content under Phi_4 is unsettled, and the unlicensed remainder is an undischarged debt",
+    "notes": "This problem is the intended output of DEF-001, not a defect in it. An instrument whose first result is a bill against the programme that adopted it is working; one that licensed whatever the programme already wanted would not be. It sits directly on the degeneration watch-point recorded at OPN-006: each time maturity is invoked to explain a structure, ask whether ordinary law from the actualized configuration could have produced it instead. Phi_4 turns that question from a habit into a gradeable field. The necessity arguments behind the `strong` gradings are sketched rather than made, and the lunar obliquity-stabilization limb of r4.5/r4.7 rests on recollection of the dynamical literature and is owed a primary-source pass.\n",
+    "proof_status": "open",
+    "risk_if_false": "If the remainder cannot be discharged and the gradings hold, CAC's cosmological content is smaller than the position paper's section 5 reinterpretations assume, and several of those reinterpretations are not available to it. If instead the gradings are relaxed to keep them, DEF-001 has been abandoned in practice and CRE-006 is unscoped again.\n",
+    "role": "open",
+    "statement": "Applying DEF-001 to the candidate contents of S_4* grades a small terrestrial set `strong` and leaves the greater part of the observable heavens at `coherence` or declined: distant stellar interiors, the microwave background, large-scale structure, primordial light-element abundances, dark-sector components, global relational correlations, and the distance-redshift relation. Under CRE-005 that remainder must be produced by lawful post-Sigma_4 dynamics, which on a Creation Week chronology they are not. Two consequences are unsettled: whether each grading survives a proper necessity argument, and how the remainder is discharged. Two existing claims are directly affected and are proposed for re-grading rather than re-graded - PHY-004 (microwave background) and ACC-004 (high-redshift structural maturity), the latter being the observable FCD declines at fcd:MTH-007 and CAC currently banks.\n",
     "tier": 2
   },
   "cac:PHY-001": {
